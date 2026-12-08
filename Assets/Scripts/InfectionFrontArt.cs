@@ -15,6 +15,8 @@ public class InfectionFrontArt : ScriptableObject {
  public Sprite[] playerIdle,playerWalk,playerRun,playerHurt;
  public Sprite[] fxRifleMuzzle,fxShotgunMuzzle,fxBullet,fxPellet,fxDash,fxLevelUp,fxHit;
  public Vector4 fxDashCrop,fxLevelUpCrop;
+ public Texture2D[] commonAnimationSheets;
+ public Sprite[] commonIdle,commonWalk,commonAttack,commonHurt,commonDead;
  public Font uiFont;
  public AudioClip music, rifle, shotgun, reload, hurt, death, dash, levelUp, extraction, victory, defeat;
 }
