@@ -1,0 +1,439 @@
+fileFormatVersion: 2
+guid: 8b00108e8fcfc654d93799a529de8f72
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6943281679996517103
+    second: IF_FX_Dash_v01_0
+  - first:
+      213: 1999522513718538118
+    second: IF_FX_Dash_v01_1
+  - first:
+      213: 352627565148702391
+    second: IF_FX_Dash_v01_2
+  - first:
+      213: 8516269200361586599
+    second: IF_FX_Dash_v01_3
+  - first:
+      213: -4382480860031228472
+    second: IF_FX_Dash_v01_4
+  - first:
+      213: -4736118884277437698
+    second: IF_FX_Dash_v01_5
+  - first:
+      213: 6518958419632345271
+    second: IF_FX_Dash_v01_6
+  - first:
+      213: 4127696707243861061
+    second: IF_FX_Dash_v01_7
+  - first:
+      213: -5190557996119000138
+    second: IF_FX_Dash_v01_8
+  - first:
+      213: 4997090544420406644
+    second: IF_FX_Dash_v01_9
+  - first:
+      213: -2049338385840635347
+    second: IF_FX_Dash_v01_10
+  - first:
+      213: 3204183423129580689
+    second: IF_FX_Dash_v01_11
+  - first:
+      213: -8344429978556962905
+    second: IF_FX_Dash_v01_12
+  - first:
+      213: 3366851784682405783
+    second: IF_FX_Dash_v01_13
+  - first:
+      213: -514072658953268597
+    second: IF_FX_Dash_v01_14
+  - first:
+      213: 3210809179194182251
+    second: IF_FX_Dash_v01_15
+  - first:
+      213: 5883275144267952359
+    second: IF_FX_Dash_v01_16
+  - first:
+      213: 5586613249593899790
+    second: IF_FX_Dash_v01_17
+  - first:
+      213: -2385940342950284387
+    second: IF_FX_Dash_v01_18
+  - first:
+      213: -2002511183540266254
+    second: IF_FX_Dash_v01_19
+  - first:
+      213: -7039504931059829658
+    second: IF_FX_Dash_v01_20
+  - first:
+      213: 5026370181167334706
+    second: IF_FX_Dash_v01_21
+  - first:
+      213: 6914567436260105395
+    second: IF_FX_Dash_v01_22
+  - first:
+      213: 5439107809339212579
+    second: IF_FX_Dash_v01_23
+  - first:
+      213: 7815637288948223239
+    second: IF_FX_Dash_v01_24
+  - first:
+      213: -6956973402024833260
+    second: IF_FX_Dash_v01_25
+  - first:
+      213: -720087931237392026
+    second: IF_FX_Dash_v01_26
+  - first:
+      213: 5602306971391201396
+    second: IF_FX_Dash_v01_27
+  - first:
+      213: -41840433586962120
+    second: IF_FX_Dash_v01_28
+  - first:
+      213: -2104930273993364218
+    second: IF_FX_Dash_v01_29
+  - first:
+      213: 875369900232160652
+    second: IF_FX_Dash_v01_30
+  - first:
+      213: 5692110348757428487
+    second: IF_FX_Dash_v01_31
+  - first:
+      213: -8961458370956944429
+    second: IF_FX_Dash_v01_32
+  - first:
+      213: 2432905175030723143
+    second: IF_FX_Dash_v01_33
+  - first:
+      213: -1006234201021416216
+    second: IF_FX_Dash_v01_34
+  - first:
+      213: -8395995960852238824
+    second: IF_FX_Dash_v01_35
+  - first:
+      213: 2077237944390633138
+    second: IF_FX_Dash_v01_36
+  - first:
+      213: 5934099297435679222
+    second: IF_FX_Dash_v01_37
+  - first:
+      213: 4746738103307978058
+    second: IF_FX_Dash_v01_38
+  - first:
+      213: -3315682006196702719
+    second: IF_FX_Dash_v01_39
+  - first:
+      213: 4230320543451538773
+    second: IF_FX_Dash_v01_40
+  - first:
+      213: -2976125216745163271
+    second: IF_FX_Dash_v01_41
+  - first:
+      213: -3514109162293284068
+    second: IF_FX_Dash_v01_42
+  - first:
+      213: -4585465285408207637
+    second: IF_FX_Dash_v01_43
+  - first:
+      213: -8662304768333847141
+    second: IF_FX_Dash_v01_44
+  - first:
+      213: -255590601408163939
+    second: IF_FX_Dash_v01_45
+  - first:
+      213: -6726665411710663033
+    second: IF_FX_Dash_v01_46
+  - first:
+      213: 2715384639525204298
+    second: IF_FX_Dash_v01_47
+  - first:
+      213: -5831576428582063591
+    second: IF_FX_Dash_v01_48
+  - first:
+      213: 4719308573955823002
+    second: IF_FX_Dash_v01_49
+  - first:
+      213: -4711454316124567339
+    second: IF_FX_Dash_v01_50
+  - first:
+      213: 1078957868203255310
+    second: IF_FX_Dash_v01_51
+  - first:
+      213: 8696567860047727339
+    second: IF_FX_Dash_v01_52
+  - first:
+      213: -7458887414197852733
+    second: IF_FX_Dash_v01_53
+  - first:
+      213: -48032382277416458
+    second: IF_FX_Dash_v01_54
+  - first:
+      213: 6112851465651432031
+    second: IF_FX_Dash_v01_55
+  - first:
+      213: -8165865943480441107
+    second: IF_FX_Dash_v01_56
+  - first:
+      213: 200837939027084465
+    second: IF_FX_Dash_v01_57
+  - first:
+      213: 8197108538517921663
+    second: IF_FX_Dash_v01_58
+  - first:
+      213: 868304493176291589
+    second: IF_FX_Dash_v01_59
+  - first:
+      213: 1985807069874667516
+    second: IF_FX_Dash_v01_60
+  - first:
+      213: 5345604176442881414
+    second: IF_FX_Dash_v01_61
+  - first:
+      213: -2720028833403439760
+    second: IF_FX_Dash_v01_62
+  - first:
+      213: 221039708032456464
+    second: IF_FX_Dash_v01_63
+  - first:
+      213: -8113720905290418848
+    second: IF_FX_Dash_v01_64
+  - first:
+      213: -6968148392046391444
+    second: IF_FX_Dash_v01_65
+  - first:
+      213: 13284121336359549
+    second: IF_FX_Dash_v01_66
+  - first:
+      213: 775171570318650172
+    second: IF_FX_Dash_v01_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IF_FX_Dash_v01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641555b3eca046cf96b840a62150e004
+      internalID: -6943281679996517103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_FX_Dash_v01_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b515c41a384d8c8a00526eac4cc037
+      internalID: 1999522513718538118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_FX_Dash_v01_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165ca9572dcf4065b91f6a088508b603
+      internalID: 352627565148702391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_FX_Dash_v01_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41dabd1ba2484bb9aefc38efcd9d055c
+      internalID: 8516269200361586599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IF_FX_Dash_v01_0: -6943281679996517103
+      IF_FX_Dash_v01_1: 1999522513718538118
+      IF_FX_Dash_v01_2: 352627565148702391
+      IF_FX_Dash_v01_3: 8516269200361586599
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

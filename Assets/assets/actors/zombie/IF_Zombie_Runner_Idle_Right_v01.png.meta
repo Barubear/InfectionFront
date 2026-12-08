@@ -1,0 +1,406 @@
+fileFormatVersion: 2
+guid: 7790d5485a80c7541821286bd9f253ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7265280781644224125
+    second: IF_Zombie_Runner_Idle_Right_v01_0
+  - first:
+      213: 5293096048837761785
+    second: IF_Zombie_Runner_Idle_Right_v01_1
+  - first:
+      213: 8500044980851469986
+    second: IF_Zombie_Runner_Idle_Right_v01_2
+  - first:
+      213: -4376962681769278439
+    second: IF_Zombie_Runner_Idle_Right_v01_3
+  - first:
+      213: -8164791203463758566
+    second: IF_Zombie_Runner_Idle_Right_v01_4
+  - first:
+      213: 2096180836638270879
+    second: IF_Zombie_Runner_Idle_Right_v01_5
+  - first:
+      213: -150868956514197215
+    second: IF_Zombie_Runner_Idle_Right_v01_6
+  - first:
+      213: 604928956115487391
+    second: IF_Zombie_Runner_Idle_Right_v01_7
+  - first:
+      213: -3653244628129111644
+    second: IF_Zombie_Runner_Idle_Right_v01_8
+  - first:
+      213: 9003821105354226361
+    second: IF_Zombie_Runner_Idle_Right_v01_9
+  - first:
+      213: -4894688540041916507
+    second: IF_Zombie_Runner_Idle_Right_v01_10
+  - first:
+      213: -5990913374077720994
+    second: IF_Zombie_Runner_Idle_Right_v01_11
+  - first:
+      213: -181729612499768451
+    second: IF_Zombie_Runner_Idle_Right_v01_12
+  - first:
+      213: -2623347148717403301
+    second: IF_Zombie_Runner_Idle_Right_v01_13
+  - first:
+      213: 599499472805568343
+    second: IF_Zombie_Runner_Idle_Right_v01_14
+  - first:
+      213: -1007745082471232061
+    second: IF_Zombie_Runner_Idle_Right_v01_15
+  - first:
+      213: 7102556319304320745
+    second: IF_Zombie_Runner_Idle_Right_v01_16
+  - first:
+      213: -2663268919122947614
+    second: IF_Zombie_Runner_Idle_Right_v01_17
+  - first:
+      213: 3275838392758711433
+    second: IF_Zombie_Runner_Idle_Right_v01_18
+  - first:
+      213: 4206527372330194608
+    second: IF_Zombie_Runner_Idle_Right_v01_19
+  - first:
+      213: -1529073694292057137
+    second: IF_Zombie_Runner_Idle_Right_v01_20
+  - first:
+      213: 3539865166093159081
+    second: IF_Zombie_Runner_Idle_Right_v01_21
+  - first:
+      213: -1763336688228779631
+    second: IF_Zombie_Runner_Idle_Right_v01_22
+  - first:
+      213: -3280938995563090323
+    second: IF_Zombie_Runner_Idle_Right_v01_23
+  - first:
+      213: 1829310536291735416
+    second: IF_Zombie_Runner_Idle_Right_v01_24
+  - first:
+      213: -5419781206080259550
+    second: IF_Zombie_Runner_Idle_Right_v01_25
+  - first:
+      213: 3414550747901207501
+    second: IF_Zombie_Runner_Idle_Right_v01_26
+  - first:
+      213: 6828114579820857744
+    second: IF_Zombie_Runner_Idle_Right_v01_27
+  - first:
+      213: -4962167366662500379
+    second: IF_Zombie_Runner_Idle_Right_v01_28
+  - first:
+      213: -2834070715313406861
+    second: IF_Zombie_Runner_Idle_Right_v01_29
+  - first:
+      213: -7553089380322529004
+    second: IF_Zombie_Runner_Idle_Right_v01_30
+  - first:
+      213: -5717540071119664054
+    second: IF_Zombie_Runner_Idle_Right_v01_31
+  - first:
+      213: 4103169576474696621
+    second: IF_Zombie_Runner_Idle_Right_v01_32
+  - first:
+      213: -376123007128157181
+    second: IF_Zombie_Runner_Idle_Right_v01_33
+  - first:
+      213: -1685286056722048911
+    second: IF_Zombie_Runner_Idle_Right_v01_34
+  - first:
+      213: -6252047835213402939
+    second: IF_Zombie_Runner_Idle_Right_v01_35
+  - first:
+      213: 1822221712601383395
+    second: IF_Zombie_Runner_Idle_Right_v01_36
+  - first:
+      213: 1620462066644438873
+    second: IF_Zombie_Runner_Idle_Right_v01_37
+  - first:
+      213: -8001838707812262182
+    second: IF_Zombie_Runner_Idle_Right_v01_38
+  - first:
+      213: -643370600199829930
+    second: IF_Zombie_Runner_Idle_Right_v01_39
+  - first:
+      213: -4667969805027300946
+    second: IF_Zombie_Runner_Idle_Right_v01_40
+  - first:
+      213: -8806958685203060051
+    second: IF_Zombie_Runner_Idle_Right_v01_41
+  - first:
+      213: -1384032561539418680
+    second: IF_Zombie_Runner_Idle_Right_v01_42
+  - first:
+      213: -8969182801746254634
+    second: IF_Zombie_Runner_Idle_Right_v01_43
+  - first:
+      213: -3147005995316630905
+    second: IF_Zombie_Runner_Idle_Right_v01_44
+  - first:
+      213: -801364631837558443
+    second: IF_Zombie_Runner_Idle_Right_v01_45
+  - first:
+      213: 6656811400758694038
+    second: IF_Zombie_Runner_Idle_Right_v01_46
+  - first:
+      213: -8303289084289595576
+    second: IF_Zombie_Runner_Idle_Right_v01_47
+  - first:
+      213: 3039539242233438005
+    second: IF_Zombie_Runner_Idle_Right_v01_48
+  - first:
+      213: 3828332561947628201
+    second: IF_Zombie_Runner_Idle_Right_v01_49
+  - first:
+      213: 7194383034098444539
+    second: IF_Zombie_Runner_Idle_Right_v01_50
+  - first:
+      213: -7293477836144713576
+    second: IF_Zombie_Runner_Idle_Right_v01_51
+  - first:
+      213: 7068910825514113909
+    second: IF_Zombie_Runner_Idle_Right_v01_52
+  - first:
+      213: -6863903291765713668
+    second: IF_Zombie_Runner_Idle_Right_v01_53
+  - first:
+      213: 2166276432413581554
+    second: IF_Zombie_Runner_Idle_Right_v01_54
+  - first:
+      213: 3735626917181190016
+    second: IF_Zombie_Runner_Idle_Right_v01_55
+  - first:
+      213: -6815991688323032896
+    second: IF_Zombie_Runner_Idle_Right_v01_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IF_Zombie_Runner_Idle_Right_v01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d229d0a3cae43a18fbcdc1b06f15597
+      internalID: -7265280781644224125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Runner_Idle_Right_v01_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db35b3039874426886a992b3168caf2e
+      internalID: 5293096048837761785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Runner_Idle_Right_v01_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9a36c7982f445bb20d50333d449008
+      internalID: 8500044980851469986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Runner_Idle_Right_v01_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b5125966d84689bc4a5a6fa7f15e9a
+      internalID: -4376962681769278439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IF_Zombie_Runner_Idle_Right_v01_0: -7265280781644224125
+      IF_Zombie_Runner_Idle_Right_v01_1: 5293096048837761785
+      IF_Zombie_Runner_Idle_Right_v01_2: 8500044980851469986
+      IF_Zombie_Runner_Idle_Right_v01_3: -4376962681769278439
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

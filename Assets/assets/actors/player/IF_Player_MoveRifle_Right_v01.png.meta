@@ -1,0 +1,395 @@
+fileFormatVersion: 2
+guid: 7686c18a8c24f734b95728b204adf4a0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3790256342475388556
+    second: IF_Player_MoveRifle_Right_v01_0
+  - first:
+      213: 7083708322554329744
+    second: IF_Player_MoveRifle_Right_v01_1
+  - first:
+      213: -9152752029951466717
+    second: IF_Player_MoveRifle_Right_v01_2
+  - first:
+      213: 1346457020233180531
+    second: IF_Player_MoveRifle_Right_v01_3
+  - first:
+      213: 4564987465284955943
+    second: IF_Player_MoveRifle_Right_v01_4
+  - first:
+      213: -1333179566503350840
+    second: IF_Player_MoveRifle_Right_v01_5
+  - first:
+      213: 2048240774371125154
+    second: IF_Player_MoveRifle_Right_v01_6
+  - first:
+      213: -1577433870072044249
+    second: IF_Player_MoveRifle_Right_v01_7
+  - first:
+      213: -3030294395836657704
+    second: IF_Player_MoveRifle_Right_v01_8
+  - first:
+      213: 3352586880089074450
+    second: IF_Player_MoveRifle_Right_v01_9
+  - first:
+      213: 6284554801984785842
+    second: IF_Player_MoveRifle_Right_v01_10
+  - first:
+      213: 5479141231213797202
+    second: IF_Player_MoveRifle_Right_v01_11
+  - first:
+      213: 2662989686039341957
+    second: IF_Player_MoveRifle_Right_v01_12
+  - first:
+      213: 9011437151781393271
+    second: IF_Player_MoveRifle_Right_v01_13
+  - first:
+      213: -5631626964245673886
+    second: IF_Player_MoveRifle_Right_v01_14
+  - first:
+      213: 179561510467447818
+    second: IF_Player_MoveRifle_Right_v01_15
+  - first:
+      213: 8577243010776246472
+    second: IF_Player_MoveRifle_Right_v01_16
+  - first:
+      213: 3557183310420836176
+    second: IF_Player_MoveRifle_Right_v01_17
+  - first:
+      213: 2876488722323173811
+    second: IF_Player_MoveRifle_Right_v01_18
+  - first:
+      213: -8381081123916698004
+    second: IF_Player_MoveRifle_Right_v01_19
+  - first:
+      213: 7408386038640466384
+    second: IF_Player_MoveRifle_Right_v01_20
+  - first:
+      213: -8061792210575380860
+    second: IF_Player_MoveRifle_Right_v01_21
+  - first:
+      213: 4352412059420994994
+    second: IF_Player_MoveRifle_Right_v01_22
+  - first:
+      213: -7054849195009269109
+    second: IF_Player_MoveRifle_Right_v01_23
+  - first:
+      213: -6450784978667845139
+    second: IF_Player_MoveRifle_Right_v01_24
+  - first:
+      213: -6123938638781575126
+    second: IF_Player_MoveRifle_Right_v01_25
+  - first:
+      213: 8569974685845691398
+    second: IF_Player_MoveRifle_Right_v01_26
+  - first:
+      213: 829970164817088355
+    second: IF_Player_MoveRifle_Right_v01_27
+  - first:
+      213: -4210062895150619815
+    second: IF_Player_MoveRifle_Right_v01_28
+  - first:
+      213: 6018773646651840559
+    second: IF_Player_MoveRifle_Right_v01_29
+  - first:
+      213: 4808846359142459459
+    second: IF_Player_MoveRifle_Right_v01_30
+  - first:
+      213: 8983648770765256712
+    second: IF_Player_MoveRifle_Right_v01_31
+  - first:
+      213: 1055799835902837700
+    second: IF_Player_MoveRifle_Right_v01_32
+  - first:
+      213: -7231583658703352345
+    second: IF_Player_MoveRifle_Right_v01_33
+  - first:
+      213: -5560686205682333707
+    second: IF_Player_MoveRifle_Right_v01_34
+  - first:
+      213: 4367418571689281774
+    second: IF_Player_MoveRifle_Right_v01_35
+  - first:
+      213: -5756018548042511144
+    second: IF_Player_MoveRifle_Right_v01_36
+  - first:
+      213: -2172220904169933024
+    second: IF_Player_MoveRifle_Right_v01_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IF_Player_MoveRifle_Right_v01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ad40a5146a415296a378b1222815aa
+      internalID: 3790256342475388556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Player_MoveRifle_Right_v01_1
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39a9de0bdf5455fb99dd51957f16f8f
+      internalID: 7083708322554329744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Player_MoveRifle_Right_v01_2
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e486490a25c44cab7fbe2909282dfb5
+      internalID: -9152752029951466717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Player_MoveRifle_Right_v01_3
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8bbde0aa2994c91b975f223f891c637
+      internalID: 1346457020233180531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Player_MoveRifle_Right_v01_4
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825dd46e3d7b4f4aba8f4cb3dcaa5199
+      internalID: 4564987465284955943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Player_MoveRifle_Right_v01_5
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edaf788a383464baf421e7999c2e0e1
+      internalID: -1333179566503350840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IF_Player_MoveRifle_Right_v01_0: 3790256342475388556
+      IF_Player_MoveRifle_Right_v01_1: 7083708322554329744
+      IF_Player_MoveRifle_Right_v01_2: -9152752029951466717
+      IF_Player_MoveRifle_Right_v01_3: 1346457020233180531
+      IF_Player_MoveRifle_Right_v01_4: 4564987465284955943
+      IF_Player_MoveRifle_Right_v01_5: -1333179566503350840
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

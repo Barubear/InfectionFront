@@ -1,0 +1,16 @@
+using UnityEngine;
+[CreateAssetMenu(menuName="Infection Front/Presentation Catalog")]
+public class InfectionFrontArt : ScriptableObject {
+ public Texture2D player, common, runner, heavy, boss, ground;
+ public Texture2D[] battleGrounds=new Texture2D[4],nodeIcons=new Texture2D[5];
+ public Texture2D bossMark;
+ public Texture2D cover,strategyBackground,connection,titleLogo;
+ public Vector4 titleLogoUV;
+ public Vector4 connectionUV;
+ public Sprite[] battleDecor;
+ public Texture2D[] uiTextures;
+ public Vector4[] uiUV;
+ public Font uiFont;
+ public AudioClip music, rifle, shotgun, reload, hurt, death, dash, levelUp, extraction, victory, defeat;
+}
+

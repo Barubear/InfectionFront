@@ -1,0 +1,370 @@
+fileFormatVersion: 2
+guid: 6ddbead19d728624aa1406018c40cd5c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6924457602443062358
+    second: IF_Zombie_Heavy_Attack_Right_v01_0
+  - first:
+      213: 1400633788603359727
+    second: IF_Zombie_Heavy_Attack_Right_v01_1
+  - first:
+      213: -1574413748410393142
+    second: IF_Zombie_Heavy_Attack_Right_v01_2
+  - first:
+      213: 6935355195696983442
+    second: IF_Zombie_Heavy_Attack_Right_v01_3
+  - first:
+      213: 6247529546629394258
+    second: IF_Zombie_Heavy_Attack_Right_v01_4
+  - first:
+      213: 672439478486382443
+    second: IF_Zombie_Heavy_Attack_Right_v01_5
+  - first:
+      213: 8288299062355431358
+    second: IF_Zombie_Heavy_Attack_Right_v01_6
+  - first:
+      213: 7644697728855743573
+    second: IF_Zombie_Heavy_Attack_Right_v01_7
+  - first:
+      213: -5537723308623284417
+    second: IF_Zombie_Heavy_Attack_Right_v01_8
+  - first:
+      213: -6519314960836776380
+    second: IF_Zombie_Heavy_Attack_Right_v01_9
+  - first:
+      213: -3127307209406561778
+    second: IF_Zombie_Heavy_Attack_Right_v01_10
+  - first:
+      213: 8492775143125292840
+    second: IF_Zombie_Heavy_Attack_Right_v01_11
+  - first:
+      213: -6560605119559965530
+    second: IF_Zombie_Heavy_Attack_Right_v01_12
+  - first:
+      213: -3887623315095052139
+    second: IF_Zombie_Heavy_Attack_Right_v01_13
+  - first:
+      213: -8261279563371676885
+    second: IF_Zombie_Heavy_Attack_Right_v01_14
+  - first:
+      213: -7541283739263539929
+    second: IF_Zombie_Heavy_Attack_Right_v01_15
+  - first:
+      213: 8139129045744253973
+    second: IF_Zombie_Heavy_Attack_Right_v01_16
+  - first:
+      213: 7017012622685159663
+    second: IF_Zombie_Heavy_Attack_Right_v01_17
+  - first:
+      213: 8482831890694992432
+    second: IF_Zombie_Heavy_Attack_Right_v01_18
+  - first:
+      213: 6264908215856886730
+    second: IF_Zombie_Heavy_Attack_Right_v01_19
+  - first:
+      213: -6042774391675393313
+    second: IF_Zombie_Heavy_Attack_Right_v01_20
+  - first:
+      213: -4339509612685965202
+    second: IF_Zombie_Heavy_Attack_Right_v01_21
+  - first:
+      213: -5999763384021646284
+    second: IF_Zombie_Heavy_Attack_Right_v01_22
+  - first:
+      213: 9215398512976174754
+    second: IF_Zombie_Heavy_Attack_Right_v01_23
+  - first:
+      213: 33629300558812213
+    second: IF_Zombie_Heavy_Attack_Right_v01_24
+  - first:
+      213: -5918217570602115439
+    second: IF_Zombie_Heavy_Attack_Right_v01_25
+  - first:
+      213: 1786199426473415288
+    second: IF_Zombie_Heavy_Attack_Right_v01_26
+  - first:
+      213: -4919645127209376835
+    second: IF_Zombie_Heavy_Attack_Right_v01_27
+  - first:
+      213: -6131771561536824993
+    second: IF_Zombie_Heavy_Attack_Right_v01_28
+  - first:
+      213: -3668038842444751566
+    second: IF_Zombie_Heavy_Attack_Right_v01_29
+  - first:
+      213: 7344290172762137856
+    second: IF_Zombie_Heavy_Attack_Right_v01_30
+  - first:
+      213: -7416736161562348797
+    second: IF_Zombie_Heavy_Attack_Right_v01_31
+  - first:
+      213: -1725457424779402426
+    second: IF_Zombie_Heavy_Attack_Right_v01_32
+  - first:
+      213: 7889869919309271146
+    second: IF_Zombie_Heavy_Attack_Right_v01_33
+  - first:
+      213: 986640576708960188
+    second: IF_Zombie_Heavy_Attack_Right_v01_34
+  - first:
+      213: 6824858243678814330
+    second: IF_Zombie_Heavy_Attack_Right_v01_35
+  - first:
+      213: 7394141583438088246
+    second: IF_Zombie_Heavy_Attack_Right_v01_36
+  - first:
+      213: -8550469500815570279
+    second: IF_Zombie_Heavy_Attack_Right_v01_37
+  - first:
+      213: -2686148311204043822
+    second: IF_Zombie_Heavy_Attack_Right_v01_38
+  - first:
+      213: 1793425734401520772
+    second: IF_Zombie_Heavy_Attack_Right_v01_39
+  - first:
+      213: -4605620934682423488
+    second: IF_Zombie_Heavy_Attack_Right_v01_40
+  - first:
+      213: 6972287505769423749
+    second: IF_Zombie_Heavy_Attack_Right_v01_41
+  - first:
+      213: 5004965223202198999
+    second: IF_Zombie_Heavy_Attack_Right_v01_42
+  - first:
+      213: 7812752556353128963
+    second: IF_Zombie_Heavy_Attack_Right_v01_43
+  - first:
+      213: -2999356714527367140
+    second: IF_Zombie_Heavy_Attack_Right_v01_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IF_Zombie_Heavy_Attack_Right_v01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76897d7312fc445a871ceb2081063984
+      internalID: 6924457602443062358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Heavy_Attack_Right_v01_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165951a5fa064c6ea78953393187fbdc
+      internalID: 1400633788603359727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Heavy_Attack_Right_v01_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a586a4e3f554b58b048eab5cb08e6ba
+      internalID: -1574413748410393142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Heavy_Attack_Right_v01_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ac47c688714f6c86f36a7cf42636b3
+      internalID: 6935355195696983442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IF_Zombie_Heavy_Attack_Right_v01_0: 6924457602443062358
+      IF_Zombie_Heavy_Attack_Right_v01_1: 1400633788603359727
+      IF_Zombie_Heavy_Attack_Right_v01_2: -1574413748410393142
+      IF_Zombie_Heavy_Attack_Right_v01_3: 6935355195696983442
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

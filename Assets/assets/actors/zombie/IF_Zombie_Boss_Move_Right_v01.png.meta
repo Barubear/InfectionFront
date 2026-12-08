@@ -1,0 +1,563 @@
+fileFormatVersion: 2
+guid: a586a5dbcc2571a4dae39afa69b5b62d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4406126541877189217
+    second: IF_Zombie_Boss_Move_Right_v01_0
+  - first:
+      213: 4014573341935170753
+    second: IF_Zombie_Boss_Move_Right_v01_1
+  - first:
+      213: -3857680864679246675
+    second: IF_Zombie_Boss_Move_Right_v01_2
+  - first:
+      213: -8836380931160682878
+    second: IF_Zombie_Boss_Move_Right_v01_3
+  - first:
+      213: 8916704104166127758
+    second: IF_Zombie_Boss_Move_Right_v01_4
+  - first:
+      213: -8842076309072280255
+    second: IF_Zombie_Boss_Move_Right_v01_5
+  - first:
+      213: 6516686226400910437
+    second: IF_Zombie_Boss_Move_Right_v01_6
+  - first:
+      213: -2258859381515363720
+    second: IF_Zombie_Boss_Move_Right_v01_7
+  - first:
+      213: -4032911141383802513
+    second: IF_Zombie_Boss_Move_Right_v01_8
+  - first:
+      213: 5404110892391504079
+    second: IF_Zombie_Boss_Move_Right_v01_9
+  - first:
+      213: 1065685479246194688
+    second: IF_Zombie_Boss_Move_Right_v01_10
+  - first:
+      213: -7822436216735895490
+    second: IF_Zombie_Boss_Move_Right_v01_11
+  - first:
+      213: -7842868698493007356
+    second: IF_Zombie_Boss_Move_Right_v01_12
+  - first:
+      213: 7169763687796712261
+    second: IF_Zombie_Boss_Move_Right_v01_13
+  - first:
+      213: 8820658137181582855
+    second: IF_Zombie_Boss_Move_Right_v01_14
+  - first:
+      213: 8855152241824273555
+    second: IF_Zombie_Boss_Move_Right_v01_15
+  - first:
+      213: -5310030747409409823
+    second: IF_Zombie_Boss_Move_Right_v01_16
+  - first:
+      213: 7975127250145817997
+    second: IF_Zombie_Boss_Move_Right_v01_17
+  - first:
+      213: -9005929184219673157
+    second: IF_Zombie_Boss_Move_Right_v01_18
+  - first:
+      213: -7085236620211113752
+    second: IF_Zombie_Boss_Move_Right_v01_19
+  - first:
+      213: -6327312168537137914
+    second: IF_Zombie_Boss_Move_Right_v01_20
+  - first:
+      213: 1913162215073976923
+    second: IF_Zombie_Boss_Move_Right_v01_21
+  - first:
+      213: -7586936979195201032
+    second: IF_Zombie_Boss_Move_Right_v01_22
+  - first:
+      213: 3749894197025987582
+    second: IF_Zombie_Boss_Move_Right_v01_23
+  - first:
+      213: -3401243934992179347
+    second: IF_Zombie_Boss_Move_Right_v01_24
+  - first:
+      213: 7296372438132516503
+    second: IF_Zombie_Boss_Move_Right_v01_25
+  - first:
+      213: 4670934682484126894
+    second: IF_Zombie_Boss_Move_Right_v01_26
+  - first:
+      213: 5053009141145147218
+    second: IF_Zombie_Boss_Move_Right_v01_27
+  - first:
+      213: -2532567974695727808
+    second: IF_Zombie_Boss_Move_Right_v01_28
+  - first:
+      213: 2367662567872424895
+    second: IF_Zombie_Boss_Move_Right_v01_29
+  - first:
+      213: -4898560790701264453
+    second: IF_Zombie_Boss_Move_Right_v01_30
+  - first:
+      213: -2703173825352821386
+    second: IF_Zombie_Boss_Move_Right_v01_31
+  - first:
+      213: 7242605846220916706
+    second: IF_Zombie_Boss_Move_Right_v01_32
+  - first:
+      213: 6033158630819869340
+    second: IF_Zombie_Boss_Move_Right_v01_33
+  - first:
+      213: -140467009500949685
+    second: IF_Zombie_Boss_Move_Right_v01_34
+  - first:
+      213: -3224327416928410735
+    second: IF_Zombie_Boss_Move_Right_v01_35
+  - first:
+      213: -4140309184545882193
+    second: IF_Zombie_Boss_Move_Right_v01_36
+  - first:
+      213: 5328225833584571769
+    second: IF_Zombie_Boss_Move_Right_v01_37
+  - first:
+      213: 1514924407548984818
+    second: IF_Zombie_Boss_Move_Right_v01_38
+  - first:
+      213: -5355127055966564868
+    second: IF_Zombie_Boss_Move_Right_v01_39
+  - first:
+      213: -2953448481275132385
+    second: IF_Zombie_Boss_Move_Right_v01_40
+  - first:
+      213: 5406375441815729055
+    second: IF_Zombie_Boss_Move_Right_v01_41
+  - first:
+      213: 4117511777103179348
+    second: IF_Zombie_Boss_Move_Right_v01_42
+  - first:
+      213: 7567605726523041858
+    second: IF_Zombie_Boss_Move_Right_v01_43
+  - first:
+      213: -703088407474464141
+    second: IF_Zombie_Boss_Move_Right_v01_44
+  - first:
+      213: -7037315582951046754
+    second: IF_Zombie_Boss_Move_Right_v01_45
+  - first:
+      213: 594627673796897034
+    second: IF_Zombie_Boss_Move_Right_v01_46
+  - first:
+      213: 400817269384185215
+    second: IF_Zombie_Boss_Move_Right_v01_47
+  - first:
+      213: -6540996513659983018
+    second: IF_Zombie_Boss_Move_Right_v01_48
+  - first:
+      213: 7936506238062870117
+    second: IF_Zombie_Boss_Move_Right_v01_49
+  - first:
+      213: 8031548674840922776
+    second: IF_Zombie_Boss_Move_Right_v01_50
+  - first:
+      213: 6664435919889347745
+    second: IF_Zombie_Boss_Move_Right_v01_51
+  - first:
+      213: -4906656143263297944
+    second: IF_Zombie_Boss_Move_Right_v01_52
+  - first:
+      213: -4873911739453276644
+    second: IF_Zombie_Boss_Move_Right_v01_53
+  - first:
+      213: 527338307130508287
+    second: IF_Zombie_Boss_Move_Right_v01_54
+  - first:
+      213: 3780096915225772297
+    second: IF_Zombie_Boss_Move_Right_v01_55
+  - first:
+      213: 6212253923902415342
+    second: IF_Zombie_Boss_Move_Right_v01_56
+  - first:
+      213: -5272210493380880781
+    second: IF_Zombie_Boss_Move_Right_v01_57
+  - first:
+      213: -5840278080962425986
+    second: IF_Zombie_Boss_Move_Right_v01_58
+  - first:
+      213: 3563975275995140610
+    second: IF_Zombie_Boss_Move_Right_v01_59
+  - first:
+      213: -206148874888431559
+    second: IF_Zombie_Boss_Move_Right_v01_60
+  - first:
+      213: 7559722273605298442
+    second: IF_Zombie_Boss_Move_Right_v01_61
+  - first:
+      213: -6874383778184856777
+    second: IF_Zombie_Boss_Move_Right_v01_62
+  - first:
+      213: -7592293924161941317
+    second: IF_Zombie_Boss_Move_Right_v01_63
+  - first:
+      213: 1136767283208038044
+    second: IF_Zombie_Boss_Move_Right_v01_64
+  - first:
+      213: 5836608485726136107
+    second: IF_Zombie_Boss_Move_Right_v01_65
+  - first:
+      213: -4350318320627738584
+    second: IF_Zombie_Boss_Move_Right_v01_66
+  - first:
+      213: -2276933139045705213
+    second: IF_Zombie_Boss_Move_Right_v01_67
+  - first:
+      213: 9083255188689175286
+    second: IF_Zombie_Boss_Move_Right_v01_68
+  - first:
+      213: 4684289522289832110
+    second: IF_Zombie_Boss_Move_Right_v01_69
+  - first:
+      213: -6721419216554850810
+    second: IF_Zombie_Boss_Move_Right_v01_70
+  - first:
+      213: -2661083392260588402
+    second: IF_Zombie_Boss_Move_Right_v01_71
+  - first:
+      213: -2332769653393692617
+    second: IF_Zombie_Boss_Move_Right_v01_72
+  - first:
+      213: 254612808980328284
+    second: IF_Zombie_Boss_Move_Right_v01_73
+  - first:
+      213: 6094825411489723207
+    second: IF_Zombie_Boss_Move_Right_v01_74
+  - first:
+      213: 2828560962675444199
+    second: IF_Zombie_Boss_Move_Right_v01_75
+  - first:
+      213: -4643323458447289212
+    second: IF_Zombie_Boss_Move_Right_v01_76
+  - first:
+      213: 8432784217103533850
+    second: IF_Zombie_Boss_Move_Right_v01_77
+  - first:
+      213: 8667095003468258046
+    second: IF_Zombie_Boss_Move_Right_v01_78
+  - first:
+      213: 8673584814246593767
+    second: IF_Zombie_Boss_Move_Right_v01_79
+  - first:
+      213: -2758483668104452918
+    second: IF_Zombie_Boss_Move_Right_v01_80
+  - first:
+      213: -397832373688979537
+    second: IF_Zombie_Boss_Move_Right_v01_81
+  - first:
+      213: -6957297709772754587
+    second: IF_Zombie_Boss_Move_Right_v01_82
+  - first:
+      213: -95847329891491529
+    second: IF_Zombie_Boss_Move_Right_v01_83
+  - first:
+      213: -870973614677847689
+    second: IF_Zombie_Boss_Move_Right_v01_84
+  - first:
+      213: -6286135516754505083
+    second: IF_Zombie_Boss_Move_Right_v01_85
+  - first:
+      213: -6258355005640311611
+    second: IF_Zombie_Boss_Move_Right_v01_86
+  - first:
+      213: 1082764163742129857
+    second: IF_Zombie_Boss_Move_Right_v01_87
+  - first:
+      213: -6744934319389755177
+    second: IF_Zombie_Boss_Move_Right_v01_88
+  - first:
+      213: 8102241883714990627
+    second: IF_Zombie_Boss_Move_Right_v01_89
+  - first:
+      213: -2118595664537717579
+    second: IF_Zombie_Boss_Move_Right_v01_90
+  - first:
+      213: 8270245202075087344
+    second: IF_Zombie_Boss_Move_Right_v01_91
+  - first:
+      213: 3895022786908686625
+    second: IF_Zombie_Boss_Move_Right_v01_92
+  - first:
+      213: 6938179573921059600
+    second: IF_Zombie_Boss_Move_Right_v01_93
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IF_Zombie_Boss_Move_Right_v01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cf0ce657b041acb67455c97be7bd15
+      internalID: -4406126541877189217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Boss_Move_Right_v01_1
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6013338196184085ac0a9616f13eec11
+      internalID: 4014573341935170753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Boss_Move_Right_v01_2
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2428d83bd2424d769b7f772bab0afa62
+      internalID: -3857680864679246675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Boss_Move_Right_v01_3
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9338d1f0275147349a9567aa9116cbf6
+      internalID: -8836380931160682878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Boss_Move_Right_v01_4
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49015192b6a468a84986e69f756ef74
+      internalID: 8916704104166127758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Boss_Move_Right_v01_5
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c183d1c1a05d453094833f24b27b68d0
+      internalID: -8842076309072280255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IF_Zombie_Boss_Move_Right_v01_0: -4406126541877189217
+      IF_Zombie_Boss_Move_Right_v01_1: 4014573341935170753
+      IF_Zombie_Boss_Move_Right_v01_2: -3857680864679246675
+      IF_Zombie_Boss_Move_Right_v01_3: -8836380931160682878
+      IF_Zombie_Boss_Move_Right_v01_4: 8916704104166127758
+      IF_Zombie_Boss_Move_Right_v01_5: -8842076309072280255
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

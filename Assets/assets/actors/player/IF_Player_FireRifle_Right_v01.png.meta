@@ -1,0 +1,308 @@
+fileFormatVersion: 2
+guid: 4e3a291a4a2078f47aaf035dadb546d3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 431133834078792543
+    second: IF_Player_FireRifle_Right_v01_0
+  - first:
+      213: -2529811641940111345
+    second: IF_Player_FireRifle_Right_v01_1
+  - first:
+      213: 4671901524407932351
+    second: IF_Player_FireRifle_Right_v01_2
+  - first:
+      213: 825445813835041045
+    second: IF_Player_FireRifle_Right_v01_3
+  - first:
+      213: -8699072684549822395
+    second: IF_Player_FireRifle_Right_v01_4
+  - first:
+      213: 6891763375816181162
+    second: IF_Player_FireRifle_Right_v01_5
+  - first:
+      213: -29302858737245319
+    second: IF_Player_FireRifle_Right_v01_6
+  - first:
+      213: -426697501012684226
+    second: IF_Player_FireRifle_Right_v01_7
+  - first:
+      213: 2688920264147668377
+    second: IF_Player_FireRifle_Right_v01_8
+  - first:
+      213: 4426213544979430392
+    second: IF_Player_FireRifle_Right_v01_9
+  - first:
+      213: 5536624848417448991
+    second: IF_Player_FireRifle_Right_v01_10
+  - first:
+      213: 3931394259558271192
+    second: IF_Player_FireRifle_Right_v01_11
+  - first:
+      213: 7822649458223936673
+    second: IF_Player_FireRifle_Right_v01_12
+  - first:
+      213: 1395883516792450692
+    second: IF_Player_FireRifle_Right_v01_13
+  - first:
+      213: 8459458741324029830
+    second: IF_Player_FireRifle_Right_v01_14
+  - first:
+      213: 3176951267060649508
+    second: IF_Player_FireRifle_Right_v01_15
+  - first:
+      213: -1368558785034650130
+    second: IF_Player_FireRifle_Right_v01_16
+  - first:
+      213: 7395487529549905414
+    second: IF_Player_FireRifle_Right_v01_17
+  - first:
+      213: -1477530958704766518
+    second: IF_Player_FireRifle_Right_v01_18
+  - first:
+      213: 4655945192959925773
+    second: IF_Player_FireRifle_Right_v01_19
+  - first:
+      213: -7253085805829796676
+    second: IF_Player_FireRifle_Right_v01_20
+  - first:
+      213: -5537672089308431915
+    second: IF_Player_FireRifle_Right_v01_21
+  - first:
+      213: 4159361430369841357
+    second: IF_Player_FireRifle_Right_v01_22
+  - first:
+      213: -5574527842878632464
+    second: IF_Player_FireRifle_Right_v01_23
+  - first:
+      213: -1605011716551719496
+    second: IF_Player_FireRifle_Right_v01_24
+  - first:
+      213: 6754505982194712453
+    second: IF_Player_FireRifle_Right_v01_25
+  - first:
+      213: -7545427143842355861
+    second: IF_Player_FireRifle_Right_v01_26
+  - first:
+      213: -5433980701709821469
+    second: IF_Player_FireRifle_Right_v01_27
+  - first:
+      213: -1570038044320278934
+    second: IF_Player_FireRifle_Right_v01_28
+  - first:
+      213: -6285898333722405247
+    second: IF_Player_FireRifle_Right_v01_29
+  - first:
+      213: 6521284583144542376
+    second: IF_Player_FireRifle_Right_v01_30
+  - first:
+      213: 2057436220691803309
+    second: IF_Player_FireRifle_Right_v01_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IF_Player_FireRifle_Right_v01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5e741df7b14858872dcaebfbde3c52
+      internalID: 431133834078792543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Player_FireRifle_Right_v01_1
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972429608839451997317408d9a84652
+      internalID: -2529811641940111345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Player_FireRifle_Right_v01_2
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35cac37ca08448c48718eed917a3e7fe
+      internalID: 4671901524407932351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IF_Player_FireRifle_Right_v01_0: 431133834078792543
+      IF_Player_FireRifle_Right_v01_1: -2529811641940111345
+      IF_Player_FireRifle_Right_v01_2: 4671901524407932351
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

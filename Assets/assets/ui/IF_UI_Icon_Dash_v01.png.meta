@@ -1,0 +1,253 @@
+fileFormatVersion: 2
+guid: 4dc5ca1bf6a0cd24c95807409dd55939
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2315737954627785951
+    second: IF_UI_Icon_Dash_v01_0
+  - first:
+      213: 378068601146459903
+    second: IF_UI_Icon_Dash_v01_1
+  - first:
+      213: 849927513486351630
+    second: IF_UI_Icon_Dash_v01_2
+  - first:
+      213: 6921319644084679204
+    second: IF_UI_Icon_Dash_v01_3
+  - first:
+      213: 8691248974614472757
+    second: IF_UI_Icon_Dash_v01_4
+  - first:
+      213: 4495296482770990763
+    second: IF_UI_Icon_Dash_v01_5
+  - first:
+      213: -1039198107114241199
+    second: IF_UI_Icon_Dash_v01_6
+  - first:
+      213: -7739275122639068682
+    second: IF_UI_Icon_Dash_v01_7
+  - first:
+      213: 1576670419844132751
+    second: IF_UI_Icon_Dash_v01_8
+  - first:
+      213: -8975085287021708000
+    second: IF_UI_Icon_Dash_v01_9
+  - first:
+      213: -7316406262586393428
+    second: IF_UI_Icon_Dash_v01_10
+  - first:
+      213: 7218390301688621832
+    second: IF_UI_Icon_Dash_v01_11
+  - first:
+      213: 2380930072551451202
+    second: IF_UI_Icon_Dash_v01_12
+  - first:
+      213: 3235496817903397397
+    second: IF_UI_Icon_Dash_v01_13
+  - first:
+      213: -2221405050188419843
+    second: IF_UI_Icon_Dash_v01_14
+  - first:
+      213: -6511882495604059960
+    second: IF_UI_Icon_Dash_v01_15
+  - first:
+      213: -7542650136914645893
+    second: IF_UI_Icon_Dash_v01_16
+  - first:
+      213: -7648524932463077618
+    second: IF_UI_Icon_Dash_v01_17
+  - first:
+      213: 2863311113432589366
+    second: IF_UI_Icon_Dash_v01_18
+  - first:
+      213: -3083865545417853085
+    second: IF_UI_Icon_Dash_v01_19
+  - first:
+      213: 7606989042534787360
+    second: IF_UI_Icon_Dash_v01_20
+  - first:
+      213: -7418531925679786002
+    second: IF_UI_Icon_Dash_v01_21
+  - first:
+      213: 2155103231359079302
+    second: IF_UI_Icon_Dash_v01_22
+  - first:
+      213: 7343165552832899001
+    second: IF_UI_Icon_Dash_v01_23
+  - first:
+      213: 7997349077319952367
+    second: IF_UI_Icon_Dash_v01_24
+  - first:
+      213: -3312384876010177377
+    second: IF_UI_Icon_Dash_v01_25
+  - first:
+      213: -8784875577891228833
+    second: IF_UI_Icon_Dash_v01_26
+  - first:
+      213: -7819326894552116435
+    second: IF_UI_Icon_Dash_v01_27
+  - first:
+      213: -6161784663700621436
+    second: IF_UI_Icon_Dash_v01_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IF_UI_Icon_Dash_v01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1254
+        height: 1254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dab24326bde4d65a9b0e6d50a4f23e4
+      internalID: -2315737954627785951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IF_UI_Icon_Dash_v01_0: -2315737954627785951
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

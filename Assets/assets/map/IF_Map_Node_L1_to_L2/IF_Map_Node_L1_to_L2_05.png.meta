@@ -1,0 +1,1001 @@
+fileFormatVersion: 2
+guid: b43505badce66a64d82a0501335412ad
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2317459738304656419
+    second: IF_Map_Node_L1_to_L2_05_0
+  - first:
+      213: 3179797031044852604
+    second: IF_Map_Node_L1_to_L2_05_1
+  - first:
+      213: 1298463431463336435
+    second: IF_Map_Node_L1_to_L2_05_2
+  - first:
+      213: -3589831234427673319
+    second: IF_Map_Node_L1_to_L2_05_3
+  - first:
+      213: -5233544224990517734
+    second: IF_Map_Node_L1_to_L2_05_4
+  - first:
+      213: -4318531939655035141
+    second: IF_Map_Node_L1_to_L2_05_5
+  - first:
+      213: -6169445561900559824
+    second: IF_Map_Node_L1_to_L2_05_6
+  - first:
+      213: 7062549186679115653
+    second: IF_Map_Node_L1_to_L2_05_7
+  - first:
+      213: -7232605015341555616
+    second: IF_Map_Node_L1_to_L2_05_8
+  - first:
+      213: 7080719709385332160
+    second: IF_Map_Node_L1_to_L2_05_9
+  - first:
+      213: 5836204527948246369
+    second: IF_Map_Node_L1_to_L2_05_10
+  - first:
+      213: 7732761323666609319
+    second: IF_Map_Node_L1_to_L2_05_11
+  - first:
+      213: -861117911504436704
+    second: IF_Map_Node_L1_to_L2_05_12
+  - first:
+      213: 2050612873290941628
+    second: IF_Map_Node_L1_to_L2_05_13
+  - first:
+      213: 4800044990594767425
+    second: IF_Map_Node_L1_to_L2_05_14
+  - first:
+      213: -3704856916175083595
+    second: IF_Map_Node_L1_to_L2_05_15
+  - first:
+      213: 5627708335801455868
+    second: IF_Map_Node_L1_to_L2_05_16
+  - first:
+      213: 6241451477108473538
+    second: IF_Map_Node_L1_to_L2_05_17
+  - first:
+      213: 5021493485957859073
+    second: IF_Map_Node_L1_to_L2_05_18
+  - first:
+      213: -2669951053970065628
+    second: IF_Map_Node_L1_to_L2_05_19
+  - first:
+      213: 8162503222800930566
+    second: IF_Map_Node_L1_to_L2_05_20
+  - first:
+      213: 1189842721248179799
+    second: IF_Map_Node_L1_to_L2_05_21
+  - first:
+      213: 4311267945574517481
+    second: IF_Map_Node_L1_to_L2_05_22
+  - first:
+      213: 1251854019370416564
+    second: IF_Map_Node_L1_to_L2_05_23
+  - first:
+      213: 6107688363899962377
+    second: IF_Map_Node_L1_to_L2_05_24
+  - first:
+      213: -6097345605387211827
+    second: IF_Map_Node_L1_to_L2_05_25
+  - first:
+      213: 1215534808744846766
+    second: IF_Map_Node_L1_to_L2_05_26
+  - first:
+      213: 1591835515696433001
+    second: IF_Map_Node_L1_to_L2_05_27
+  - first:
+      213: -3288466700325815959
+    second: IF_Map_Node_L1_to_L2_05_28
+  - first:
+      213: 749315047422220541
+    second: IF_Map_Node_L1_to_L2_05_29
+  - first:
+      213: 4514365527089811426
+    second: IF_Map_Node_L1_to_L2_05_30
+  - first:
+      213: -4250237663279819637
+    second: IF_Map_Node_L1_to_L2_05_31
+  - first:
+      213: 5520059636210996301
+    second: IF_Map_Node_L1_to_L2_05_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_0
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 1205
+        width: 57
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3243be28a55492020800000000000000
+      internalID: 2317459738304656419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_1
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1221
+        width: 83
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b254d6d88e02c20800000000000000
+      internalID: 3179797031044852604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_2
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 1228
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9f4328c91150210800000000000000
+      internalID: 1298463431463336435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_3
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1242
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9152654138b5e2ec0800000000000000
+      internalID: -3589831234427673319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_4
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 1229
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a16a4218147be57b0800000000000000
+      internalID: -5233544224990517734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1254
+        height: 1223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6dea9d41e7114c0800000000000000
+      internalID: -4318531939655035141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_6
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1203
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0329ec5d2f9b16aa0800000000000000
+      internalID: -6169445561900559824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_7
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 1193
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f8bb8f017330260800000000000000
+      internalID: 7062549186679115653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_8
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1191
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060abdbfe00a0ab90800000000000000
+      internalID: -7232605015341555616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_9
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1175
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c515087f05c34260800000000000000
+      internalID: 7080719709385332160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_10
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1189
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16da1ecb81d5ef050800000000000000
+      internalID: 5836204527948246369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_11
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 1165
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a417063479405b60800000000000000
+      internalID: 7732761323666609319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_12
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1168
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0224d0762d1bc04f0800000000000000
+      internalID: -861117911504436704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_13
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 1165
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4895c2b8d357c10800000000000000
+      internalID: 2050612873290941628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_14
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1146
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a5b4abc7f2d9240800000000000000
+      internalID: 4800044990594767425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_15
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1140
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b72cbf8344b59cc0800000000000000
+      internalID: -3704856916175083595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_16
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 899
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf453fe1ae2a91e40800000000000000
+      internalID: 5627708335801455868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_17
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 730
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce33efbc071e9650800000000000000
+      internalID: 6241451477108473538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_18
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 744
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107c47078bdefa540800000000000000
+      internalID: 5021493485957859073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_19
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 729
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4273f6499ad62fad0800000000000000
+      internalID: -2669951053970065628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_20
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 734
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607d7013f69074170800000000000000
+      internalID: 8162503222800930566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_21
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 718
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756f492a6ab238010800000000000000
+      internalID: 1189842721248179799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_22
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 682
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea4f7bba53b4db30800000000000000
+      internalID: 4311267945574517481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_23
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 264
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9f737199a7f5110800000000000000
+      internalID: 1251854019370416564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_24
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 103
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9044b01053ed2c450800000000000000
+      internalID: 6107688363899962377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_25
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 29
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb2b1e1a70e16ba0800000000000000
+      internalID: -6097345605387211827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_26
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 49
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5eb57e7727ed010800000000000000
+      internalID: 1215534808744846766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_27
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 39
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967cfe5b7f5571610800000000000000
+      internalID: 1591835515696433001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_28
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 15
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969f06785f40d52d0800000000000000
+      internalID: -3288466700325815959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_29
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 21
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8d47ac01a166a00800000000000000
+      internalID: 749315047422220541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_30
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 31
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef057c578f36ae30800000000000000
+      internalID: 4514365527089811426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_31
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 31
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84583d2d5f1405c0800000000000000
+      internalID: -4250237663279819637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_to_L2_05_32
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 0
+        width: 65
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44145b1ef03b9c40800000000000000
+      internalID: 5520059636210996301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IF_Map_Node_L1_to_L2_05_0: 2317459738304656419
+      IF_Map_Node_L1_to_L2_05_1: 3179797031044852604
+      IF_Map_Node_L1_to_L2_05_10: 5836204527948246369
+      IF_Map_Node_L1_to_L2_05_11: 7732761323666609319
+      IF_Map_Node_L1_to_L2_05_12: -861117911504436704
+      IF_Map_Node_L1_to_L2_05_13: 2050612873290941628
+      IF_Map_Node_L1_to_L2_05_14: 4800044990594767425
+      IF_Map_Node_L1_to_L2_05_15: -3704856916175083595
+      IF_Map_Node_L1_to_L2_05_16: 5627708335801455868
+      IF_Map_Node_L1_to_L2_05_17: 6241451477108473538
+      IF_Map_Node_L1_to_L2_05_18: 5021493485957859073
+      IF_Map_Node_L1_to_L2_05_19: -2669951053970065628
+      IF_Map_Node_L1_to_L2_05_2: 1298463431463336435
+      IF_Map_Node_L1_to_L2_05_20: 8162503222800930566
+      IF_Map_Node_L1_to_L2_05_21: 1189842721248179799
+      IF_Map_Node_L1_to_L2_05_22: 4311267945574517481
+      IF_Map_Node_L1_to_L2_05_23: 1251854019370416564
+      IF_Map_Node_L1_to_L2_05_24: 6107688363899962377
+      IF_Map_Node_L1_to_L2_05_25: -6097345605387211827
+      IF_Map_Node_L1_to_L2_05_26: 1215534808744846766
+      IF_Map_Node_L1_to_L2_05_27: 1591835515696433001
+      IF_Map_Node_L1_to_L2_05_28: -3288466700325815959
+      IF_Map_Node_L1_to_L2_05_29: 749315047422220541
+      IF_Map_Node_L1_to_L2_05_3: -3589831234427673319
+      IF_Map_Node_L1_to_L2_05_30: 4514365527089811426
+      IF_Map_Node_L1_to_L2_05_31: -4250237663279819637
+      IF_Map_Node_L1_to_L2_05_32: 5520059636210996301
+      IF_Map_Node_L1_to_L2_05_4: -5233544224990517734
+      IF_Map_Node_L1_to_L2_05_5: -4318531939655035141
+      IF_Map_Node_L1_to_L2_05_6: -6169445561900559824
+      IF_Map_Node_L1_to_L2_05_7: 7062549186679115653
+      IF_Map_Node_L1_to_L2_05_8: -7232605015341555616
+      IF_Map_Node_L1_to_L2_05_9: 7080719709385332160
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

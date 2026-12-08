@@ -1,0 +1,298 @@
+fileFormatVersion: 2
+guid: e408cc3e5b6e5c741886f5e3b59e3b1e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8184809656839595839
+    second: IF_Player_IdleShotgun_Right_v01_0
+  - first:
+      213: -5535380824339457652
+    second: IF_Player_IdleShotgun_Right_v01_1
+  - first:
+      213: 6981026045157467557
+    second: IF_Player_IdleShotgun_Right_v01_2
+  - first:
+      213: -7967163338572054378
+    second: IF_Player_IdleShotgun_Right_v01_3
+  - first:
+      213: -5871148224244849398
+    second: IF_Player_IdleShotgun_Right_v01_4
+  - first:
+      213: 1707761197282180758
+    second: IF_Player_IdleShotgun_Right_v01_5
+  - first:
+      213: 2878946977166176753
+    second: IF_Player_IdleShotgun_Right_v01_6
+  - first:
+      213: 1939624413818052656
+    second: IF_Player_IdleShotgun_Right_v01_7
+  - first:
+      213: -6017980847534478205
+    second: IF_Player_IdleShotgun_Right_v01_8
+  - first:
+      213: 7169623724744540919
+    second: IF_Player_IdleShotgun_Right_v01_9
+  - first:
+      213: 3162664989239362164
+    second: IF_Player_IdleShotgun_Right_v01_10
+  - first:
+      213: 9064704082718738248
+    second: IF_Player_IdleShotgun_Right_v01_11
+  - first:
+      213: -2218567656007030001
+    second: IF_Player_IdleShotgun_Right_v01_12
+  - first:
+      213: 6851587967032561775
+    second: IF_Player_IdleShotgun_Right_v01_13
+  - first:
+      213: 3873207011363293684
+    second: IF_Player_IdleShotgun_Right_v01_14
+  - first:
+      213: 4557553003098874844
+    second: IF_Player_IdleShotgun_Right_v01_15
+  - first:
+      213: 817686210255475448
+    second: IF_Player_IdleShotgun_Right_v01_16
+  - first:
+      213: 8138450242681037330
+    second: IF_Player_IdleShotgun_Right_v01_17
+  - first:
+      213: 7546925001853728965
+    second: IF_Player_IdleShotgun_Right_v01_18
+  - first:
+      213: 2427071418956141688
+    second: IF_Player_IdleShotgun_Right_v01_19
+  - first:
+      213: 6264747315134590726
+    second: IF_Player_IdleShotgun_Right_v01_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IF_Player_IdleShotgun_Right_v01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874e3b4380f640b1aef3457c33c186d4
+      internalID: -8184809656839595839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Player_IdleShotgun_Right_v01_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38935a5757647739f18dab4b89d41af
+      internalID: -5535380824339457652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Player_IdleShotgun_Right_v01_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d50a53eee14bbc8a43883b38715bd3
+      internalID: 6981026045157467557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Player_IdleShotgun_Right_v01_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a3adc52ef34176b30a53e842149ce4
+      internalID: -7967163338572054378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IF_Player_IdleShotgun_Right_v01_0: -8184809656839595839
+      IF_Player_IdleShotgun_Right_v01_1: -5535380824339457652
+      IF_Player_IdleShotgun_Right_v01_2: 6981026045157467557
+      IF_Player_IdleShotgun_Right_v01_3: -7967163338572054378
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

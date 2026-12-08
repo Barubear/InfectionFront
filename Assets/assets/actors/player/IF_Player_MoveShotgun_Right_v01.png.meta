@@ -1,0 +1,476 @@
+fileFormatVersion: 2
+guid: dc9889727743d6042bc09f4a385dba34
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 910483147807940788
+    second: IF_Player_MoveShotgun_Right_v01_0
+  - first:
+      213: -6637163453685992399
+    second: IF_Player_MoveShotgun_Right_v01_1
+  - first:
+      213: -6197639116128435611
+    second: IF_Player_MoveShotgun_Right_v01_2
+  - first:
+      213: 542677131805178844
+    second: IF_Player_MoveShotgun_Right_v01_3
+  - first:
+      213: 4567342338180771222
+    second: IF_Player_MoveShotgun_Right_v01_4
+  - first:
+      213: 884154791420436141
+    second: IF_Player_MoveShotgun_Right_v01_5
+  - first:
+      213: -3446260552367187974
+    second: IF_Player_MoveShotgun_Right_v01_6
+  - first:
+      213: 5931026687721692859
+    second: IF_Player_MoveShotgun_Right_v01_7
+  - first:
+      213: -8620260021838629041
+    second: IF_Player_MoveShotgun_Right_v01_8
+  - first:
+      213: -4025596927688032099
+    second: IF_Player_MoveShotgun_Right_v01_9
+  - first:
+      213: 1906292343061757096
+    second: IF_Player_MoveShotgun_Right_v01_10
+  - first:
+      213: 1291664895570014568
+    second: IF_Player_MoveShotgun_Right_v01_11
+  - first:
+      213: -5705143765452607225
+    second: IF_Player_MoveShotgun_Right_v01_12
+  - first:
+      213: 5593133300307266009
+    second: IF_Player_MoveShotgun_Right_v01_13
+  - first:
+      213: 127158881526300639
+    second: IF_Player_MoveShotgun_Right_v01_14
+  - first:
+      213: -7222464468024446220
+    second: IF_Player_MoveShotgun_Right_v01_15
+  - first:
+      213: 2437570084822922521
+    second: IF_Player_MoveShotgun_Right_v01_16
+  - first:
+      213: -3236922504929243652
+    second: IF_Player_MoveShotgun_Right_v01_17
+  - first:
+      213: 1994745268215927364
+    second: IF_Player_MoveShotgun_Right_v01_18
+  - first:
+      213: -16914774803164571
+    second: IF_Player_MoveShotgun_Right_v01_19
+  - first:
+      213: -1551982935272615598
+    second: IF_Player_MoveShotgun_Right_v01_20
+  - first:
+      213: 52616003567284177
+    second: IF_Player_MoveShotgun_Right_v01_21
+  - first:
+      213: -6084081960186033156
+    second: IF_Player_MoveShotgun_Right_v01_22
+  - first:
+      213: 4712832327702756222
+    second: IF_Player_MoveShotgun_Right_v01_23
+  - first:
+      213: 5012772567633336660
+    second: IF_Player_MoveShotgun_Right_v01_24
+  - first:
+      213: 3253880020990949097
+    second: IF_Player_MoveShotgun_Right_v01_25
+  - first:
+      213: -3588941046295830440
+    second: IF_Player_MoveShotgun_Right_v01_26
+  - first:
+      213: -566648224321166889
+    second: IF_Player_MoveShotgun_Right_v01_27
+  - first:
+      213: -5659510459913328661
+    second: IF_Player_MoveShotgun_Right_v01_28
+  - first:
+      213: 537814776945976827
+    second: IF_Player_MoveShotgun_Right_v01_29
+  - first:
+      213: 2324836210200748756
+    second: IF_Player_MoveShotgun_Right_v01_30
+  - first:
+      213: 7185773106493662981
+    second: IF_Player_MoveShotgun_Right_v01_31
+  - first:
+      213: 4267146582497273015
+    second: IF_Player_MoveShotgun_Right_v01_32
+  - first:
+      213: -6424690709478820679
+    second: IF_Player_MoveShotgun_Right_v01_33
+  - first:
+      213: -1999167208692722420
+    second: IF_Player_MoveShotgun_Right_v01_34
+  - first:
+      213: -4083462106232766541
+    second: IF_Player_MoveShotgun_Right_v01_35
+  - first:
+      213: 1248276312109095397
+    second: IF_Player_MoveShotgun_Right_v01_36
+  - first:
+      213: -4696439179007377764
+    second: IF_Player_MoveShotgun_Right_v01_37
+  - first:
+      213: 7163996479237231754
+    second: IF_Player_MoveShotgun_Right_v01_38
+  - first:
+      213: -6579249951172156339
+    second: IF_Player_MoveShotgun_Right_v01_39
+  - first:
+      213: -6727341583698559491
+    second: IF_Player_MoveShotgun_Right_v01_40
+  - first:
+      213: -9149082553782596575
+    second: IF_Player_MoveShotgun_Right_v01_41
+  - first:
+      213: -359862189271358142
+    second: IF_Player_MoveShotgun_Right_v01_42
+  - first:
+      213: -7746322191237232386
+    second: IF_Player_MoveShotgun_Right_v01_43
+  - first:
+      213: -5918785175762420139
+    second: IF_Player_MoveShotgun_Right_v01_44
+  - first:
+      213: -1931097003983221929
+    second: IF_Player_MoveShotgun_Right_v01_45
+  - first:
+      213: 7506205137623821249
+    second: IF_Player_MoveShotgun_Right_v01_46
+  - first:
+      213: 3679145676458193625
+    second: IF_Player_MoveShotgun_Right_v01_47
+  - first:
+      213: 917466047198243383
+    second: IF_Player_MoveShotgun_Right_v01_48
+  - first:
+      213: 6923084523692150066
+    second: IF_Player_MoveShotgun_Right_v01_49
+  - first:
+      213: 2214447272778949626
+    second: IF_Player_MoveShotgun_Right_v01_50
+  - first:
+      213: -3181470021747867666
+    second: IF_Player_MoveShotgun_Right_v01_51
+  - first:
+      213: 3665036016772367233
+    second: IF_Player_MoveShotgun_Right_v01_52
+  - first:
+      213: 3166834253279507752
+    second: IF_Player_MoveShotgun_Right_v01_53
+  - first:
+      213: -8170537286549035257
+    second: IF_Player_MoveShotgun_Right_v01_54
+  - first:
+      213: 8481395469090769498
+    second: IF_Player_MoveShotgun_Right_v01_55
+  - first:
+      213: -8869939051419220158
+    second: IF_Player_MoveShotgun_Right_v01_56
+  - first:
+      213: -6780379268597538894
+    second: IF_Player_MoveShotgun_Right_v01_57
+  - first:
+      213: 503781263970314143
+    second: IF_Player_MoveShotgun_Right_v01_58
+  - first:
+      213: 7832830089016925037
+    second: IF_Player_MoveShotgun_Right_v01_59
+  - first:
+      213: -4439190729177869954
+    second: IF_Player_MoveShotgun_Right_v01_60
+  - first:
+      213: 3941354018815875986
+    second: IF_Player_MoveShotgun_Right_v01_61
+  - first:
+      213: -4803826125998009957
+    second: IF_Player_MoveShotgun_Right_v01_62
+  - first:
+      213: 4023823046619758783
+    second: IF_Player_MoveShotgun_Right_v01_63
+  - first:
+      213: -273307391407015572
+    second: IF_Player_MoveShotgun_Right_v01_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IF_Player_MoveShotgun_Right_v01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136cb8c35c2a44e189aa4bf2aadc83f8
+      internalID: 910483147807940788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Player_MoveShotgun_Right_v01_1
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59d1280933f4ad39e8e83e368c15326
+      internalID: -6637163453685992399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Player_MoveShotgun_Right_v01_2
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6aa5c05850e481194d05eb092169c95
+      internalID: -6197639116128435611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Player_MoveShotgun_Right_v01_3
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66e1ec87a644aae9cdc20a70d0be373
+      internalID: 542677131805178844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Player_MoveShotgun_Right_v01_4
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37ee3f15bf54affa780fca3a632f84c
+      internalID: 4567342338180771222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Player_MoveShotgun_Right_v01_5
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c37146520bf43959e55c1ab2405c2c5
+      internalID: 884154791420436141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IF_Player_MoveShotgun_Right_v01_0: 910483147807940788
+      IF_Player_MoveShotgun_Right_v01_1: -6637163453685992399
+      IF_Player_MoveShotgun_Right_v01_2: -6197639116128435611
+      IF_Player_MoveShotgun_Right_v01_3: 542677131805178844
+      IF_Player_MoveShotgun_Right_v01_4: 4567342338180771222
+      IF_Player_MoveShotgun_Right_v01_5: 884154791420436141
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

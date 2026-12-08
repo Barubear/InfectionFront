@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0729aeef30f33084a896b3aa009708ff, type: 3}
+  m_Name: InfectionFrontArt
+  m_EditorClassIdentifier:
+  battleGrounds:
+  - {fileID: 2800000, guid: 8c7c079f392fa7d469bb95d599e63cd5, type: 3}
+  - {fileID: 2800000, guid: 07f0b3fa418dd194da2af965bca0d33d, type: 3}
+  - {fileID: 2800000, guid: 95761a8a62e5fdc48bcd28e7d64f17e5, type: 3}
+  - {fileID: 2800000, guid: 86a697dd8142cde459fd7484d24fbad9, type: 3}
+  nodeIcons:
+  - {fileID: 2800000, guid: 62ff80affec87c6459b983e2601a2b5e, type: 3}
+  - {fileID: 2800000, guid: 44bb29c93d53c054a81836cb4f207aa8, type: 3}
+  - {fileID: 2800000, guid: e474c0249de38ee49a863bb9a8ff540d, type: 3}
+  - {fileID: 2800000, guid: e594bb38cb0a9f84ea598ddb684bd857, type: 3}
+  - {fileID: 2800000, guid: 977c427bfb41a93499e5e3c726da5045, type: 3}
+  bossMark: {fileID: 2800000, guid: f3cf9b988d5469f419a0adc6a93b7db8, type: 3}
+  battleDecor:
+  - {fileID: 6826399470781353166, guid: 0ffda1e426f6bba4084ced10f78d26ba, type: 3}
+  - {fileID: 2819686121402983322, guid: 0ffda1e426f6bba4084ced10f78d26ba, type: 3}
+  - {fileID: -5102912581321099358, guid: 0ffda1e426f6bba4084ced10f78d26ba, type: 3}
+  - {fileID: -6860304574654884300, guid: 0ffda1e426f6bba4084ced10f78d26ba, type: 3}
+  uiTextures:
+  - {fileID: 2800000, guid: de293f169fa830a488cfa2c1a7814530, type: 3}
+  - {fileID: 2800000, guid: 0d33c200c4be45449bfc871be4353bb4, type: 3}
+  - {fileID: 2800000, guid: 0e91ceb3d18fa2f459b5839e176cab35, type: 3}
+  - {fileID: 2800000, guid: 145bf9f0a452d01419b2e94757a57a1c, type: 3}
+  - {fileID: 2800000, guid: ab9d01b422903cf488c7118874023650, type: 3}
+  - {fileID: 2800000, guid: 4ed290020c922ae4ca5bb8b7ea5727f9, type: 3}
+  - {fileID: 2800000, guid: 4dc5ca1bf6a0cd24c95807409dd55939, type: 3}
+  - {fileID: 2800000, guid: 73a86412108928d4eb07522cf72f8c47, type: 3}
+  - {fileID: 2800000, guid: b3de6a98e1a6e5c4cbcecf10b1e129e9, type: 3}
+  - {fileID: 2800000, guid: f05a85d4cad20204ebc9743584eb749c, type: 3}
+  - {fileID: 2800000, guid: da465957aadf88b4894061d365b0e41b, type: 3}
+  uiUV:
+  - {x: 0.04704944178628389, y: 0.03827751196172249, z: 0.9066985645933014, w: 0.9146730462519936}
+  - {x: 0.0027624309392265192, y: 0.3342541436464088, z: 0.3305709023941068, w: 0.31353591160220995}
+  - {x: 0.20414673046251994, y: 0.21850079744816586, z: 0.5917065390749602, w: 0.5127591706539075}
+  - {x: 0.1283891547049442, y: 0.10446570972886762, z: 0.7416267942583732, w: 0.7926634768740032}
+  - {x: 0.056640625, y: 0.234375, z: 0.8860677083333334, w: 0.4521484375}
+  - {x: 0.0625, y: 0.2724609375, z: 0.8717447916666666, w: 0.357421875}
+  - {x: 0.11961722488038277, y: 0.19298245614035087, z: 0.7607655502392344, w: 0.5023923444976076}
+  - {x: 0.36762360446570974, y: 0.10526315789473684, z: 0.2647527910685805, w: 0.7607655502392344}
+  - {x: 0.37161084529505584, y: 0.37799043062200954, z: 0.2567783094098884, w: 0.26555023923444976}
+  - {x: 0.0, y: 0.4350828729281768, z: 0.3333333333333333, w: 0.13259668508287292}
+  - {x: 0.0, y: 0.0, z: 1.0, w: 1.0}
+  cover: {fileID: 2800000, guid: eff54015a1beba44e8625f9429ebc7d2, type: 3}
+  strategyBackground: {fileID: 2800000, guid: 297427c036af92b499ae775a5b29fcb7, type: 3}
+  connection: {fileID: 2800000, guid: ab3251c235dcfee4c8730d38785d9045, type: 3}
+  connectionUV: {x: 0.0, y: 0.47630522088353416, z: 1.0, w: 0.03775100401606426}
+  titleLogo: {fileID: 2800000, guid: aab439b83fb9d0f4b87c1d32c422a4b3, type: 3}
+  titleLogoUV: {x: 0.0036344755970924196, y: 0.0, z: 0.9927310488058152, w: 0.9987745098039216}
+  uiFont: {fileID: 12800000, guid: 9697c3cf1cab7174090a0637b7bbe0bd, type: 3}

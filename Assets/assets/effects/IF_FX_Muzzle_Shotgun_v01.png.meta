@@ -1,0 +1,371 @@
+fileFormatVersion: 2
+guid: d580df3672873d642825031887179567
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4931473893177189612
+    second: IF_FX_Muzzle_Shotgun_v01_0
+  - first:
+      213: -7748770700309399299
+    second: IF_FX_Muzzle_Shotgun_v01_1
+  - first:
+      213: -8544923265571602213
+    second: IF_FX_Muzzle_Shotgun_v01_2
+  - first:
+      213: -2985282426185482728
+    second: IF_FX_Muzzle_Shotgun_v01_3
+  - first:
+      213: -7109584623251326574
+    second: IF_FX_Muzzle_Shotgun_v01_4
+  - first:
+      213: 3930765789850615212
+    second: IF_FX_Muzzle_Shotgun_v01_5
+  - first:
+      213: 6751560347617395357
+    second: IF_FX_Muzzle_Shotgun_v01_6
+  - first:
+      213: -9164049751876513570
+    second: IF_FX_Muzzle_Shotgun_v01_7
+  - first:
+      213: 2302698350642139466
+    second: IF_FX_Muzzle_Shotgun_v01_8
+  - first:
+      213: 8278690334926505808
+    second: IF_FX_Muzzle_Shotgun_v01_9
+  - first:
+      213: -8524783304647577417
+    second: IF_FX_Muzzle_Shotgun_v01_10
+  - first:
+      213: 4918349351808015355
+    second: IF_FX_Muzzle_Shotgun_v01_11
+  - first:
+      213: 2174764710689790567
+    second: IF_FX_Muzzle_Shotgun_v01_12
+  - first:
+      213: -7239005780058625290
+    second: IF_FX_Muzzle_Shotgun_v01_13
+  - first:
+      213: -3580913711512970739
+    second: IF_FX_Muzzle_Shotgun_v01_14
+  - first:
+      213: 3715699975572389007
+    second: IF_FX_Muzzle_Shotgun_v01_15
+  - first:
+      213: 5423892061553169977
+    second: IF_FX_Muzzle_Shotgun_v01_16
+  - first:
+      213: 3865360617232018250
+    second: IF_FX_Muzzle_Shotgun_v01_17
+  - first:
+      213: -4560789054838903967
+    second: IF_FX_Muzzle_Shotgun_v01_18
+  - first:
+      213: -7452566497393943512
+    second: IF_FX_Muzzle_Shotgun_v01_19
+  - first:
+      213: 182279354449612822
+    second: IF_FX_Muzzle_Shotgun_v01_20
+  - first:
+      213: -3818869442683504442
+    second: IF_FX_Muzzle_Shotgun_v01_21
+  - first:
+      213: -660586744729198615
+    second: IF_FX_Muzzle_Shotgun_v01_22
+  - first:
+      213: 9113820036318244852
+    second: IF_FX_Muzzle_Shotgun_v01_23
+  - first:
+      213: -6882557894302775502
+    second: IF_FX_Muzzle_Shotgun_v01_24
+  - first:
+      213: 2332210027119091364
+    second: IF_FX_Muzzle_Shotgun_v01_25
+  - first:
+      213: -3024021102894207730
+    second: IF_FX_Muzzle_Shotgun_v01_26
+  - first:
+      213: 7923208605168041498
+    second: IF_FX_Muzzle_Shotgun_v01_27
+  - first:
+      213: -8640660819330184058
+    second: IF_FX_Muzzle_Shotgun_v01_28
+  - first:
+      213: 7004584227677823141
+    second: IF_FX_Muzzle_Shotgun_v01_29
+  - first:
+      213: -4409569343680443384
+    second: IF_FX_Muzzle_Shotgun_v01_30
+  - first:
+      213: 4932793548157766023
+    second: IF_FX_Muzzle_Shotgun_v01_31
+  - first:
+      213: 5503382968366467992
+    second: IF_FX_Muzzle_Shotgun_v01_32
+  - first:
+      213: -5382704091626181946
+    second: IF_FX_Muzzle_Shotgun_v01_33
+  - first:
+      213: -7715769339703061069
+    second: IF_FX_Muzzle_Shotgun_v01_34
+  - first:
+      213: 2577576486765272141
+    second: IF_FX_Muzzle_Shotgun_v01_35
+  - first:
+      213: 9012307491264045626
+    second: IF_FX_Muzzle_Shotgun_v01_36
+  - first:
+      213: -3765539207101972537
+    second: IF_FX_Muzzle_Shotgun_v01_37
+  - first:
+      213: 2006149205725727325
+    second: IF_FX_Muzzle_Shotgun_v01_38
+  - first:
+      213: 5721035329875712145
+    second: IF_FX_Muzzle_Shotgun_v01_39
+  - first:
+      213: 7961813707606728031
+    second: IF_FX_Muzzle_Shotgun_v01_40
+  - first:
+      213: -2884149446821522779
+    second: IF_FX_Muzzle_Shotgun_v01_41
+  - first:
+      213: -3106265703717239130
+    second: IF_FX_Muzzle_Shotgun_v01_42
+  - first:
+      213: 6062841246075480024
+    second: IF_FX_Muzzle_Shotgun_v01_43
+  - first:
+      213: 2875383471183344716
+    second: IF_FX_Muzzle_Shotgun_v01_44
+  - first:
+      213: -4125895758946224246
+    second: IF_FX_Muzzle_Shotgun_v01_45
+  - first:
+      213: 2586808330870039165
+    second: IF_FX_Muzzle_Shotgun_v01_46
+  - first:
+      213: -5258948169499890849
+    second: IF_FX_Muzzle_Shotgun_v01_47
+  - first:
+      213: -8947425761886336461
+    second: IF_FX_Muzzle_Shotgun_v01_48
+  - first:
+      213: -848129725882388981
+    second: IF_FX_Muzzle_Shotgun_v01_49
+  - first:
+      213: 7614330674735075446
+    second: IF_FX_Muzzle_Shotgun_v01_50
+  - first:
+      213: 4329438887987895095
+    second: IF_FX_Muzzle_Shotgun_v01_51
+  - first:
+      213: -2466950629271963933
+    second: IF_FX_Muzzle_Shotgun_v01_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IF_FX_Muzzle_Shotgun_v01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78b683cccb64dd096294c85becc3441
+      internalID: 4931473893177189612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_FX_Muzzle_Shotgun_v01_1
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a72391ba27450598b978c2ec81dd61
+      internalID: -7748770700309399299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_FX_Muzzle_Shotgun_v01_2
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1bcd75c66b464dbae8a553b2373780
+      internalID: -8544923265571602213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IF_FX_Muzzle_Shotgun_v01_0: 4931473893177189612
+      IF_FX_Muzzle_Shotgun_v01_1: -7748770700309399299
+      IF_FX_Muzzle_Shotgun_v01_2: -8544923265571602213
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

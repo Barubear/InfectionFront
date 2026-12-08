@@ -1,0 +1,303 @@
+fileFormatVersion: 2
+guid: 389a3e8bfe01e8a4eacf37688b0c9cad
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1092756064470305878
+    second: IF_Zombie_Boss_Hurt_Right_v01_0
+  - first:
+      213: 4590278156413543042
+    second: IF_Zombie_Boss_Hurt_Right_v01_1
+  - first:
+      213: -422581797802906889
+    second: IF_Zombie_Boss_Hurt_Right_v01_2
+  - first:
+      213: -8211831210378025916
+    second: IF_Zombie_Boss_Hurt_Right_v01_3
+  - first:
+      213: -4905198933132520579
+    second: IF_Zombie_Boss_Hurt_Right_v01_4
+  - first:
+      213: 1642000177202876668
+    second: IF_Zombie_Boss_Hurt_Right_v01_5
+  - first:
+      213: 733881504303745681
+    second: IF_Zombie_Boss_Hurt_Right_v01_6
+  - first:
+      213: 4310955902480079145
+    second: IF_Zombie_Boss_Hurt_Right_v01_7
+  - first:
+      213: -2783369453956480924
+    second: IF_Zombie_Boss_Hurt_Right_v01_8
+  - first:
+      213: 40160855157961815
+    second: IF_Zombie_Boss_Hurt_Right_v01_9
+  - first:
+      213: -3757696028666156592
+    second: IF_Zombie_Boss_Hurt_Right_v01_10
+  - first:
+      213: -2747344208445481784
+    second: IF_Zombie_Boss_Hurt_Right_v01_11
+  - first:
+      213: -163462873487073351
+    second: IF_Zombie_Boss_Hurt_Right_v01_12
+  - first:
+      213: 5482595082970416101
+    second: IF_Zombie_Boss_Hurt_Right_v01_13
+  - first:
+      213: -2748573864619362656
+    second: IF_Zombie_Boss_Hurt_Right_v01_14
+  - first:
+      213: -1895731359594471920
+    second: IF_Zombie_Boss_Hurt_Right_v01_15
+  - first:
+      213: -5161351299812797012
+    second: IF_Zombie_Boss_Hurt_Right_v01_16
+  - first:
+      213: -4579178428119179124
+    second: IF_Zombie_Boss_Hurt_Right_v01_17
+  - first:
+      213: -4122813565484919360
+    second: IF_Zombie_Boss_Hurt_Right_v01_18
+  - first:
+      213: 2833173145242347037
+    second: IF_Zombie_Boss_Hurt_Right_v01_19
+  - first:
+      213: 4118141497146712852
+    second: IF_Zombie_Boss_Hurt_Right_v01_20
+  - first:
+      213: 8296703813944493007
+    second: IF_Zombie_Boss_Hurt_Right_v01_21
+  - first:
+      213: 1486930619931785171
+    second: IF_Zombie_Boss_Hurt_Right_v01_22
+  - first:
+      213: -2140497135292279536
+    second: IF_Zombie_Boss_Hurt_Right_v01_23
+  - first:
+      213: 749235729803787502
+    second: IF_Zombie_Boss_Hurt_Right_v01_24
+  - first:
+      213: 4593917895330819507
+    second: IF_Zombie_Boss_Hurt_Right_v01_25
+  - first:
+      213: -5113562693043534480
+    second: IF_Zombie_Boss_Hurt_Right_v01_26
+  - first:
+      213: 8888643866811495849
+    second: IF_Zombie_Boss_Hurt_Right_v01_27
+  - first:
+      213: 910646386995297890
+    second: IF_Zombie_Boss_Hurt_Right_v01_28
+  - first:
+      213: 6675687931343775469
+    second: IF_Zombie_Boss_Hurt_Right_v01_29
+  - first:
+      213: -409952958449022056
+    second: IF_Zombie_Boss_Hurt_Right_v01_30
+  - first:
+      213: 7936824647145959304
+    second: IF_Zombie_Boss_Hurt_Right_v01_31
+  - first:
+      213: 5201204480837469139
+    second: IF_Zombie_Boss_Hurt_Right_v01_32
+  - first:
+      213: 1820078501637792390
+    second: IF_Zombie_Boss_Hurt_Right_v01_33
+  - first:
+      213: 4786555282004755473
+    second: IF_Zombie_Boss_Hurt_Right_v01_34
+  - first:
+      213: 8711783666714295494
+    second: IF_Zombie_Boss_Hurt_Right_v01_35
+  - first:
+      213: 7661724978512340606
+    second: IF_Zombie_Boss_Hurt_Right_v01_36
+  - first:
+      213: -1610957542755673593
+    second: IF_Zombie_Boss_Hurt_Right_v01_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IF_Zombie_Boss_Hurt_Right_v01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 887
+        height: 887
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c294ed98e764bdbb61cfab5de5c071f
+      internalID: 1092756064470305878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Boss_Hurt_Right_v01_1
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 0
+        width: 887
+        height: 887
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0285d0eb1294503974eef5f3d074352
+      internalID: 4590278156413543042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IF_Zombie_Boss_Hurt_Right_v01_0: 1092756064470305878
+      IF_Zombie_Boss_Hurt_Right_v01_1: 4590278156413543042
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,355 @@
+fileFormatVersion: 2
+guid: b9021ec75a4c8ab4cb2321f8edd6ac26
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8573449022656214174
+    second: IF_Zombie_Boss_Death_Right_v01_0
+  - first:
+      213: -8051553083289401241
+    second: IF_Zombie_Boss_Death_Right_v01_1
+  - first:
+      213: -7320493759062256741
+    second: IF_Zombie_Boss_Death_Right_v01_2
+  - first:
+      213: 6174203055406202569
+    second: IF_Zombie_Boss_Death_Right_v01_3
+  - first:
+      213: -4715573883236295308
+    second: IF_Zombie_Boss_Death_Right_v01_4
+  - first:
+      213: 8274369367613629658
+    second: IF_Zombie_Boss_Death_Right_v01_5
+  - first:
+      213: -6508680522119189620
+    second: IF_Zombie_Boss_Death_Right_v01_6
+  - first:
+      213: -9109816497127568590
+    second: IF_Zombie_Boss_Death_Right_v01_7
+  - first:
+      213: 5603428587690524742
+    second: IF_Zombie_Boss_Death_Right_v01_8
+  - first:
+      213: -7428516878215813938
+    second: IF_Zombie_Boss_Death_Right_v01_9
+  - first:
+      213: 2466305328845232699
+    second: IF_Zombie_Boss_Death_Right_v01_10
+  - first:
+      213: -4404679507931475840
+    second: IF_Zombie_Boss_Death_Right_v01_11
+  - first:
+      213: -8996402027538839469
+    second: IF_Zombie_Boss_Death_Right_v01_12
+  - first:
+      213: -1417697929062221934
+    second: IF_Zombie_Boss_Death_Right_v01_13
+  - first:
+      213: -7075913722373173829
+    second: IF_Zombie_Boss_Death_Right_v01_14
+  - first:
+      213: -346752969717562818
+    second: IF_Zombie_Boss_Death_Right_v01_15
+  - first:
+      213: -5599740636752103694
+    second: IF_Zombie_Boss_Death_Right_v01_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IF_Zombie_Boss_Death_Right_v01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 444
+        width: 187
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94f75746720bf670800000000000000
+      internalID: 8573449022656214174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Boss_Death_Right_v01_1
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 444
+        width: 187
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76885543123234090800000000000000
+      internalID: -8051553083289401241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Boss_Death_Right_v01_2
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 444
+        width: 187
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9351a636b1686a90800000000000000
+      internalID: -7320493759062256741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Boss_Death_Right_v01_3
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 444
+        width: 187
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce3e9077fc2fa550800000000000000
+      internalID: 6174203055406202569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Boss_Death_Right_v01_4
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 444
+        width: 197
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d5791998aee8eb0800000000000000
+      internalID: -4715573883236295308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Boss_Death_Right_v01_5
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 445
+        width: 187
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4ebf0b91774d270800000000000000
+      internalID: 8274369367613629658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IF_Zombie_Boss_Death_Right_v01_6
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 444
+        width: 187
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8be492bc858ca5a0800000000000000
+      internalID: -6508680522119189620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f3bf98715de484b4e9e854d7d82b63d8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IF_Zombie_Boss_Death_Right_v01_0: 8573449022656214174
+      IF_Zombie_Boss_Death_Right_v01_1: -8051553083289401241
+      IF_Zombie_Boss_Death_Right_v01_2: -7320493759062256741
+      IF_Zombie_Boss_Death_Right_v01_3: 6174203055406202569
+      IF_Zombie_Boss_Death_Right_v01_4: -4715573883236295308
+      IF_Zombie_Boss_Death_Right_v01_5: 8274369367613629658
+      IF_Zombie_Boss_Death_Right_v01_6: -6508680522119189620
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

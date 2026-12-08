@@ -1,0 +1,247 @@
+fileFormatVersion: 2
+guid: 44bb29c93d53c054a81836cb4f207aa8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6962591171122293043
+    second: IF_Map_Node_L1_v01_0
+  - first:
+      213: 190336387985930935
+    second: IF_Map_Node_L1_v01_1
+  - first:
+      213: -2551520092718080381
+    second: IF_Map_Node_L1_v01_2
+  - first:
+      213: 2127132581833008784
+    second: IF_Map_Node_L1_v01_3
+  - first:
+      213: 2706374795641569039
+    second: IF_Map_Node_L1_v01_4
+  - first:
+      213: 4192693609325968445
+    second: IF_Map_Node_L1_v01_5
+  - first:
+      213: 6315544297079026546
+    second: IF_Map_Node_L1_v01_6
+  - first:
+      213: 2033214453313278519
+    second: IF_Map_Node_L1_v01_7
+  - first:
+      213: 8590645602792190309
+    second: IF_Map_Node_L1_v01_8
+  - first:
+      213: 156988096481009127
+    second: IF_Map_Node_L1_v01_9
+  - first:
+      213: -330822383481581125
+    second: IF_Map_Node_L1_v01_10
+  - first:
+      213: -773990956832987261
+    second: IF_Map_Node_L1_v01_11
+  - first:
+      213: -3632400923707820492
+    second: IF_Map_Node_L1_v01_12
+  - first:
+      213: -423142519504839855
+    second: IF_Map_Node_L1_v01_13
+  - first:
+      213: -4578316328316752158
+    second: IF_Map_Node_L1_v01_14
+  - first:
+      213: -3571608324749339466
+    second: IF_Map_Node_L1_v01_15
+  - first:
+      213: -2904605125307350723
+    second: IF_Map_Node_L1_v01_16
+  - first:
+      213: -7872090645663749660
+    second: IF_Map_Node_L1_v01_17
+  - first:
+      213: -4331934441403957031
+    second: IF_Map_Node_L1_v01_18
+  - first:
+      213: -2382420442441155250
+    second: IF_Map_Node_L1_v01_19
+  - first:
+      213: -6788848775738339093
+    second: IF_Map_Node_L1_v01_20
+  - first:
+      213: -7162682837176088428
+    second: IF_Map_Node_L1_v01_21
+  - first:
+      213: 7484271835510703748
+    second: IF_Map_Node_L1_v01_22
+  - first:
+      213: 2603203237269219909
+    second: IF_Map_Node_L1_v01_23
+  - first:
+      213: -5550731601072691133
+    second: IF_Map_Node_L1_v01_24
+  - first:
+      213: 8416938517211612770
+    second: IF_Map_Node_L1_v01_25
+  - first:
+      213: 4911325788076497454
+    second: IF_Map_Node_L1_v01_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IF_Map_Node_L1_v01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1254
+        height: 1254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef69e78e91ac4305b2efb5dfb32ebd3c
+      internalID: 6962591171122293043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IF_Map_Node_L1_v01_0: 6962591171122293043
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,313 @@
+fileFormatVersion: 2
+guid: e9fbceaeca068344d8f1fbb1719858e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3958904594204386593
+    second: IF_FX_Pellet_v01_0
+  - first:
+      213: 8406481415292623685
+    second: IF_FX_Pellet_v01_1
+  - first:
+      213: 2290079505008947900
+    second: IF_FX_Pellet_v01_2
+  - first:
+      213: 8837004890193765899
+    second: IF_FX_Pellet_v01_3
+  - first:
+      213: -8387403092337857963
+    second: IF_FX_Pellet_v01_4
+  - first:
+      213: 3854507440234332293
+    second: IF_FX_Pellet_v01_5
+  - first:
+      213: 3644192081601618866
+    second: IF_FX_Pellet_v01_6
+  - first:
+      213: -5534969988755047785
+    second: IF_FX_Pellet_v01_7
+  - first:
+      213: 3187156951284108412
+    second: IF_FX_Pellet_v01_8
+  - first:
+      213: 325071364160512323
+    second: IF_FX_Pellet_v01_9
+  - first:
+      213: 7709497225565554308
+    second: IF_FX_Pellet_v01_10
+  - first:
+      213: -8483727024834873118
+    second: IF_FX_Pellet_v01_11
+  - first:
+      213: -6147795708994129823
+    second: IF_FX_Pellet_v01_12
+  - first:
+      213: 5333560581973472881
+    second: IF_FX_Pellet_v01_13
+  - first:
+      213: 2114664746030585776
+    second: IF_FX_Pellet_v01_14
+  - first:
+      213: -5635634928937395270
+    second: IF_FX_Pellet_v01_15
+  - first:
+      213: 3961002791576723933
+    second: IF_FX_Pellet_v01_16
+  - first:
+      213: 9048431353021352602
+    second: IF_FX_Pellet_v01_17
+  - first:
+      213: 9055159196889328839
+    second: IF_FX_Pellet_v01_18
+  - first:
+      213: 5287187709655034563
+    second: IF_FX_Pellet_v01_19
+  - first:
+      213: -7048443595630790270
+    second: IF_FX_Pellet_v01_20
+  - first:
+      213: 3079218445328027028
+    second: IF_FX_Pellet_v01_21
+  - first:
+      213: -869768236957979521
+    second: IF_FX_Pellet_v01_22
+  - first:
+      213: -1455008878151294652
+    second: IF_FX_Pellet_v01_23
+  - first:
+      213: 7773788601105798761
+    second: IF_FX_Pellet_v01_24
+  - first:
+      213: -5209888974067961878
+    second: IF_FX_Pellet_v01_25
+  - first:
+      213: 4942504838946405426
+    second: IF_FX_Pellet_v01_26
+  - first:
+      213: -497566836145947980
+    second: IF_FX_Pellet_v01_27
+  - first:
+      213: -6740654038011690213
+    second: IF_FX_Pellet_v01_28
+  - first:
+      213: 156979093171886740
+    second: IF_FX_Pellet_v01_29
+  - first:
+      213: 4521368250247247222
+    second: IF_FX_Pellet_v01_30
+  - first:
+      213: 7552623640380321868
+    second: IF_FX_Pellet_v01_31
+  - first:
+      213: -886238787377766124
+    second: IF_FX_Pellet_v01_32
+  - first:
+      213: -6290099876815144214
+    second: IF_FX_Pellet_v01_33
+  - first:
+      213: 8622104658567030359
+    second: IF_FX_Pellet_v01_34
+  - first:
+      213: -7079642021342506497
+    second: IF_FX_Pellet_v01_35
+  - first:
+      213: -6505448636449201789
+    second: IF_FX_Pellet_v01_36
+  - first:
+      213: -8481346424240887584
+    second: IF_FX_Pellet_v01_37
+  - first:
+      213: -7321437155323488457
+    second: IF_FX_Pellet_v01_38
+  - first:
+      213: 1139954465732429746
+    second: IF_FX_Pellet_v01_39
+  - first:
+      213: -5114928084995047962
+    second: IF_FX_Pellet_v01_40
+  - first:
+      213: 4558288124231928749
+    second: IF_FX_Pellet_v01_41
+  - first:
+      213: 3170809531967880931
+    second: IF_FX_Pellet_v01_42
+  - first:
+      213: 703667223821364135
+    second: IF_FX_Pellet_v01_43
+  - first:
+      213: 8661027721164379268
+    second: IF_FX_Pellet_v01_44
+  - first:
+      213: 4259429345980676613
+    second: IF_FX_Pellet_v01_45
+  - first:
+      213: 3869184874641489986
+    second: IF_FX_Pellet_v01_46
+  - first:
+      213: 2160700846203485624
+    second: IF_FX_Pellet_v01_47
+  - first:
+      213: 8074078704782662558
+    second: IF_FX_Pellet_v01_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IF_FX_Pellet_v01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1261
+        height: 1247
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f25135479f4050bac990ad5c844852
+      internalID: 3958904594204386593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IF_FX_Pellet_v01_0: 3958904594204386593
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

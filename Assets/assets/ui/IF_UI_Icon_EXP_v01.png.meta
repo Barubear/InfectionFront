@@ -1,0 +1,292 @@
+fileFormatVersion: 2
+guid: 145bf9f0a452d01419b2e94757a57a1c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5154983429877467621
+    second: IF_UI_Icon_EXP_v01_0
+  - first:
+      213: -7555494231362443625
+    second: IF_UI_Icon_EXP_v01_1
+  - first:
+      213: -1207377365284096321
+    second: IF_UI_Icon_EXP_v01_2
+  - first:
+      213: -434232273220984045
+    second: IF_UI_Icon_EXP_v01_3
+  - first:
+      213: 4892792444976805740
+    second: IF_UI_Icon_EXP_v01_4
+  - first:
+      213: -3085243312606019607
+    second: IF_UI_Icon_EXP_v01_5
+  - first:
+      213: -4654298341644663963
+    second: IF_UI_Icon_EXP_v01_6
+  - first:
+      213: 3364656858549304040
+    second: IF_UI_Icon_EXP_v01_7
+  - first:
+      213: -7403090200186540508
+    second: IF_UI_Icon_EXP_v01_8
+  - first:
+      213: -6479546276441343774
+    second: IF_UI_Icon_EXP_v01_9
+  - first:
+      213: 4208812793201433355
+    second: IF_UI_Icon_EXP_v01_10
+  - first:
+      213: 60806268178869047
+    second: IF_UI_Icon_EXP_v01_11
+  - first:
+      213: 4233897454660037949
+    second: IF_UI_Icon_EXP_v01_12
+  - first:
+      213: -2721941001155088899
+    second: IF_UI_Icon_EXP_v01_13
+  - first:
+      213: -8906561128068692920
+    second: IF_UI_Icon_EXP_v01_14
+  - first:
+      213: -7500617449354416786
+    second: IF_UI_Icon_EXP_v01_15
+  - first:
+      213: -5392783019527038009
+    second: IF_UI_Icon_EXP_v01_16
+  - first:
+      213: 8529470182285276214
+    second: IF_UI_Icon_EXP_v01_17
+  - first:
+      213: -6291585810120297934
+    second: IF_UI_Icon_EXP_v01_18
+  - first:
+      213: -3259156811176777895
+    second: IF_UI_Icon_EXP_v01_19
+  - first:
+      213: -4158878456167053477
+    second: IF_UI_Icon_EXP_v01_20
+  - first:
+      213: -4258685600771756120
+    second: IF_UI_Icon_EXP_v01_21
+  - first:
+      213: -8142088688841644773
+    second: IF_UI_Icon_EXP_v01_22
+  - first:
+      213: 6149716666633640913
+    second: IF_UI_Icon_EXP_v01_23
+  - first:
+      213: 481844404572776708
+    second: IF_UI_Icon_EXP_v01_24
+  - first:
+      213: 6646794796351839549
+    second: IF_UI_Icon_EXP_v01_25
+  - first:
+      213: -564372505034852773
+    second: IF_UI_Icon_EXP_v01_26
+  - first:
+      213: -8698301063550946584
+    second: IF_UI_Icon_EXP_v01_27
+  - first:
+      213: -2704089468728875330
+    second: IF_UI_Icon_EXP_v01_28
+  - first:
+      213: 8793278908821665531
+    second: IF_UI_Icon_EXP_v01_29
+  - first:
+      213: -3337756524681408863
+    second: IF_UI_Icon_EXP_v01_30
+  - first:
+      213: 3494413202590189571
+    second: IF_UI_Icon_EXP_v01_31
+  - first:
+      213: -1259717322753954674
+    second: IF_UI_Icon_EXP_v01_32
+  - first:
+      213: 3556703659631006499
+    second: IF_UI_Icon_EXP_v01_33
+  - first:
+      213: -4255027820229751354
+    second: IF_UI_Icon_EXP_v01_34
+  - first:
+      213: -2578898430256071453
+    second: IF_UI_Icon_EXP_v01_35
+  - first:
+      213: -3543057142356464199
+    second: IF_UI_Icon_EXP_v01_36
+  - first:
+      213: 8084261919819647040
+    second: IF_UI_Icon_EXP_v01_37
+  - first:
+      213: -6363269239336689872
+    second: IF_UI_Icon_EXP_v01_38
+  - first:
+      213: -1442711633021081057
+    second: IF_UI_Icon_EXP_v01_39
+  - first:
+      213: 5829165591456909859
+    second: IF_UI_Icon_EXP_v01_40
+  - first:
+      213: 1277064862992996967
+    second: IF_UI_Icon_EXP_v01_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IF_UI_Icon_EXP_v01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1254
+        height: 1254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892dee5565264d7daf1c5d1c1d37d995
+      internalID: 5154983429877467621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IF_UI_Icon_EXP_v01_0: 5154983429877467621
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

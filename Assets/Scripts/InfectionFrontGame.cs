@@ -1,0 +1,381 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+#if ENABLE_INPUT_SYSTEM
+using UnityEngine.InputSystem;
+#endif
+
+// Entire prototype is engine drawn. Assign this optional catalog to replace placeholders.
+public class InfectionFrontGame : MonoBehaviour {
+ [SerializeField] InfectionFrontArt art;
+ [SerializeField] Rect movementBounds=new Rect(65,60,830,420);
+ [SerializeField] Vector2 cameraDeadZone=new Vector2(200,120);
+ [SerializeField] float cameraFollowSpeed=7f;
+ [SerializeField] float battleBackgroundScale=2f;
+ Vector2 cameraOffset;
+
+ const int NodeCount=15; Vector2[] cityPositions; List<int>[] cityLinks;
+ enum Screen { Menu, Map, Battle, Result }
+ bool developerPanel,devMinimumDifficulty,devGuaranteedBoss;
+ bool upgradesOpen,nodePopup; float sidebarProgress; Vector2 reportScroll; GUIStyle nodeNumber;
+ Screen screen; bool paused, ended, met, muted; int[] grid,naturalGrowthTurns; bool[] bossAlive,bossKilled,bossPrev;
+ int selected,turn,level=1,points,kills,weapon,stable; float hp=80,maxHp=80,speed=180,rifleDamage=18,shotDamage=9;
+ float hurtVignette; const float HurtVignetteDuration=.65f;
+ float remaining,spawn,fire,dashCooldown,dashTime,invincible,accumulator; int difficulty,entryLevel,target,battleInfected; float xp,earned;
+ const float DifficultyScale=1.4f; float battleDifficultyScale=1; float worldHealth=1,worldDamage=1,worldSpeed=1;
+ public const float HealthPerInfected=.04f,DamagePerInfected=.03f,SpeedPerInfected=.01f;
+ int[] reloadUpgrades=new int[2];
+ static readonly float[] ClearHealPercent={0,.2f,.35f,.5f,.7f};
+ float[] reloading=new float[2]; int[] ammo=new int[2],reserve=new int[2]; Vector2 player,aim,dashDirection,mouseAim; string result="",terminal="";
+ struct DecorPlacement { public Sprite sprite; public Rect rect; }
+ readonly List<DecorPlacement> decor=new List<DecorPlacement>();
+ readonly List<Enemy> enemies=new List<Enemy>(); readonly List<Bullet> bullets=new List<Bullet>();
+ GUISkin runtimeSkin;
+ AudioSource audioSource; Texture2D white; GUIStyle title,label,small; 
+ class Enemy { public Vector2 p,knockDirection; public int type; public float hp,max,speed,attack,flash,charge,stop,knock; }
+ class Bullet { public Vector2 p,v; public float distance,damage; public bool shotgun; }
+ // Per-neighbor transmission chance, indexed by source infection level.
+ public const float Level1SpreadChance=.05f,Level2SpreadChance=.5f,Level3TwoTargetsChance=.5f;
+ public const float ShotgunKnockbackDistance=45f,ShotgunKnockbackTime=.15f,HeavyStopTime=.3f;
+ static readonly float[] times={0,20,22,24,26},intervals={0,1.15f,.82f,.58f,.43f},multipliers={0,1.05f,1.15f,1.4f,1.7f},speeds={0,1.02f,1.07f,1.16f,1.23f},damageMultipliers={0,1,1.05f,1.12f,1.2f};
+ static readonly int[] targets={0,10,15,21,26},caps={0,15,20,25,30},mag={20,6};
+ [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void Bootstrap(){if(FindFirstObjectByType<InfectionFrontGame>()==null)new GameObject("Infection Front Runtime").AddComponent<InfectionFrontGame>();}
+ void Awake(){white=Texture2D.whiteTexture; audioSource=gameObject.AddComponent<AudioSource>(); art=art?art:Resources.Load<InfectionFrontArt>("InfectionFrontArt"); if(art&&art.music){audioSource.clip=art.music;audioSource.loop=true;audioSource.Play();} Reset();screen=Screen.Menu;}
+ void Sound(AudioClip clip){if(clip&&!muted)audioSource.PlayOneShot(clip);}
+ void Reset(){RandomizeCities();grid=CreateRandomGrid();naturalGrowthTurns=new int[NodeCount];bossAlive=new bool[NodeCount];bossKilled=new bool[NodeCount];bossPrev=new bool[NodeCount];turn=0;level=1;xp=0;points=stable=0;hp=maxHp=80;speed=180;rifleDamage=18;shotDamage=9;Array.Clear(reloadUpgrades,0,2);terminal="";selected=Array.FindIndex(grid,x=>x>0);Edges();screen=Screen.Map;paused=false;upgradesOpen=nodePopup=false;sidebarProgress=0;}
+ public List<int> Neighbors(int i){return new List<int>(cityLinks[i]);}
+ void SampleCities(){
+  cityPositions=new Vector2[NodeCount];cityLinks=new List<int>[NodeCount];
+  // Sample the whole region, with separation measured in the narrowest map layout.
+  for(int i=0;i<NodeCount;i++){
+   cityLinks[i]=new List<int>();Vector2 best=Vector2.zero;float clearance=-1;
+   for(int attempt=0;attempt<256;attempt++){
+    Vector2 sample=new Vector2(UnityEngine.Random.Range(.075f,.925f),UnityEngine.Random.Range(.09f,.91f));
+    float distance=10000;for(int j=0;j<i;j++)distance=Mathf.Min(distance,Vector2.Scale(sample-cityPositions[j],new Vector2(510,325)).magnitude);
+    if(distance>clearance){clearance=distance;best=sample;}
+    if(distance>=90&&attempt>12)break;
+   }
+   cityPositions[i]=best;
+  }
+ }
+ static float Cross(Vector2 a,Vector2 b,Vector2 c){return (b.x-a.x)*(c.y-a.y)-(b.y-a.y)*(c.x-a.x);}
+ bool CanLink(int a,int b){
+  if(a==b||cityLinks[a].Count>=4||cityLinks[b].Count>=4||cityLinks[a].Contains(b))return false;
+  Vector2 p=cityPositions[a],q=cityPositions[b];
+  for(int i=0;i<NodeCount;i++)foreach(int j in cityLinks[i]){
+   if(j<i||i==a||i==b||j==a||j==b)continue;
+   if(Cross(p,q,cityPositions[i])*Cross(p,q,cityPositions[j])<=0&&Cross(cityPositions[i],cityPositions[j],p)*Cross(cityPositions[i],cityPositions[j],q)<=0)return false;
+  }
+  Vector2 start=Vector2.Scale(p,new Vector2(510,325)),end=Vector2.Scale(q,new Vector2(510,325)),delta=end-start;
+  for(int i=0;i<NodeCount;i++)if(i!=a&&i!=b){Vector2 c=Vector2.Scale(cityPositions[i],new Vector2(510,325));float t=Mathf.Clamp01(Vector2.Dot(c-start,delta)/delta.sqrMagnitude);if(Vector2.Distance(c,start+t*delta)<42)return false;}
+  return true;
+ }
+ void Link(int a,int b){cityLinks[a].Add(b);cityLinks[b].Add(a);}
+ void RandomizeCities(){
+  for(int attempt=0;attempt<200;attempt++){
+   SampleCities();var reached=new HashSet<int>{UnityEngine.Random.Range(0,NodeCount)};
+   while(reached.Count<NodeCount){
+    int a=-1,b=-1;float best=float.MaxValue;
+    foreach(int i in reached)for(int j=0;j<NodeCount;j++)if(!reached.Contains(j)&&CanLink(i,j)){
+     float cost=Vector2.Scale(cityPositions[i]-cityPositions[j],new Vector2(510,325)).magnitude*UnityEngine.Random.Range(.85f,1.15f);
+     if(cost<best){best=cost;a=i;b=j;}
+    }
+    if(a<0)break;Link(a,b);reached.Add(b);
+   }
+   if(reached.Count!=NodeCount)continue;
+   for(int step=0;step<NodeCount*2;step++){
+    int a=-1,b=-1;float best=float.MaxValue;
+    for(int i=0;i<NodeCount;i++)for(int j=i+1;j<NodeCount;j++)if(CanLink(i,j)){
+     float cost=Vector2.Distance(cityPositions[i],cityPositions[j])+(cityLinks[i].Count==1||cityLinks[j].Count==1?-10:0);
+     if(cost<best){best=cost;a=i;b=j;}
+    }
+    if(a<0)break;Link(a,b);
+   }
+   int leaves=0,hubs=0;foreach(var links in cityLinks){if(links.Count==1)leaves++;if(links.Count>=3)hubs++;}
+   if(leaves<=2&&hubs>=3){ValidateCityNetwork();return;}
+  }
+  // Bounded fallback: two nested, connected rings; no leaves, crossings or degree > 4.
+  cityPositions=new Vector2[NodeCount];cityLinks=new List<int>[NodeCount];float angle=UnityEngine.Random.Range(0f,Mathf.PI*2);
+  for(int i=0;i<NodeCount;i++){cityLinks[i]=new List<int>();float theta=angle+(i<10?i*Mathf.PI/5:(i-10)*Mathf.PI*2/5);float radius=i<10?.43f:.19f;cityPositions[i]=new Vector2(.5f+Mathf.Cos(theta)*radius,.5f+Mathf.Sin(theta)*radius);}
+  for(int i=0;i<10;i++)Link(i,(i+1)%10);for(int i=0;i<5;i++){Link(10+i,10+(i+1)%5);Link(10+i,i*2);}ValidateCityNetwork();
+ }
+ void ValidateCityNetwork(){
+  var visited=new HashSet<int>();var pending=new Stack<int>();pending.Push(0);
+  while(pending.Count>0){int i=pending.Pop();if(!visited.Add(i))continue;foreach(int j in cityLinks[i])pending.Push(j);}
+  Debug.Assert(visited.Count==NodeCount,"City network must be connected");int leaves=0;foreach(var links in cityLinks)if(links.Count==1)leaves++;Debug.Assert(leaves<=2,"At most two leaf cities");
+  for(int i=0;i<NodeCount;i++){Debug.Assert(cityLinks[i].Count>=1&&cityLinks[i].Count<=4,"City degree must be 1–4");foreach(int j in cityLinks[i])Debug.Assert(i!=j&&cityLinks[j].Contains(i),"City edges must be symmetric");}
+ }
+ Vector2 CityCenter(int index,float width){var p=cityPositions[index];return new Vector2(30+p.x*width,105+p.y*325);}
+ Rect CityPopup(int index,float width){Vector2 p=CityCenter(index,width);return new Rect(Mathf.Clamp(p.x-65,25,Mathf.Max(25,30+width-130)),p.y-80,130,32);}
+ void DrawConnection(Vector2 a,Vector2 b,float radius){
+  Vector2 direction=(b-a).normalized;a+=direction*radius;b-=direction*radius;float length=Vector2.Distance(a,b);if(length<1)return;
+  Matrix4x4 previous=GUI.matrix;GUI.matrix=previous*Matrix4x4.Translate(new Vector3(a.x,a.y,0))*Matrix4x4.Rotate(Quaternion.Euler(0,0,Mathf.Atan2(direction.y,direction.x)*Mathf.Rad2Deg));
+  if(art&&art.connection){Vector4 uv=art.connectionUV;GUI.DrawTextureWithTexCoords(new Rect(0,-3,length,6),art.connection,new Rect(uv.x,uv.y,uv.z,uv.w),true);}else Box(0,-2,length,4,Color.gray);GUI.matrix=previous;
+ }
+ public int[] CreateRandomGrid(){
+  // Four infected districts: at least one level 1 and at most one level 4.
+  var levels=new int[NodeCount];var positions=new int[NodeCount];for(int i=0;i<NodeCount;i++)positions[i]=i;
+  for(int i=NodeCount-1;i>0;i--){int j=UnityEngine.Random.Range(0,i+1);int temp=positions[i];positions[i]=positions[j];positions[j]=temp;}
+  levels[positions[0]]=1;
+  if(UnityEngine.Random.value<.5f){levels[positions[1]]=4;levels[positions[2]]=UnityEngine.Random.Range(1,4);levels[positions[3]]=UnityEngine.Random.Range(1,4);}
+  else{levels[positions[1]]=3;levels[positions[2]]=3;levels[positions[3]]=UnityEngine.Random.Range(1,3);}
+  // Relocate every initial high-level infection to a degree-3/4 city.
+  for(int i=0;i<NodeCount;i++)if(levels[i]>=3&&cityLinks[i].Count<3){
+   var eligible=new List<int>();for(int j=0;j<NodeCount;j++)if(cityLinks[j].Count>=3&&levels[j]<3)eligible.Add(j);
+   int target=eligible[UnityEngine.Random.Range(0,eligible.Count)];int temp=levels[target];levels[target]=levels[i];levels[i]=temp;
+  }
+  return levels;
+ }
+ public int[] Spread(int[] old){return Spread(old,()=>UnityEngine.Random.value);}
+ public int[] Spread(int[] old,Func<float> roll,int protectedNode=-1){
+  var next=(int[])old.Clone();
+  for(int source=0;source<NodeCount;source++){
+   if(old[source]<1)continue;
+   var candidates=Neighbors(source);candidates.RemoveAll(i=>old[i]>=4||i==protectedNode);
+   // Randomly choose at most two targets before probability rolls; no directional bias.
+   for(int k=candidates.Count-1;k>0;k--){int j=Math.Min(k,(int)(roll()*(k+1)));int temp=candidates[k];candidates[k]=candidates[j];candidates[j]=temp;}
+   int count=old[source]==4?2:old[source]==3?(roll()<Level3TwoTargetsChance?2:1):(roll()<(old[source]==2?Level2SpreadChance:Level1SpreadChance)?1:0);
+   for(int k=0;k<Math.Min(count,candidates.Count);k++){
+    int targetIndex=candidates[k];
+    next[targetIndex]=old[targetIndex]+1;
+   }
+  }
+  // Two or more adjacent level-1 districts form one additional 50% pressure check.
+  for(int i=0;i<NodeCount;i++){
+   if(i==protectedNode||old[i]>=4||next[i]>old[i])continue;
+   int light=0;foreach(int j in Neighbors(i))if(old[j]==1)light++;
+   if(light>=2&&roll()<Level2SpreadChance)next[i]=old[i]+1;
+  }
+  return next;
+ }
+ void Edges(){for(int i=0;i<NodeCount;i++){bool condition=grid[i]==4;foreach(int j in Neighbors(i))condition &= grid[j]==4;if(!condition)bossAlive[i]=false;else if(!bossPrev[i]&&!bossKilled[i])bossAlive[i]=UnityEngine.Random.value<.2f;bossPrev[i]=condition;}}
+ void StartBattle(){entryLevel=grid[selected];if(entryLevel==0)return;difficulty=devMinimumDifficulty?1:entryLevel;battleInfected=Array.FindAll(grid,x=>x>0).Length;worldHealth=1+HealthPerInfected*battleInfected;worldDamage=(1+DamagePerInfected*battleInfected)*damageMultipliers[difficulty];worldSpeed=1+SpeedPerInfected*battleInfected;battleDifficultyScale=devMinimumDifficulty?1:DifficultyScale;worldHealth*=battleDifficultyScale;worldDamage*=battleDifficultyScale;if(devMinimumDifficulty)worldHealth=worldDamage=worldSpeed=1;remaining=times[difficulty];target=targets[difficulty];kills=0;earned=0;ended=met=paused=false;spawn=fire=dashCooldown=dashTime=invincible=hurtVignette=0;player=new Vector2(480,270);cameraOffset=Vector2.zero;aim=Vector2.right;weapon=0;for(int i=0;i<2;i++){ammo[i]=mag[i];reserve[i]=mag[i]*4;reloading[i]=0;}enemies.Clear();bullets.Clear();BuildDecor();if(bossAlive[selected]||(devGuaranteedBoss&&entryLevel==4&&!bossKilled[selected]))Spawn(3);screen=Screen.Battle;}
+ void BuildDecor(){
+ decor.Clear();if(!art||art.battleDecor==null||art.battleDecor.Length==0)return;
+ int count=UnityEngine.Random.Range(10,17);
+ for(int i=0;i<count;i++){var sprite=art.battleDecor[UnityEngine.Random.Range(0,art.battleDecor.Length)];if(!sprite)continue;float h=UnityEngine.Random.Range(50f,90f),w=h*sprite.rect.width/sprite.rect.height;decor.Add(new DecorPlacement{sprite=sprite,rect=new Rect(UnityEngine.Random.Range(15f,945f-w),UnityEngine.Random.Range(70f,465f-h),w,h)});}
+ }
+ void DrawDecor(){foreach(var d in decor){var t=d.sprite.texture;var r=d.sprite.textureRect;GUI.DrawTextureWithTexCoords(d.rect,t,new Rect(r.x/t.width,r.y/t.height,r.width/t.width,r.height/t.height),true);}}
+ Texture2D BattleGround(){if(art&&art.battleGrounds!=null&&entryLevel>=1&&entryLevel<=art.battleGrounds.Length&&art.battleGrounds[entryLevel-1])return art.battleGrounds[entryLevel-1];return art?art.ground:null;}
+ void ResolveWorldGrowth(bool death,int[] previous){
+  int[] snapshot=(int[])grid.Clone();
+  int[] next=Spread(snapshot,()=>UnityEngine.Random.value,!death&&met?selected:-1);
+  for(int i=0;i<NodeCount;i++){
+   bool survivedHere=i==selected&&!death;
+   // A changed infection stage starts a fresh growth cycle.
+   if(snapshot[i]!=previous[i])naturalGrowthTurns[i]=0;
+   if(snapshot[i]==0||survivedHere){naturalGrowthTurns[i]=0;continue;}
+   int period=snapshot[i]<=2?2:snapshot[i]==3?3:4;
+   naturalGrowthTurns[i]++;
+   if(naturalGrowthTurns[i]>=period){naturalGrowthTurns[i]=0;next[i]=Mathf.Max(next[i],Mathf.Min(4,snapshot[i]+1));}
+   if(next[i]!=snapshot[i])naturalGrowthTurns[i]=0;
+  }
+  grid=next;
+ }
+ void Finish(bool death){if(ended)return;ended=true;reportScroll=Vector2.zero;float healed=0;if(!death&&met){float previousHp=hp;hp=Mathf.Min(maxHp,hp+maxHp*ClearHealPercent[entryLevel]);healed=hp-previousHp;}int before=grid[selected];int[] previous=(int[])grid.Clone();grid[selected]=death?Math.Min(4,before+1):met?0:Math.Max(0,before-1);int local=grid[selected];ResolveWorldGrowth(death,previous);int changes=0;bool equal=true;for(int i=0;i<NodeCount;i++){if(grid[i]!=(i==selected?local:previous[i]))changes++;if(grid[i]!=previous[i])equal=false;}stable=equal?stable+1:0;turn++;Edges();terminal=Array.TrueForAll(grid,x=>x==0)?"VICTORY / 全城净化":Array.TrueForAll(grid,x=>x==4)?"DEFEAT / 防线崩溃":"";result=(death?"行动失败":met?"清剿成功":"撤回防线 · 感染抑制")+"\n\n普通击杀  "+kills+"    获得经验  "+earned.ToString("0.#")+"\n节点感染  "+before+" → "+local+" → "+grid[selected]+"    世界增长变化  "+changes+"\n"+(death?"已恢复生命；经验与 Boss 战果保留。":met?"攻略恢复生命 +"+healed.ToString("0.0")+"（最大生命的"+(ClearHealPercent[entryLevel]*100).ToString("0")+"%）":"");if(death)hp=maxHp;screen=Screen.Result;Sound(art?(death?art.defeat:art.extraction):null);}
+ public static int ExperienceToNext(int currentLevel){int n=currentLevel-1;return 40+20*n+5*n*n;}
+ public static float KillExperience(int enemyType,int currentLevel){return new float[]{1f,2f,3.5f,25f}[enemyType]*(1+.05f*(currentLevel-1));}
+ void Gain(float value){earned+=value;xp+=value;while(xp>=ExperienceToNext(level)){xp-=ExperienceToNext(level);level++;points++;hp=maxHp;Sound(art?art.levelUp:null);}}
+ void Spawn(int type=-1){if(type<0){float r=UnityEngine.Random.value;type=difficulty==1?(r<(devMinimumDifficulty?1f:.65f)?0:1):difficulty==2?(r<.75f?0:r<.95f?1:2):difficulty==3?(r<.55f?0:r<.85f?1:2):(r<.4f?0:r<.75f?1:2);}Vector2 best=Vector2.zero;float far=-1;for(int k=0;k<8;k++){Vector2 p=k%2==0?new Vector2(UnityEngine.Random.Range(20,940),k%4==0?25:515):new Vector2(k%4==1?20:940,UnityEngine.Random.Range(25,515));float d=(p-player).sqrMagnitude;if(d>far){far=d;best=p;}}best=ClampToGround(best,type==3?30:type==2?20:13);float health=new float[]{30,22,90,600}[type]*multipliers[difficulty]*worldHealth;enemies.Add(new Enemy{p=best,type=type,hp=health,max=health,speed=new float[]{70,135,45,55}[type]*speeds[difficulty]*worldSpeed});}
+ bool Key(string key){
+#if ENABLE_INPUT_SYSTEM
+ var k=Keyboard.current;if(k==null)return false;switch(key){case "w":return k.wKey.isPressed||k.upArrowKey.isPressed;case "s":return k.sKey.isPressed||k.downArrowKey.isPressed;case "a":return k.aKey.isPressed||k.leftArrowKey.isPressed;case "d":return k.dKey.isPressed||k.rightArrowKey.isPressed;case "space":return k.spaceKey.wasPressedThisFrame;case "esc":return k.escapeKey.wasPressedThisFrame;case "r":return k.rKey.wasPressedThisFrame;case "1":return k.digit1Key.wasPressedThisFrame;case "2":return k.digit2Key.wasPressedThisFrame;}
+#else
+ if(key=="esc")return Input.GetKeyDown(KeyCode.Escape);if(key=="space")return Input.GetKeyDown(KeyCode.Space);return key=="r"||key=="1"||key=="2"?Input.GetKeyDown(key):Input.GetKey(key);
+#endif
+ return false;}
+ void Update(){if(screen==Screen.Map){sidebarProgress=Mathf.MoveTowards(sidebarProgress,upgradesOpen?1:0,Time.unscaledDeltaTime*5);return;}if(screen!=Screen.Battle)return;if(Key("esc")){paused=!paused;accumulator=0;}if(paused)return;
+#if ENABLE_INPUT_SYSTEM
+ Vector2 mouse=Mouse.current!=null?Mouse.current.position.ReadValue():Vector2.zero;bool rifleHeld=Mouse.current!=null&&Mouse.current.leftButton.isPressed;bool shotgunHeld=Mouse.current!=null&&Mouse.current.rightButton.isPressed;
+#else
+ Vector2 mouse=Input.mousePosition;bool rifleHeld=Input.GetMouseButton(0);bool shotgunHeld=Input.GetMouseButton(1);
+#endif
+ mouseAim=new Vector2(mouse.x/UnityEngine.Screen.width*960,(UnityEngine.Screen.height-mouse.y)/UnityEngine.Screen.height*540);aim=(mouseAim+cameraOffset-player).normalized;
+ bool shooting=rifleHeld||shotgunHeld;if(shooting)weapon=shotgunHeld?1:0;if(Key("r")){Reload(0);Reload(1);}Vector2 move=new Vector2((Key("d")?1:0)-(Key("a")?1:0),(Key("s")?1:0)-(Key("w")?1:0)).normalized;
+ if(Key("space")&&dashCooldown<=0){dashTime=.18f;dashCooldown=3;invincible=Mathf.Max(invincible,.22f);dashDirection=move==Vector2.zero?aim:move;Sound(art?art.dash:null);}accumulator=Mathf.Min(accumulator+Time.deltaTime,5f/60);while(accumulator>=1f/60&&screen==Screen.Battle){Tick(1f/60,move,shooting);accumulator-=1f/60;}}
+ public static float ReloadDuration(int index,int upgrades){return (index==0?1.2f:1.5f)/(1+.15f*upgrades);}
+ void Reload(int index){if(reloading[index]>0||ammo[index]>=mag[index]||reserve[index]<=0)return;reloading[index]=ReloadDuration(index,reloadUpgrades[index]);Sound(art?art.reload:null);}
+ string WeaponStatus(int index){return (weapon==index?"> ":"")+(index==0?"左键 · 步枪":"右键 · 霰弹枪")+"  "+ammo[index]+" / "+reserve[index]+(reloading[index]>0?"  装填 "+reloading[index].ToString("0.0")+"s":"  就绪");}
+ Vector2 ClampToGround(Vector2 position,float radius){return new Vector2(Mathf.Clamp(position.x,movementBounds.xMin+radius,movementBounds.xMax-radius),Mathf.Clamp(position.y,movementBounds.yMin+radius,movementBounds.yMax-radius));}
+ void FollowCamera(float dt){
+  Vector2 relative=player-cameraOffset-new Vector2(480,270),half=cameraDeadZone*.5f;
+  Vector2 excess=new Vector2(relative.x-Mathf.Clamp(relative.x,-half.x,half.x),relative.y-Mathf.Clamp(relative.y,-half.y,half.y));
+  cameraOffset+=excess*(1-Mathf.Exp(-cameraFollowSpeed*dt));
+ }
+ void Tick(float dt,Vector2 move,bool shooting){remaining-=dt;fire-=dt;dashCooldown-=dt;invincible-=dt;hurtVignette=Mathf.Max(0,hurtVignette-dt);float dashStep=Mathf.Min(dt,Mathf.Max(0,dashTime));player+=dashDirection*(120/.18f)*dashStep+move*speed*(dt-dashStep);dashTime-=dt;player=ClampToGround(player,14);FollowCamera(dt);aim=(mouseAim+cameraOffset-player).normalized;
+ for(int i=0;i<2;i++){if(reloading[i]>0){reloading[i]=Mathf.Max(0,reloading[i]-dt);if(reloading[i]<=0){int add=Math.Min(mag[i]-ammo[i],reserve[i]);ammo[i]+=add;reserve[i]-=add;}}}
+ if(shooting&&fire<=0&&reloading[weapon]<=0){if(ammo[weapon]<=0)Reload(weapon);else{ammo[weapon]--;if(ammo[weapon]==0)Reload(weapon);fire=weapon==0?.2f:.5f;int count=weapon==0?1:6;for(int j=0;j<count;j++){float angle=Mathf.Atan2(aim.y,aim.x)+(count==1?0:Mathf.Deg2Rad*(-30+12*j));bullets.Add(new Bullet{p=player,v=new Vector2(Mathf.Cos(angle),Mathf.Sin(angle))*(weapon==0?700:520),distance=weapon==0?600:180,damage=weapon==0?rifleDamage:shotDamage,shotgun=weapon==1});}Sound(art?(weapon==0?art.rifle:art.shotgun):null);}}
+ int normal=enemies.FindAll(e=>e.type!=3).Count;if(normal<Mathf.CeilToInt(caps[difficulty]*battleDifficultyScale)){spawn+=dt;if(spawn>=intervals[difficulty]/battleDifficultyScale){spawn-=intervals[difficulty]/battleDifficultyScale;Spawn();}}
+ for(int j=bullets.Count-1;j>=0;j--){var b=bullets[j];b.p+=b.v*dt;b.distance-=b.v.magnitude*dt;foreach(var e in enemies){if(e.hp<=0)continue;if(Vector2.Distance(b.p,e.p)<(e.type==3?30:e.type==2?20:13)+3){e.hp-=b.damage;e.flash=.1f;
+ if(b.shotgun&&e.type!=3){if(e.type==2)e.stop=HeavyStopTime;else{e.knock=ShotgunKnockbackTime;e.knockDirection=b.v.normalized;}}
+b.distance=-1;if(e.hp<=0){Gain(KillExperience(e.type,level));if(e.type==3){bossKilled[selected]=true;bossAlive[selected]=false;met=true;}else{kills++;if(kills>=target)met=true;}}break;}}if(b.distance<=0||b.p.x<0||b.p.x>960||b.p.y<0||b.p.y>540)bullets.RemoveAt(j);}
+ enemies.RemoveAll(e=>e.hp<=0);foreach(var e in enemies){e.attack-=dt;e.flash-=dt;e.charge+=dt;float charge=e.type==3&&e.charge%1.4f<.25f?3.5f:1;if(e.knock>0){float step=Mathf.Min(dt,e.knock);e.p+=e.knockDirection*(ShotgunKnockbackDistance/ShotgunKnockbackTime)*step;e.knock=Mathf.Max(0,e.knock-dt);}else if(e.stop>0){e.stop=Mathf.Max(0,e.stop-dt);}else e.p+=(player-e.p).normalized*e.speed*charge*dt;e.p=ClampToGround(e.p,e.type==3?30:e.type==2?20:13);if(Vector2.Distance(player,e.p)<14+(e.type==3?30:e.type==2?20:13)&&e.attack<=0&&invincible<=0&&dashTime<=0&&dashStep<=0){hp-=new int[]{10,8,20,25}[e.type]*worldDamage;invincible=.5f;hurtVignette=HurtVignetteDuration;e.attack=1;Sound(art?art.hurt:null);if(hp<=0){hp=0;Finish(true);return;}}}if(remaining<=0)Finish(false);}
+ void OnApplicationFocus(bool focus){if(!focus&&screen==Screen.Battle){paused=true;accumulator=0;}}
+ bool HasUI(int index){return art&&art.uiTextures!=null&&index>=0&&index<art.uiTextures.Length&&art.uiTextures[index];}
+ void UIIcon(int index,Rect rect){
+  if(!HasUI(index))return;
+  Rect uv=new Rect(0,0,1,1);
+  if(art.uiUV!=null&&index<art.uiUV.Length){var v=art.uiUV[index];if(v.z>0&&v.w>0)uv=new Rect(v.x,v.y,v.z,v.w);}
+  if(index>=2&&index<=8){float aspect=art.uiTextures[index].width*uv.width/(art.uiTextures[index].height*uv.height);float width=Mathf.Min(rect.width,rect.height*aspect),height=width/aspect;rect=new Rect(rect.center.x-width/2,rect.center.y-height/2,width,height);}
+  Color previous=GUI.color;GUI.color=Color.white;GUI.DrawTextureWithTexCoords(rect,art.uiTextures[index],uv,true);GUI.color=previous;
+ }
+ void WeaponIcon(int index,Rect bounds){
+  if(!HasUI(index))return;
+  Vector4 v=art.uiUV!=null&&index<art.uiUV.Length?art.uiUV[index]:new Vector4(0,0,1,1);
+  float aspect=art.uiTextures[index].width*Mathf.Max(.001f,v.z)/(art.uiTextures[index].height*Mathf.Max(.001f,v.w));
+  // Fit the rotated bounding box, retaining the source proportions.
+  float height=Mathf.Min(bounds.width,bounds.height)/(.707107f*(aspect+1));
+  Rect image=new Rect(bounds.center.x-height*aspect/2,bounds.center.y-height/2,height*aspect,height);
+  Matrix4x4 previous=GUI.matrix;
+  // Compose in logical HUD coordinates before the existing window scale.
+  Vector3 pivot=new Vector3(bounds.center.x,bounds.center.y,0);
+  GUI.matrix=previous*Matrix4x4.Translate(pivot)*Matrix4x4.Rotate(Quaternion.Euler(0,0,-45))*Matrix4x4.Translate(-pivot);
+  UIIcon(index,image);GUI.matrix=previous;
+ }
+ void HUDNumber(float x,float y,string text,int size=18){
+  var style=new GUIStyle(GUI.skin.label){fontSize=size,fontStyle=FontStyle.Bold};
+  style.normal.textColor=Color.black;GUI.Label(new Rect(x+1,y+1,350,32),text,style);
+  style.normal.textColor=Color.white;GUI.Label(new Rect(x,y,350,32),text,style);
+ }
+ void HurtVignette(){
+  if(hurtVignette<=0)return;
+  float fade=Mathf.Clamp01(hurtVignette/HurtVignetteDuration);fade=Mathf.Sqrt(fade);
+  Color previous=GUI.color;
+  Box(0,0,960,540,new Color(0,0,0,.2f*fade));
+  if(HasUI(10)){
+   // Stretch the outer strips inward while keeping all four corners anchored.
+   float[] src={0,.22f,.78f,1},dst={0,.31f,.69f,1};
+   GUI.color=new Color(1,1,1,.95f*fade);
+   for(int row=0;row<3;row++)for(int col=0;col<3;col++){
+    if(row==1&&col==1)continue;
+    Rect target=new Rect(dst[col]*960,dst[row]*540,(dst[col+1]-dst[col])*960,(dst[row+1]-dst[row])*540);
+    Rect uv=new Rect(src[col],1-src[row+1],src[col+1]-src[col],src[row+1]-src[row]);
+    GUI.DrawTextureWithTexCoords(target,art.uiTextures[10],uv,true);
+   }
+  }
+  GUI.color=previous;
+ }
+ void CooldownMask(Rect rect,float fraction){float h=rect.height*Mathf.Clamp01(fraction);if(h>0)Box(rect.x,rect.yMax-h,rect.width,h,new Color(.45f,.45f,.45f,.65f));}
+ void PlayerHUD(){
+ Box(10,452,350,84,new Color(.015f,.025f,.03f,.82f));UIIcon(0,new Rect(10,452,350,84));
+ HUDNumber(52,458,Mathf.CeilToInt(hp)+" / "+maxHp+"    Lv."+level);UIIcon(2,new Rect(20,460,25,25));
+ UIIcon(9,new Rect(51,483,244,12));Box(53,485,240,8,new Color(.12f,.13f,.13f));Box(53,485,240*Mathf.Clamp01(hp/maxHp),8,new Color(.3f,.75f,.4f));
+ UIIcon(3,new Rect(20,501,25,25));HUDNumber(52,495,xp.ToString("0.#")+" / "+ExperienceToNext(level)+"   技能点 "+points,16);
+ UIIcon(9,new Rect(51,518,244,10));Box(53,520,240,6,new Color(.12f,.13f,.13f));Box(53,520,240*(float)xp/ExperienceToNext(level),6,new Color(.45f,.65f,.9f));
+ }
+ void CombatHUD(){
+ Box(615,428,335,108,new Color(.015f,.025f,.03f,.82f));
+ for(int i=0;i<2;i++){
+  float x=628+i*112;Rect icon=new Rect(x,451,92,54);
+  WeaponIcon(i==0?4:5,icon);CooldownMask(icon,reloading[i]/ReloadDuration(i,reloadUpgrades[i]));
+  HUDNumber(x,430,i==0?"左键 · 步枪":"右键 · 霰弹",14);
+  UIIcon(7,new Rect(x+2,507,18,26));HUDNumber(x+25,506,ammo[i]+" / "+reserve[i],20);
+ }
+ Rect dashIcon=new Rect(870,454,58,48);UIIcon(6,dashIcon);CooldownMask(dashIcon,dashCooldown/3f);HUDNumber(876,430,"闪避",14);HUDNumber(870,507,"Space",16);
+ }
+ void Box(float x,float y,float w,float h,Color c){GUI.color=c;GUI.DrawTexture(new Rect(x,y,w,h),white);GUI.color=Color.white;}
+ void Text(float x,float y,string text,GUIStyle style=null){GUI.Label(new Rect(x,y,900,100),text,style??label);}
+ bool Button(float x,float y,float w,string text,bool enabled=true){GUI.enabled=enabled;Rect rect=new Rect(x,y,w,36);if(HasUI(1))UIIcon(1,rect);bool b=GUI.Button(rect,text,HasUI(1)?new GUIStyle(GUI.skin.label){alignment=TextAnchor.MiddleCenter}:GUI.skin.button);GUI.enabled=true;return b;}
+ void Actor(Vector2 p,float size,Color color,Texture2D texture){if(texture){GUI.DrawTexture(new Rect(p.x-size,p.y-size,size*2,size*2),texture,ScaleMode.ScaleToFit);return;}Box(p.x-size,p.y-size,size*2,size*2,color);Box(p.x-size+4,p.y-4,5,4,Color.black);Box(p.x+size-9,p.y-4,5,4,Color.black);}
+ void QuitGame(){
+#if UNITY_EDITOR
+ UnityEditor.EditorApplication.isPlaying=false;
+#else
+ Application.Quit();
+#endif
+ }
+ void DeveloperWindow(int id){
+ GUI.Label(new Rect(20,35,390,35),"调试开关 · 下一次进入战斗生效");
+ devMinimumDifficulty=GUI.Toggle(new Rect(20,80,390,35),devMinimumDifficulty,"最低难度：1级配置，不受全图感染强化");
+ devGuaranteedBoss=GUI.Toggle(new Rect(20,125,390,35),devGuaranteedBoss,"4级必出 Boss（已击杀节点不重生）");
+ GUI.Label(new Rect(20,170,390,45),"开关在重开后保留，退出运行后恢复关闭。");
+ if(GUI.Button(new Rect(135,225,160,36),"关闭"))developerPanel=false;
+ }
+ void ApplyUIFont(){
+  if(!art||!art.uiFont)return;
+  if(!runtimeSkin){
+   runtimeSkin=Instantiate(GUI.skin);runtimeSkin.font=art.uiFont;
+   foreach(var property in typeof(GUISkin).GetProperties())if(property.PropertyType==typeof(GUIStyle)&&property.CanRead){var style=property.GetValue(runtimeSkin,null) as GUIStyle;if(style!=null)style.font=art.uiFont;}
+   foreach(var style in runtimeSkin.customStyles)if(style!=null)style.font=art.uiFont;
+  }
+  GUI.skin=runtimeSkin;
+ }
+ void OnGUI(){ApplyUIFont();GUI.matrix=Matrix4x4.Scale(new Vector3(UnityEngine.Screen.width/960f,UnityEngine.Screen.height/540f,1));if(title==null){title=new GUIStyle(GUI.skin.label){fontSize=38,fontStyle=FontStyle.Bold};label=new GUIStyle(GUI.skin.label){fontSize=17};small=new GUIStyle(GUI.skin.label){fontSize=13};}Box(0,0,960,540,new Color(.035f,.055f,.065f));
+ if(screen==Screen.Menu){
+ if(art&&art.cover)GUI.DrawTexture(new Rect(0,0,960,540),art.cover,ScaleMode.ScaleAndCrop);
+ if(art&&art.titleLogo){Vector4 uv=art.titleLogoUV;float aspect=art.titleLogo.width*uv.z/(art.titleLogo.height*uv.w);float w=Mathf.Min(600,220*aspect),h=w/aspect;GUI.DrawTextureWithTexCoords(new Rect(480-w/2,90+(220-h)/2,w,h),art.titleLogo,new Rect(uv.x,uv.y,uv.z,uv.w),true);}
+ if(Button(355,335,250,"开始游戏"))Reset();
+ if(Button(355,385,250,"退出游戏"))QuitGame();
+ }
+ else if(screen==Screen.Map){
+ if(art&&art.strategyBackground)GUI.DrawTexture(new Rect(0,0,960,540),art.strategyBackground,ScaleMode.ScaleAndCrop);
+ Text(35,12,"城市战线",title);Text(590,20,"回合 "+turn+"   感染区 "+Array.FindAll(grid,x=>x>0).Length+" / "+NodeCount);
+ Text(35,57,"1级5%传1点 · 双1级50% · 2级50%传1点 · 3级1或2点 · 4级2点",small);
+ float panelX=Mathf.Lerp(960,590,sidebarProgress);
+ float mapWidth=Mathf.Lerp(880,510,sidebarProgress);
+ float nodeWidth=Mathf.Lerp(84,76,sidebarProgress),nodeHeight=nodeWidth;
+ for(int i=0;i<NodeCount;i++)foreach(int j in Neighbors(i))if(j>i)DrawConnection(CityCenter(i,mapWidth),CityCenter(j,mapWidth),nodeWidth*.42f);
+ Rect popup=selected>=0?CityPopup(selected,mapWidth):new Rect();
+ bool popupOwnsPointer=nodePopup&&popup.Contains(Event.current.mousePosition);
+ if(nodePopup&&Event.current.type==EventType.MouseDown&&!popup.Contains(Event.current.mousePosition))nodePopup=false;
+ for(int i=0;i<NodeCount;i++){
+  Vector2 center=CityCenter(i,mapWidth);float x=center.x-nodeWidth/2,y=center.y-nodeHeight/2;
+  Color col=grid[i]==0?new Color(.13f,.3f,.3f):Color.Lerp(new Color(.55f,.48f,.16f),new Color(.7f,.16f,.14f),grid[i]/4f);
+  bool hasIcon=art&&art.nodeIcons!=null&&grid[i]<art.nodeIcons.Length&&art.nodeIcons[grid[i]];
+  Rect nodeRect=new Rect(x,y,nodeWidth,nodeHeight);
+  if(hasIcon)GUI.DrawTexture(nodeRect,art.nodeIcons[grid[i]],ScaleMode.ScaleToFit);
+  else Box(x,y,nodeWidth,nodeHeight,col);
+  // Only outline the selection; never tint the transparent pixels behind the icon.
+  if(selected==i&&nodePopup){Color edge=new Color(.35f,.85f,.75f);Box(x-2,y-2,nodeWidth+4,2,edge);Box(x-2,y+nodeHeight,nodeWidth+4,2,edge);Box(x-2,y,2,nodeHeight,edge);Box(x+nodeWidth,y,2,nodeHeight,edge);}
+  if(nodeNumber==null){nodeNumber=new GUIStyle(GUI.skin.label){fontSize=27,fontStyle=FontStyle.Bold,alignment=TextAnchor.MiddleCenter};nodeNumber.normal.textColor=new Color(.48f,.025f,.035f);}
+  // Draw the level directly over the icon without a background plate.
+  Rect badge=new Rect(x+(nodeWidth-30)/2,y+(nodeHeight-32)/2,30,32);
+  GUI.Label(badge,grid[i].ToString(),nodeNumber);
+  // Nodes use explicit hit testing so opening a popup cannot shift IMGUI button IDs.
+  if(!popupOwnsPointer&&Event.current.type==EventType.MouseDown&&Event.current.button==0&&nodeRect.Contains(Event.current.mousePosition)){
+   selected=i;nodePopup=grid[i]>0&&terminal=="";GUIUtility.keyboardControl=0;Event.current.Use();
+  }
+  bool marked=bossAlive[i]||(devGuaranteedBoss&&grid[i]==4&&!bossKilled[i]);
+  if(marked&&art&&art.bossMark)GUI.DrawTexture(new Rect(x+nodeWidth-45,y-10,48,48),art.bossMark,ScaleMode.ScaleToFit);
+ }
+ // Draw the real action button last, above every node, using the current selection.
+ if(nodePopup){
+  popup=CityPopup(selected,mapWidth);
+  if(GUI.Button(popup,"进入剿灭 · "+grid[selected]+"级")){nodePopup=false;StartBattle();}
+ }
+ const float tabWidth=38;
+ string tabText=upgradesOpen?"▶\n收\n起":"◀\n加\n点\n"+points;
+ if(GUI.Button(new Rect(panelX-tabWidth,180,tabWidth,120),tabText)){upgradesOpen=!upgradesOpen;nodePopup=false;}
+ if(sidebarProgress>0){
+  GUI.BeginGroup(new Rect(panelX,75,370,370));
+  Box(0,0,370,370,new Color(.07f,.1f,.12f));Text(12,8,"角色加点 · 剩余 "+points);
+  Text(12,42,"移速 "+speed+"  步枪 "+rifleDamage+"  霰弹 "+shotDamage+"×6",small);
+  string[] names={"生命上限 +20","移动速度 +20","步枪伤害 +5","霰弹每弹丸 +2","步枪装填速度 +15% ("+ReloadDuration(0,reloadUpgrades[0]).ToString("0.00")+"s)","霰弹装填速度 +15% ("+ReloadDuration(1,reloadUpgrades[1]).ToString("0.00")+"s)"};
+  for(int i=0;i<6;i++)if(Button(12,78+i*43,340,names[i],points>0)){points--;if(i==0){maxHp+=20;hp=Mathf.Min(maxHp,hp+20);}if(i==1)speed+=20;if(i==2)rifleDamage+=5;if(i==3)shotDamage+=2;if(i==4)reloadUpgrades[0]++;if(i==5)reloadUpgrades[1]++;}
+  GUI.EndGroup();
+ }
+ if(terminal!=""||stable>=8)Text(375,455,terminal!=""?terminal:"战线僵持 · 可继续行动或重开",small);
+ }
+ else if(screen==Screen.Battle){Matrix4x4 screenMatrix=GUI.matrix;GUI.matrix=screenMatrix*Matrix4x4.Translate(new Vector3(-cameraOffset.x,-cameraOffset.y,0));if(BattleGround())GUI.DrawTexture(new Rect(480-480*battleBackgroundScale,270-270*battleBackgroundScale,960*battleBackgroundScale,540*battleBackgroundScale),BattleGround(),ScaleMode.StretchToFill);else{for(int x=0;x<960;x+=48)Box(x,0,1,540,new Color(.08f,.12f,.13f));for(int y=0;y<540;y+=48)Box(0,y,960,1,new Color(.08f,.12f,.13f));}DrawDecor();foreach(var e in enemies){Color color=e.flash>0?Color.white:new Color[]{new Color(.4f,.65f,.3f),new Color(.8f,.6f,.2f),new Color(.5f,.45f,.6f),new Color(.8f,.15f,.2f)}[e.type];Texture2D texture=art?(e.type==0?art.common:e.type==1?art.runner:e.type==2?art.heavy:art.boss):null;Actor(e.p,e.type==3?30:e.type==2?20:13,color,texture);Box(e.p.x-18,e.p.y-28,36*e.hp/e.max,3,Color.red);}foreach(var b in bullets)Box(b.p.x-2,b.p.y-2,4,4,Color.yellow);Actor(player,14,invincible>0?Color.white:new Color(.3f,.8f,.85f),art?art.player:null);Box(player.x+aim.x*19-4,player.y+aim.y*19-3,8,6,Color.gray);GUI.matrix=screenMatrix;foreach(var bossEnemy in enemies)if(bossEnemy.type==3)Text(350,55,"BOSS  "+Mathf.CeilToInt(bossEnemy.hp)+" / "+bossEnemy.max);HurtVignette();UIIcon(8,new Rect(mouseAim.x-10,mouseAim.y-10,20,20));Box(0,0,960,48,new Color(.02f,.03f,.04f,.9f));Text(15,8,"剩余 "+Mathf.CeilToInt(remaining)+"s    清剿 "+kills+" / "+target);if(Button(730,10,135,met?"立即撤离":"目标未完成",met&&!paused))Finish(hp<=0);if(Button(875,10,70,"暂停"))paused=true;if(met)Text(350,420,"目标已完成 · 可撤离或继续战斗");Text(350,75,"感染区 "+battleInfected+"  敌生命×"+worldHealth.ToString("0.00")+"  伤害×"+worldDamage.ToString("0.00")+"  移速×"+worldSpeed.ToString("0.00"),small);if(paused){Box(220,150,520,260,new Color(.02f,.03f,.04f,.96f));Text(280,180,"行动暂停",title);if(Button(280,270,400,"继续行动")){paused=false;accumulator=0;}}}
+ else {
+ Text(80,55,"行动报告",title);
+ var reportStyle=new GUIStyle(label){wordWrap=true};
+ string reportText=result+(string.IsNullOrEmpty(terminal)?"":"\n\n"+terminal);
+ float contentHeight=Mathf.Max(225,reportStyle.CalcHeight(new GUIContent(reportText),740)+16);
+ reportScroll=GUI.BeginScrollView(new Rect(80,130,800,245),reportScroll,new Rect(0,0,760,contentHeight));
+ GUI.Label(new Rect(0,0,740,contentHeight),reportText,reportStyle);
+ GUI.EndScrollView();
+ if(Button(80,405,300,"返回战略地图"))screen=Screen.Map;
+ }
+ if(screen==Screen.Map||(screen==Screen.Battle&&!paused))PlayerHUD();
+ if(screen==Screen.Battle&&!paused)CombatHUD();
+ if(screen!=Screen.Battle){
+ if(Button(410,490,210,"开发者模式"+((devMinimumDifficulty||devGuaranteedBoss)?" · 已启用":""))){developerPanel=true;nodePopup=false;}
+ if(screen!=Screen.Menu&&Button(790,490,130,"重新开始"))Reset();if(Button(650,490,130,muted?"音乐：关":"音乐：开")){muted=!muted;audioSource.mute=muted;}if(developerPanel)GUI.ModalWindow(8101,new Rect(265,125,430,280),DeveloperWindow,"开发者模式");}}
+}
+
+
+
+
+
+
