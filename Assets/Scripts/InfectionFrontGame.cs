@@ -8,10 +8,10 @@ using UnityEngine.InputSystem;
 // Entire prototype is engine drawn. Assign this optional catalog to replace placeholders.
 public class InfectionFrontGame : MonoBehaviour {
  [SerializeField] InfectionFrontArt art;
- [SerializeField] Rect movementBounds=new Rect(65,60,830,420);
+ [SerializeField] Rect movementBounds=new Rect(35,35,890,470);
  [SerializeField] Vector2 cameraDeadZone=new Vector2(200,120);
  [SerializeField] float cameraFollowSpeed=7f;
- [SerializeField] float battleBackgroundScale=2f;
+ [SerializeField] float battleBackgroundScale=1.75f;
  Vector2 cameraOffset;
 
  const int NodeCount=15; Vector2[] cityPositions; List<int>[] cityLinks;
