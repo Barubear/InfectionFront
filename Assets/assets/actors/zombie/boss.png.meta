@@ -1,0 +1,1001 @@
+fileFormatVersion: 2
+guid: 8b5f5ea26e1e33640a60dcdc3bea528f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8907803367339137831
+    second: Role2_0
+  - first:
+      213: -1547351894202499994
+    second: Role2_1
+  - first:
+      213: -8707856244807186222
+    second: Role2_2
+  - first:
+      213: -8324314983186036241
+    second: Role2_3
+  - first:
+      213: -5346831275576797278
+    second: Role2_4
+  - first:
+      213: -5159027895638130327
+    second: Role2_5
+  - first:
+      213: 8323305867876512903
+    second: Role2_6
+  - first:
+      213: -3116511410023592285
+    second: Role2_7
+  - first:
+      213: -1453325390446021785
+    second: Role2_8
+  - first:
+      213: 8114643728106606603
+    second: Role2_9
+  - first:
+      213: -7487015663799376947
+    second: Role2_10
+  - first:
+      213: -8375296111531505093
+    second: Role2_11
+  - first:
+      213: -5118189877727002745
+    second: Role2_12
+  - first:
+      213: -6434764076381873218
+    second: Role2_13
+  - first:
+      213: -5925838169775446905
+    second: Role2_14
+  - first:
+      213: -2414153226190544557
+    second: Role2_15
+  - first:
+      213: -8036191867403009867
+    second: Role2_16
+  - first:
+      213: 309733308738165611
+    second: Role2_17
+  - first:
+      213: -6630412636459983293
+    second: Role2_18
+  - first:
+      213: -7061290601950652351
+    second: Role2_19
+  - first:
+      213: -2925093255696382565
+    second: Role2_20
+  - first:
+      213: 130059865736851740
+    second: Role2_21
+  - first:
+      213: 3896955993368499765
+    second: Role2_22
+  - first:
+      213: 4000248030444979454
+    second: Role2_23
+  - first:
+      213: 7309259913057173495
+    second: Role2_24
+  - first:
+      213: -2774720353885073537
+    second: Role2_25
+  - first:
+      213: 9123420537601283359
+    second: Role2_26
+  - first:
+      213: -4583780384347619103
+    second: Role2_27
+  - first:
+      213: 678509917997962340
+    second: Role2_28
+  - first:
+      213: -2586484006848639020
+    second: Role2_29
+  - first:
+      213: 42660338299206133
+    second: Role2_30
+  - first:
+      213: 1724307869149856602
+    second: Role2_31
+  - first:
+      213: -5232481284622091118
+    second: Role2_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Role2_0
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 2338
+        width: 131
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4e8b07800216480800000000000000
+      internalID: -8907803367339137831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_1
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 2338
+        width: 131
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c388386a3b68ae0800000000000000
+      internalID: -1547351894202499994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_2
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 2338
+        width: 130
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8c91da1ea772780800000000000000
+      internalID: -8707856244807186222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_3
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 2338
+        width: 130
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe90cbc70a71a7c80800000000000000
+      internalID: -8324314983186036241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_4
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 2082
+        width: 131
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7db49984d3cc5b0800000000000000
+      internalID: -5346831275576797278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_5
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 2082
+        width: 132
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961882e66737768b0800000000000000
+      internalID: -5159027895638130327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_6
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1828
+        width: 142
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78434bb8692528370800000000000000
+      internalID: 8323305867876512903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_7
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1830
+        width: 143
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae8713726defb4d0800000000000000
+      internalID: -3116511410023592285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_8
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1835
+        width: 144
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763b867e140c4dbe0800000000000000
+      internalID: -1453325390446021785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_9
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1831
+        width: 145
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0055ac3a710d9070800000000000000
+      internalID: 8114643728106606603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_10
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1570
+        width: 144
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3e373fbe6c81890800000000000000
+      internalID: -7487015663799376947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_11
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1570
+        width: 140
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a447f8f88f4cb80800000000000000
+      internalID: -8375296111531505093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_12
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1574
+        width: 155
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ff41d6c6988f8b0800000000000000
+      internalID: -5118189877727002745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_13
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1571
+        width: 148
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb50d55a2023b6a0800000000000000
+      internalID: -6434764076381873218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_14
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1313
+        width: 151
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784651eb49133cda0800000000000000
+      internalID: -5925838169775446905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_15
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 1313
+        width: 152
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351ac877e643f7ed0800000000000000
+      internalID: -2414153226190544557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_16
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1313
+        width: 176
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b08f8cf216b97090800000000000000
+      internalID: -8036191867403009867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_17
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 1313
+        width: 176
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bd172adc46c4400800000000000000
+      internalID: 309733308738165611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_18
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1056
+        width: 239
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e9a8926da0cf3a0800000000000000
+      internalID: -6630412636459983293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_19
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1055
+        width: 179
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1485dee1c91410e90800000000000000
+      internalID: -7061290601950652351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_20
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 799
+        width: 97
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9583578e2bf767d0800000000000000
+      internalID: -2925093255696382565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_21
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 799
+        width: 99
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11b7c042c01ec100800000000000000
+      internalID: 130059865736851740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_22
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 799
+        width: 102
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5361f0a34d4c41630800000000000000
+      internalID: 3896955993368499765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_23
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 796
+        width: 132
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef40124b36cb38730800000000000000
+      internalID: 4000248030444979454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_24
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 540
+        width: 171
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff76c03a25bf6560800000000000000
+      internalID: 7309259913057173495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_25
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 540
+        width: 171
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f42ab0a863e79d0800000000000000
+      internalID: -2774720353885073537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_26
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 534
+        width: 189
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f155a3814a6ec9e70800000000000000
+      internalID: 9123420537601283359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_27
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 534
+        width: 192
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e08e8eb6042360c0800000000000000
+      internalID: -4583780384347619103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_28
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 278
+        width: 202
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46419deec2d8a6900800000000000000
+      internalID: 678509917997962340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_29
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 277
+        width: 208
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfce82ef76fa1cd0800000000000000
+      internalID: -2586484006848639020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_30
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 277
+        width: 210
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f972560a5f879000800000000000000
+      internalID: 42660338299206133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_31
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 276
+        width: 209
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5386180fd8fde710800000000000000
+      internalID: 1724307869149856602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Role2_32
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 20
+        width: 210
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c78389efd7267b0800000000000000
+      internalID: -5232481284622091118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Role2_0: -8907803367339137831
+      Role2_1: -1547351894202499994
+      Role2_10: -7487015663799376947
+      Role2_11: -8375296111531505093
+      Role2_12: -5118189877727002745
+      Role2_13: -6434764076381873218
+      Role2_14: -5925838169775446905
+      Role2_15: -2414153226190544557
+      Role2_16: -8036191867403009867
+      Role2_17: 309733308738165611
+      Role2_18: -6630412636459983293
+      Role2_19: -7061290601950652351
+      Role2_2: -8707856244807186222
+      Role2_20: -2925093255696382565
+      Role2_21: 130059865736851740
+      Role2_22: 3896955993368499765
+      Role2_23: 4000248030444979454
+      Role2_24: 7309259913057173495
+      Role2_25: -2774720353885073537
+      Role2_26: 9123420537601283359
+      Role2_27: -4583780384347619103
+      Role2_28: 678509917997962340
+      Role2_29: -2586484006848639020
+      Role2_3: -8324314983186036241
+      Role2_30: 42660338299206133
+      Role2_31: 1724307869149856602
+      Role2_32: -5232481284622091118
+      Role2_4: -5346831275576797278
+      Role2_5: -5159027895638130327
+      Role2_6: 8323305867876512903
+      Role2_7: -3116511410023592285
+      Role2_8: -1453325390446021785
+      Role2_9: 8114643728106606603
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
