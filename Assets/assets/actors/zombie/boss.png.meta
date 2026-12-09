@@ -222,727 +222,771 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Role2_0
+      name: boss_0
       rect:
         serializedVersion: 2
-        x: 75
-        y: 2338
-        width: 131
-        height: 176
+        x: 0
+        y: 2304
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9d4e8b07800216480800000000000000
-      internalID: -8907803367339137831
+      spriteID: 07a576e22d7a6824382f9a6ce78e2867
+      internalID: 150420699
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_1
+      name: boss_1
       rect:
         serializedVersion: 2
-        x: 331
-        y: 2338
-        width: 131
-        height: 176
+        x: 256
+        y: 2304
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 66c388386a3b68ae0800000000000000
-      internalID: -1547351894202499994
+      spriteID: 642409e446080234bac9c0a5c966ec15
+      internalID: -1783045207
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_2
+      name: boss_2
       rect:
         serializedVersion: 2
-        x: 587
-        y: 2338
-        width: 130
-        height: 176
+        x: 512
+        y: 2304
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2d8c91da1ea772780800000000000000
-      internalID: -8707856244807186222
+      spriteID: 2a498aba70a94574bbc21d19275993bd
+      internalID: -821199160
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_3
+      name: boss_3
       rect:
         serializedVersion: 2
-        x: 843
-        y: 2338
-        width: 130
-        height: 176
+        x: 768
+        y: 2304
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fe90cbc70a71a7c80800000000000000
-      internalID: -8324314983186036241
+      spriteID: 4d8c520e0cc05f14eade381e4245b688
+      internalID: 8418806
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_4
+      name: boss_4
       rect:
         serializedVersion: 2
-        x: 75
-        y: 2082
-        width: 131
-        height: 177
+        x: 0
+        y: 2048
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2a7db49984d3cc5b0800000000000000
-      internalID: -5346831275576797278
+      spriteID: 132d332d0d4a6a243896d23e9196e137
+      internalID: -974362405
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_5
+      name: boss_5
       rect:
         serializedVersion: 2
-        x: 331
-        y: 2082
-        width: 132
-        height: 176
+        x: 256
+        y: 2048
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 961882e66737768b0800000000000000
-      internalID: -5159027895638130327
+      spriteID: 7f3980ffb7d73ac41add4e5abb809cf0
+      internalID: 2033487846
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_6
+      name: boss_6
       rect:
         serializedVersion: 2
-        x: 80
-        y: 1828
-        width: 142
-        height: 171
+        x: 0
+        y: 1792
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 78434bb8692528370800000000000000
-      internalID: 8323305867876512903
+      spriteID: a86a3fbc9b788114da23f30d064eb106
+      internalID: 1176245578
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_7
+      name: boss_7
       rect:
         serializedVersion: 2
-        x: 332
-        y: 1830
-        width: 143
-        height: 172
+        x: 256
+        y: 1792
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3ae8713726defb4d0800000000000000
-      internalID: -3116511410023592285
+      spriteID: 3104e95336bec6c4b9718b7a55f5915c
+      internalID: 1206118342
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_8
+      name: boss_8
       rect:
         serializedVersion: 2
-        x: 585
-        y: 1835
-        width: 144
-        height: 168
+        x: 512
+        y: 1792
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 763b867e140c4dbe0800000000000000
-      internalID: -1453325390446021785
+      spriteID: e63c81802d7b2b240b1c77ff158defc4
+      internalID: -42297947
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_9
+      name: boss_9
       rect:
         serializedVersion: 2
-        x: 840
-        y: 1831
-        width: 145
-        height: 172
+        x: 768
+        y: 1792
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b0055ac3a710d9070800000000000000
-      internalID: 8114643728106606603
+      spriteID: 0b1acd7caf3178d4ca194e88e67ca84a
+      internalID: -319755208
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_10
+      name: boss_10
       rect:
         serializedVersion: 2
-        x: 76
-        y: 1570
-        width: 144
-        height: 173
+        x: 0
+        y: 1536
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dc3e373fbe6c81890800000000000000
-      internalID: -7487015663799376947
+      spriteID: f28f47dd69cd23d419bb7d072bd95c03
+      internalID: 83824850
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_11
+      name: boss_11
       rect:
         serializedVersion: 2
-        x: 337
-        y: 1570
-        width: 140
-        height: 173
+        x: 256
+        y: 1536
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b3a447f8f88f4cb80800000000000000
-      internalID: -8375296111531505093
+      spriteID: db32172d2f56e2e43a1abce3ebaa9e4a
+      internalID: -1452976414
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_12
+      name: boss_12
       rect:
         serializedVersion: 2
-        x: 580
-        y: 1574
-        width: 155
-        height: 172
+        x: 512
+        y: 1536
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 78ff41d6c6988f8b0800000000000000
-      internalID: -5118189877727002745
+      spriteID: e598af1198a51d843b5d819bb3fd6836
+      internalID: -1477640629
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_13
+      name: boss_13
       rect:
         serializedVersion: 2
-        x: 842
-        y: 1571
-        width: 148
-        height: 172
+        x: 768
+        y: 1536
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ebb50d55a2023b6a0800000000000000
-      internalID: -6434764076381873218
+      spriteID: 15c7de0ac6015104baabd20fca329ee3
+      internalID: -619036238
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_14
+      name: boss_14
       rect:
         serializedVersion: 2
-        x: 80
-        y: 1313
-        width: 151
-        height: 170
+        x: 0
+        y: 1280
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 784651eb49133cda0800000000000000
-      internalID: -5925838169775446905
+      spriteID: 90620a4b1d7b83e48a6fff8c36db8d6f
+      internalID: -1744937937
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_15
+      name: boss_15
       rect:
         serializedVersion: 2
-        x: 330
-        y: 1313
-        width: 152
-        height: 182
+        x: 256
+        y: 1280
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 351ac877e643f7ed0800000000000000
-      internalID: -2414153226190544557
+      spriteID: 9faec00c2a43da648add6de21f25c968
+      internalID: -848177626
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_16
+      name: boss_16
       rect:
         serializedVersion: 2
-        x: 533
-        y: 1313
-        width: 176
-        height: 202
+        x: 512
+        y: 1280
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5b08f8cf216b97090800000000000000
-      internalID: -8036191867403009867
+      spriteID: d1a2f9cad6d9dcd49aab592425b8d305
+      internalID: 562313371
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_17
+      name: boss_17
       rect:
         serializedVersion: 2
-        x: 777
-        y: 1313
-        width: 176
-        height: 193
+        x: 768
+        y: 1280
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b6bd172adc46c4400800000000000000
-      internalID: 309733308738165611
+      spriteID: 111ae9fdcc9ed344c98d380278e8e13e
+      internalID: 855700554
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_18
+      name: boss_18
       rect:
         serializedVersion: 2
-        x: 11
-        y: 1056
-        width: 239
-        height: 167
+        x: 0
+        y: 1024
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 34e9a8926da0cf3a0800000000000000
-      internalID: -6630412636459983293
+      spriteID: 7c7f7847cc9a7d942b2593aed914d2a5
+      internalID: -93402728
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_19
+      name: boss_19
       rect:
         serializedVersion: 2
-        x: 334
-        y: 1055
-        width: 179
-        height: 173
+        x: 256
+        y: 1024
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1485dee1c91410e90800000000000000
-      internalID: -7061290601950652351
+      spriteID: 3526b230daaab3e4dbfac5485df47080
+      internalID: 717771382
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_20
+      name: boss_20
       rect:
         serializedVersion: 2
-        x: 77
-        y: 799
-        width: 97
-        height: 213
+        x: 512
+        y: 1024
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b9583578e2bf767d0800000000000000
-      internalID: -2925093255696382565
+      spriteID: 26365ed4b1d5b794d8e848785c7119ce
+      internalID: -451515867
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_21
+      name: boss_21
       rect:
         serializedVersion: 2
-        x: 333
-        y: 799
-        width: 99
-        height: 207
+        x: 0
+        y: 768
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c11b7c042c01ec100800000000000000
-      internalID: 130059865736851740
+      spriteID: 241e9a1e163f7264bb1cbec218d7b8a4
+      internalID: 626056309
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_22
+      name: boss_22
       rect:
         serializedVersion: 2
-        x: 591
-        y: 799
-        width: 102
-        height: 195
+        x: 256
+        y: 768
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5361f0a34d4c41630800000000000000
-      internalID: 3896955993368499765
+      spriteID: fc8b1e7200fd9514ba67b642ae1818f9
+      internalID: -1623513226
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_23
+      name: boss_23
       rect:
         serializedVersion: 2
-        x: 849
-        y: 796
-        width: 132
-        height: 165
+        x: 512
+        y: 768
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ef40124b36cb38730800000000000000
-      internalID: 4000248030444979454
+      spriteID: 4e57a377db030e543bdb41f557ebcdc0
+      internalID: -1658007397
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_24
+      name: boss_24
       rect:
         serializedVersion: 2
-        x: 81
-        y: 540
-        width: 171
-        height: 141
+        x: 768
+        y: 768
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7ff76c03a25bf6560800000000000000
-      internalID: 7309259913057173495
+      spriteID: 89e0972e95522f0459f45149f739e841
+      internalID: -1187209625
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_25
+      name: boss_25
       rect:
         serializedVersion: 2
-        x: 337
-        y: 540
-        width: 171
-        height: 121
+        x: 0
+        y: 512
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f7f42ab0a863e79d0800000000000000
-      internalID: -2774720353885073537
+      spriteID: 7f9a8c8587bca2d41ac3a83fe065cdbe
+      internalID: 2096149616
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_26
+      name: boss_26
       rect:
         serializedVersion: 2
-        x: 580
-        y: 534
-        width: 189
-        height: 94
+        x: 256
+        y: 512
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f155a3814a6ec9e70800000000000000
-      internalID: 9123420537601283359
+      spriteID: d0cc79920ae8aaa44ba25fe6282566a6
+      internalID: 432548303
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_27
+      name: boss_27
       rect:
         serializedVersion: 2
-        x: 832
-        y: 534
-        width: 192
-        height: 88
+        x: 512
+        y: 512
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1e08e8eb6042360c0800000000000000
-      internalID: -4583780384347619103
+      spriteID: cd0f24e71fc2a2448a30dbfe7f580a89
+      internalID: 1024649130
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_28
+      name: boss_28
       rect:
         serializedVersion: 2
-        x: 55
-        y: 278
-        width: 202
-        height: 72
+        x: 768
+        y: 512
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 46419deec2d8a6900800000000000000
-      internalID: 678509917997962340
+      spriteID: 3cc2acf93209c4e42ae7caa2d9af4633
+      internalID: 1802769987
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_29
+      name: boss_29
       rect:
         serializedVersion: 2
-        x: 305
-        y: 277
-        width: 208
-        height: 60
+        x: 0
+        y: 256
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4dfce82ef76fa1cd0800000000000000
-      internalID: -2586484006848639020
+      spriteID: f21537eab2c8ac343a45a41a12fa07d0
+      internalID: -452688466
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_30
+      name: boss_30
       rect:
         serializedVersion: 2
-        x: 559
-        y: 277
-        width: 210
-        height: 58
+        x: 256
+        y: 256
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5f972560a5f879000800000000000000
-      internalID: 42660338299206133
+      spriteID: 5f19819f671800a409686749f15d20ac
+      internalID: -812245040
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_31
+      name: boss_31
       rect:
         serializedVersion: 2
-        x: 815
-        y: 276
-        width: 209
-        height: 59
+        x: 512
+        y: 256
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a5386180fd8fde710800000000000000
-      internalID: 1724307869149856602
+      spriteID: cb282096de9cba74ab0a5492e5024a44
+      internalID: 1773764405
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Role2_32
+      name: boss_32
       rect:
         serializedVersion: 2
-        x: 47
-        y: 20
-        width: 210
-        height: 59
+        x: 768
+        y: 256
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 29c78389efd7267b0800000000000000
-      internalID: -5232481284622091118
+      spriteID: b93976ac84d72f949aaa8a4b88cb7c0e
+      internalID: -282989934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae1f2770636998f42853c7ff5b74eea2
+      internalID: -1352541381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_34
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd84dd09c06d1c149a92053689ec2504
+      internalID: -928282454
       vertices: []
       indices: 
       edges: []
@@ -951,7 +995,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 7ff835c81c3188646aeeff2c67c3bdec
     internalID: 0
     vertices: []
     indices: 
@@ -961,39 +1005,41 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Role2_0: -8907803367339137831
-      Role2_1: -1547351894202499994
-      Role2_10: -7487015663799376947
-      Role2_11: -8375296111531505093
-      Role2_12: -5118189877727002745
-      Role2_13: -6434764076381873218
-      Role2_14: -5925838169775446905
-      Role2_15: -2414153226190544557
-      Role2_16: -8036191867403009867
-      Role2_17: 309733308738165611
-      Role2_18: -6630412636459983293
-      Role2_19: -7061290601950652351
-      Role2_2: -8707856244807186222
-      Role2_20: -2925093255696382565
-      Role2_21: 130059865736851740
-      Role2_22: 3896955993368499765
-      Role2_23: 4000248030444979454
-      Role2_24: 7309259913057173495
-      Role2_25: -2774720353885073537
-      Role2_26: 9123420537601283359
-      Role2_27: -4583780384347619103
-      Role2_28: 678509917997962340
-      Role2_29: -2586484006848639020
-      Role2_3: -8324314983186036241
-      Role2_30: 42660338299206133
-      Role2_31: 1724307869149856602
-      Role2_32: -5232481284622091118
-      Role2_4: -5346831275576797278
-      Role2_5: -5159027895638130327
-      Role2_6: 8323305867876512903
-      Role2_7: -3116511410023592285
-      Role2_8: -1453325390446021785
-      Role2_9: 8114643728106606603
+      boss_0: 150420699
+      boss_1: -1783045207
+      boss_10: 83824850
+      boss_11: -1452976414
+      boss_12: -1477640629
+      boss_13: -619036238
+      boss_14: -1744937937
+      boss_15: -848177626
+      boss_16: 562313371
+      boss_17: 855700554
+      boss_18: -93402728
+      boss_19: 717771382
+      boss_2: -821199160
+      boss_20: -451515867
+      boss_21: 626056309
+      boss_22: -1623513226
+      boss_23: -1658007397
+      boss_24: -1187209625
+      boss_25: 2096149616
+      boss_26: 432548303
+      boss_27: 1024649130
+      boss_28: 1802769987
+      boss_29: -452688466
+      boss_3: 8418806
+      boss_30: -812245040
+      boss_31: 1773764405
+      boss_32: -282989934
+      boss_33: -1352541381
+      boss_34: -928282454
+      boss_4: -974362405
+      boss_5: 2033487846
+      boss_6: 1176245578
+      boss_7: 1206118342
+      boss_8: -42297947
+      boss_9: -319755208
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

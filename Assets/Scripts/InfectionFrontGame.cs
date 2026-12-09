@@ -6,7 +6,7 @@ using UnityEngine.InputSystem;
 #endif
 
 // Entire prototype is engine drawn. Assign this optional catalog to replace placeholders.
-public class InfectionFrontGame : MonoBehaviour {
+public partial class InfectionFrontGame : MonoBehaviour {
  [SerializeField] InfectionFrontArt art;
  [SerializeField] Rect movementBounds=new Rect(20,20,920,500);
  [SerializeField] Vector2 cameraDeadZone=new Vector2(200,120);
@@ -22,9 +22,14 @@ public class InfectionFrontGame : MonoBehaviour {
  const float ReplayLineTime=.6f,ReplayNodeTime=.7f;
  bool ReplayDone {get{return replayIndex>=replay.Count;}}
  enum Screen { Menu, Map, Battle, Result }
- bool developerPanel,devMinimumDifficulty,devGuaranteedBoss;
+ bool developerPanel;
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+ bool devMinimumDifficulty,devGuaranteedBoss;
+#else
+ const bool devMinimumDifficulty=false,devGuaranteedBoss=false;
+#endif
  bool upgradesOpen,nodePopup; float sidebarProgress; Vector2 reportScroll; GUIStyle nodeNumber;
- Screen screen; bool paused, ended, met, muted; int[] grid,naturalGrowthTurns; bool[] bossAlive,bossKilled,bossPrev;
+ Screen screen; bool paused, ended, met; int[] grid,naturalGrowthTurns; float[] transmissionFactor; bool[] bossAlive,bossKilled,bossPrev;
  int selected,turn,level=1,points,kills,weapon,stable; float hp=80,maxHp=80,speed=180,rifleDamage=18,shotDamage=9;
  float hurtVignette; const float HurtVignetteDuration=.65f;
  float remaining,spawn,fire,dashCooldown,dashTime,invincible,accumulator; int difficulty,entryLevel,target,battleInfected; float xp,earned;
@@ -37,8 +42,9 @@ public class InfectionFrontGame : MonoBehaviour {
  readonly List<DecorPlacement> decor=new List<DecorPlacement>();
  readonly List<Enemy> enemies=new List<Enemy>(); readonly List<Bullet> bullets=new List<Bullet>();
  GUISkin runtimeSkin;
- AudioSource audioSource; Texture2D white; GUIStyle title,label,small; 
- class VisualFX {public Sprite[] frames;public Vector2 position;public float age,duration,size,angle;}
+ AudioSource audioSource; Texture2D white,bossRing; GUIStyle title,label,small; 
+ bool waitForFireRelease;Transform weaponRoot;
+ class VisualFX {public Transform attachment;public Sprite[] frames;public Vector2 position;public float age,duration,size,angle;}
  readonly List<VisualFX> visualFX=new List<VisualFX>();float animationClock,playerHurtTime;bool playerMoving;string playerAction="";
  void Effect(Sprite[] frames,Vector2 position,float duration,float size,float angle=0){if(frames!=null&&frames.Length>0)visualFX.Add(new VisualFX{frames=frames,position=position,duration=duration,size=size,angle=angle});}
  void DrawSprite(Sprite sprite,Vector2 center,float height,bool flip=false,float angle=0,Vector4 crop=default(Vector4)){
@@ -46,7 +52,16 @@ public class InfectionFrontGame : MonoBehaviour {
   Matrix4x4 old=GUI.matrix;GUI.matrix=old*Matrix4x4.Translate(new Vector3(center.x,center.y,0))*Matrix4x4.Rotate(Quaternion.Euler(0,0,angle))*Matrix4x4.Scale(new Vector3(flip?-1:1,1,1));
   GUI.DrawTextureWithTexCoords(new Rect(-width/2,-height/2,width,height),sprite.texture,new Rect(r.x/sprite.texture.width,r.y/sprite.texture.height,r.width/sprite.texture.width,r.height/sprite.texture.height),true);GUI.matrix=old;
  }
- void DrawVisualFX(){foreach(var fx in visualFX){int frame=Mathf.Min(fx.frames.Length-1,(int)(fx.age/fx.duration*fx.frames.Length));Vector4 crop=art?(fx.frames==art.fxDash?art.fxDashCrop:fx.frames==art.fxLevelUp?art.fxLevelUpCrop:Vector4.zero):Vector4.zero;DrawSprite(fx.frames[frame],fx.position,fx.size,false,fx.angle,crop);}}
+ void DrawVisualFX(){UpdateWeaponPose();foreach(var fx in visualFX){int frame=Mathf.Min(fx.frames.Length-1,(int)(fx.age/fx.duration*fx.frames.Length));Vector4 crop=art?(fx.frames==art.fxDash?art.fxDashCrop:fx.frames==art.fxLevelUp?art.fxLevelUpCrop:Vector4.zero):Vector4.zero;DrawSprite(fx.frames[frame],fx.attachment?(Vector2)fx.attachment.position:fx.position,fx.size,false,fx.attachment?fx.attachment.eulerAngles.z:fx.angle,crop);}}
+ void UpdateWeaponPose(){
+  if(!weaponRoot){var root=new GameObject("PlayerWeapon");weaponRoot=root.transform;weaponRoot.SetParent(transform,false);}
+  weaponRoot.position=new Vector3(WeaponPivot().x,WeaponPivot().y,0);weaponRoot.rotation=Quaternion.Euler(0,0,Mathf.Atan2(aim.y,aim.x)*Mathf.Rad2Deg);
+ }
+ void MuzzleEffect(){
+  Sprite[] frames=art?(weapon==0?art.fxRifleMuzzle:art.fxShotgunMuzzle):null;if(frames==null||frames.Length==0)return;
+  UpdateWeaponPose();var flash=new GameObject("MuzzleFlash");flash.transform.SetParent(weaponRoot,false);flash.transform.localPosition=new Vector3(38,0,0);
+  visualFX.Add(new VisualFX{frames=frames,attachment=flash.transform,duration=.16f,size=26});
+ }
  Vector2 WeaponPivot(){return player+new Vector2(0,-41);}
  void DrawPlayer(){
   Sprite[] frames=art?(dashTime>0?art.playerRun:playerHurtTime>0?art.playerHurt:playerMoving?art.playerWalk:art.playerIdle):null;
@@ -58,16 +73,49 @@ public class InfectionFrontGame : MonoBehaviour {
 
  }
  class Enemy { public Vector2 p,knockDirection; public int type,attackState;public bool hitDone; public float hp,max,speed,attack,flash,charge,stop,knock,phaseTime,animTime,deadTime; }
- Sprite[][] commonFrames;
+ Sprite[][] commonFrames,runnerFrames;
  void DrawCommon(Enemy e){
   if(commonFrames==null&&art)commonFrames=new Sprite[][]{art.commonIdle,art.commonWalk,art.commonAttack,art.commonHurt,art.commonDead};
+  if(e.type==1&&runnerFrames==null&&art&&art.runnerAnimationSheets!=null){runnerFrames=new Sprite[5][];for(int k=0;k<5;k++){var sheet=art.runnerAnimationSheets[k];if(!sheet)continue;runnerFrames[k]=new Sprite[sheet.width/128];for(int j=0;j<runnerFrames[k].Length;j++)runnerFrames[k][j]=Sprite.Create(sheet,new Rect(j*128,0,128,128),new Vector2(.5f,.5f),100);}}
+  var animationFrames=e.type==1?runnerFrames:commonFrames;
   int action=e.hp<=0?4:e.flash>0?3:e.attackState==1?2:e.attackState==2||e.knock>0?0:1;
-  if(commonFrames==null||commonFrames[action]==null||commonFrames[action].Length==0){Actor(e.p,13,Color.green,art?art.common:null);return;}
-  var frames=commonFrames[action];float t=action==4?e.deadTime:action==2?e.phaseTime:e.animTime;int frame=action==4?Mathf.Min(frames.Length-1,(int)(t*10)):action==2?Mathf.Min(frames.Length-1,(int)(t/.42f*frames.Length)):(int)(t*10)%frames.Length;
+  if(animationFrames==null||animationFrames[action]==null||animationFrames[action].Length==0){Actor(e.p,13,Color.green,art?art.common:null);return;}
+  var frames=animationFrames[action];float t=action==4?e.deadTime:action==2?e.phaseTime:e.animTime;int frame=action==4?Mathf.Min(frames.Length-1,(int)(t*10)):action==2?Mathf.Min(frames.Length-1,(int)(t/(e.type==2?.7f:e.type==1?.32f:.42f)*frames.Length)):(int)(t*(e.type==1?14:10))%frames.Length;
   // Use the full authored cell rather than textureRect's trimmed mesh bounds.
   Sprite sprite=frames[frame];Rect r=sprite.rect;float scale=1.125f;Vector2 center=e.p+new Vector2(0,-48);
   Matrix4x4 old=GUI.matrix;GUI.matrix=old*Matrix4x4.Translate(new Vector3(center.x,center.y,0))*Matrix4x4.Scale(new Vector3(player.x<e.p.x?-1:1,1,1));
   GUI.DrawTextureWithTexCoords(new Rect(-r.width*scale/2,-r.height*scale/2,r.width*scale,r.height*scale),sprite.texture,new Rect(r.x/sprite.texture.width,r.y/sprite.texture.height,r.width/sprite.texture.width,r.height/sprite.texture.height),true);GUI.matrix=old;
+ }
+ void DrawHeavy(Enemy e){
+  Sprite[] frames=art?(e.hp<=0?art.heavyDead:e.attackState==1?art.heavyAttack:e.attackState==2||e.stop>0?art.heavyIdle:art.heavyWalk):null;
+  if(frames==null||frames.Length==0){Actor(e.p,20,Color.gray,art?art.heavy:null);return;}
+  int frame=e.hp<=0?Mathf.Min(frames.Length-1,(int)(e.deadTime/.8f*frames.Length)):e.attackState==1?Mathf.Min(frames.Length-1,(int)(e.phaseTime/.7f*frames.Length)):(int)(e.animTime*8)%frames.Length;
+  Sprite sprite=frames[frame];Rect r=sprite.rect;const float scale=.78f;Vector2 center=e.p+new Vector2(0,14-r.height*scale/2);
+  Matrix4x4 old=GUI.matrix;GUI.matrix=old*Matrix4x4.Translate(new Vector3(center.x,center.y,0))*Matrix4x4.Scale(new Vector3(player.x<e.p.x?-1:1,1,1));
+  GUI.DrawTextureWithTexCoords(new Rect(-r.width*scale/2,-r.height*scale/2,r.width*scale,r.height*scale),sprite.texture,new Rect(r.x/sprite.texture.width,r.y/sprite.texture.height,r.width/sprite.texture.width,r.height/sprite.texture.height),true);GUI.matrix=old;
+ }
+ void DrawBoss(Enemy e){
+ Sprite[] frames=art?(e.hp<=0?art.bossDead:e.flash>0?art.bossHurt:e.attackState==1?art.bossAttack:e.attackState==2?art.bossIdle:art.bossRun):null;
+ if(frames==null||frames.Length==0){Actor(e.p,30,Color.red,art?art.boss:null);return;}
+ float clock=e.hp<=0?e.deadTime:e.attackState==1?e.phaseTime:e.animTime;
+ int frame=e.hp<=0?Mathf.Min(frames.Length-1,(int)(clock/1.3f*frames.Length)):e.flash>0?Mathf.Min(frames.Length-1,(int)((.1f-e.flash)/.1f*frames.Length)):e.attackState==1?Mathf.Min(frames.Length-1,(int)(clock/.65f*frames.Length)):(int)(clock*10)%frames.Length;
+ Sprite sprite=frames[Mathf.Max(0,frame)];Rect r=sprite.rect;const float scale=.9f;Vector2 center=e.p+new Vector2(0,24-r.height*scale/2);
+ Matrix4x4 old=GUI.matrix;GUI.matrix=old*Matrix4x4.Translate(new Vector3(center.x,center.y,0))*Matrix4x4.Scale(new Vector3(player.x<e.p.x?-1:1,1,1));
+ GUI.DrawTextureWithTexCoords(new Rect(-r.width*scale/2,-r.height*scale/2,r.width*scale,r.height*scale),sprite.texture,new Rect(r.x/sprite.texture.width,r.y/sprite.texture.height,r.width/sprite.texture.width,r.height/sprite.texture.height),true);GUI.matrix=old;
+ }
+ void DrawBossTop(Enemy e){
+ if(!bossRing){bossRing=new Texture2D(96,96,TextureFormat.RGBA32,false);var pixels=new Color[96*96];for(int y=0;y<96;y++)for(int x=0;x<96;x++){float r=Vector2.Distance(new Vector2(x+.5f,y+.5f),new Vector2(48,48));pixels[y*96+x]=new Color(1,.08f,.04f,Mathf.Clamp01(1-Mathf.Abs(r-43)/3)*.9f);}bossRing.SetPixels(pixels);bossRing.Apply();}
+ GUI.DrawTexture(new Rect(e.p.x-52,e.p.y-12,104,34),bossRing);
+ DrawBoss(e);
+ if(e.hp>0){Box(e.p.x-38,e.p.y-158,76,5,Color.black);Box(e.p.x-38,e.p.y-158,76*e.hp/e.max,5,Color.red);if(art&&art.bossMark)GUI.DrawTexture(new Rect(e.p.x-27,e.p.y-217,54,54),art.bossMark,ScaleMode.ScaleToFit);}
+ }
+ void TickBoss(Enemy e,float dt,bool dashProtected){
+ e.animTime+=dt;e.flash-=dt;e.attack-=dt;e.charge+=dt;if(e.hp<=0){e.deadTime+=dt;return;}
+ if(e.attackState==1){e.phaseTime+=dt;if(!e.hitDone&&e.phaseTime>=.3f){e.hitDone=true;if(Vector2.Distance(player,e.p)<=90&&invincible<=0&&!dashProtected)DamagePlayer(25*worldDamage);}if(e.phaseTime>=.65f){e.attackState=2;e.phaseTime=0;}}
+ else if(e.attackState==2){e.phaseTime+=dt;if(e.phaseTime>=.5f){e.attackState=0;e.phaseTime=0;}}
+ else if(Vector2.Distance(player,e.p)<=72&&e.attack<=0){e.attackState=1;e.phaseTime=0;e.hitDone=false;e.attack=1.4f;}
+ else e.p+=(player-e.p).normalized*e.speed*(e.charge%1.4f<.25f?3.5f:1)*dt;
+ e.p=ClampToGround(e.p,30);
  }
  void DamagePlayer(float damage){
   hp-=damage;invincible=.5f;hurtVignette=HurtVignetteDuration;playerHurtTime=.22f;Sound(art?art.hurt:null);if(hp<=0){hp=0;Finish(true);}
@@ -76,25 +124,26 @@ public class InfectionFrontGame : MonoBehaviour {
   e.animTime+=dt;e.attack-=dt;e.flash-=dt;
   if(e.hp<=0){e.deadTime+=dt;return;}
   if(e.knock>0){float step=Mathf.Min(dt,e.knock);e.p+=e.knockDirection*(ShotgunKnockbackDistance/ShotgunKnockbackTime)*step;e.knock=Mathf.Max(0,e.knock-dt);e.attackState=0;e.phaseTime=0;}
+  else if(e.type==2&&e.stop>0){e.stop=Mathf.Max(0,e.stop-dt);}
   else if(e.attackState==1){
    e.phaseTime+=dt;
-   if(!e.hitDone&&e.phaseTime>=.21f){e.hitDone=true;if(Vector2.Distance(player,e.p)<=52&&invincible<=0&&!dashProtected)DamagePlayer(10*worldDamage);}
-   if(e.phaseTime>=.42f){e.attackState=2;e.phaseTime=0;}
-  }else if(e.attackState==2){e.phaseTime+=dt;if(e.phaseTime>=.4f){e.attackState=0;e.phaseTime=0;}}
-  else if(Vector2.Distance(player,e.p)<=44&&e.attack<=0){e.attackState=1;e.phaseTime=0;e.hitDone=false;e.attack=1;}
+   if(!e.hitDone&&e.phaseTime>=(e.type==2?.29f:e.type==1?.16f:.21f)){e.hitDone=true;if(Vector2.Distance(player,e.p)<=52&&invincible<=0&&!dashProtected)DamagePlayer((e.type==2?20:e.type==1?8:10)*worldDamage);}
+   if(e.phaseTime>=(e.type==2?.7f:e.type==1?.32f:.42f)){e.attackState=e.type==1?0:2;e.phaseTime=0;}
+  }else if(e.attackState==2){e.phaseTime+=dt;if(e.phaseTime>=(e.type==2?.8f:.4f)){e.attackState=0;e.phaseTime=0;}}
+  else if(Vector2.Distance(player,e.p)<=44&&e.attack<=0){e.attackState=1;e.phaseTime=0;e.hitDone=false;e.attack=e.type==1?.75f:1;Sound(art?(e.type==1?art.runnerAttack:e.type==2?art.heavyAttackSound:null):null);}
   else e.p+=(player-e.p).normalized*e.speed*dt;
-  e.p=ClampToGround(e.p,13);
+  e.p=ClampToGround(e.p,e.type==2?20:13);
  }
  class Bullet { public Vector2 p,v; public float distance,damage; public bool shotgun; }
  // Per-neighbor transmission chance, indexed by source infection level.
  public const float Level1SpreadChance=.03f,Level2SpreadChance=.4f,Level3TwoTargetsChance=.4f;
  public const float ShotgunKnockbackDistance=45f,ShotgunKnockbackTime=.15f,HeavyStopTime=.3f;
- static readonly float[] times={0,20,22,24,26},intervals={0,1.15f,.82f,.58f,.43f},multipliers={0,1.05f,1.15f,1.4f,1.7f},speeds={0,1.02f,1.07f,1.16f,1.23f},damageMultipliers={0,1,1.05f,1.12f,1.2f};
+ static readonly float[] times={0,30,32,34,36},intervals={0,1.15f,.82f,.58f,.43f},multipliers={0,1.05f,1.15f,1.4f,1.7f},speeds={0,1.02f,1.07f,1.16f,1.23f},damageMultipliers={0,1,1.05f,1.12f,1.2f};
  static readonly int[] targets={0,10,15,21,26},caps={0,15,20,25,30},mag={20,6};
  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void Bootstrap(){if(FindFirstObjectByType<InfectionFrontGame>()==null)new GameObject("Infection Front Runtime").AddComponent<InfectionFrontGame>();}
- void Awake(){white=Texture2D.whiteTexture; audioSource=gameObject.AddComponent<AudioSource>(); art=art?art:Resources.Load<InfectionFrontArt>("InfectionFrontArt"); if(art&&art.music){audioSource.clip=art.music;audioSource.loop=true;audioSource.Play();} Reset();screen=Screen.Menu;}
- void Sound(AudioClip clip){if(clip&&!muted)audioSource.PlayOneShot(clip);}
- void Reset(){redRoads.Clear();RandomizeCities();grid=CreateRandomGrid();naturalGrowthTurns=new int[NodeCount];bossAlive=new bool[NodeCount];bossKilled=new bool[NodeCount];bossPrev=new bool[NodeCount];turn=0;level=1;xp=0;points=stable=0;hp=maxHp=80;speed=180;rifleDamage=18;shotDamage=9;Array.Clear(reloadUpgrades,0,2);terminal="";selected=Array.FindIndex(grid,x=>x>0);Edges();screen=Screen.Map;paused=false;upgradesOpen=nodePopup=false;sidebarProgress=0;}
+ void Awake(){white=Texture2D.whiteTexture; audioSource=gameObject.AddComponent<AudioSource>(); art=art?art:Resources.Load<InfectionFrontArt>("InfectionFrontArt"); InitializeAudio(); Reset();screen=Screen.Menu;}
+ void Sound(AudioClip clip){if(clip&&effectsVolume>0)audioSource.PlayOneShot(clip);}
+ void Reset(){endingPresented=false;endingDelay=0;redRoads.Clear();RandomizeCities();grid=CreateRandomGrid();naturalGrowthTurns=new int[NodeCount];transmissionFactor=new float[NodeCount];for(int i=0;i<NodeCount;i++)transmissionFactor[i]=1;bossAlive=new bool[NodeCount];bossKilled=new bool[NodeCount];bossPrev=new bool[NodeCount];turn=0;level=1;xp=0;points=stable=0;hp=maxHp=80;speed=180;rifleDamage=18;shotDamage=9;Array.Clear(reloadUpgrades,0,2);terminal="";selected=Array.FindIndex(grid,x=>x>0);Edges();screen=Screen.Map;paused=false;upgradesOpen=nodePopup=false;sidebarProgress=0;}
  public List<int> Neighbors(int i){return new List<int>(cityLinks[i]);}
  void SampleCities(){
   cityPositions=new Vector2[NodeCount];cityLinks=new List<int>[NodeCount];
@@ -181,7 +230,13 @@ public class InfectionFrontGame : MonoBehaviour {
  public int[] Spread(int[] old){return Spread(old,()=>UnityEngine.Random.value);}
  public int[] Spread(int[] old,Func<float> roll,int protectedNode=-1){
   var next=(int[])old.Clone();spreadSources=new List<int>[NodeCount];for(int i=0;i<NodeCount;i++)spreadSources[i]=new List<int>();
-  var order=new List<int>();for(int i=0;i<NodeCount;i++)order.Add(i);order.Sort((a,b)=>{int c=old[b].CompareTo(old[a]);return c!=0?c:a.CompareTo(b);});
+  // Two or more adjacent level-1 districts form one additional 50% pressure check.
+  for(int i=0;i<NodeCount;i++){
+   if(i==protectedNode||old[i]!=0||next[i]>old[i])continue;
+   int light=0;float lightFactor=0;foreach(int j in Neighbors(i))if(j!=protectedNode&&old[j]==1){light++;lightFactor+=transmissionFactor[j];}
+   if(light>=2&&roll()<Level2SpreadChance*(lightFactor/light)){next[i]=old[i]+1;foreach(int j in Neighbors(i))if(j!=protectedNode&&old[j]==1&&spreadSources[i].Count<2)spreadSources[i].Add(j);}
+  }
+  var order=new List<int>();for(int i=0;i<NodeCount;i++)order.Add(i);order.Sort((a,b)=>{int c=old[a].CompareTo(old[b]);return c!=0?c:a.CompareTo(b);});
   foreach(int source in order){
    if(old[source]<1||source==protectedNode)continue;
    var candidates=Neighbors(source);candidates.RemoveAll(i=>old[i]>=old[source]||i==protectedNode||next[i]>old[i]);
@@ -189,20 +244,14 @@ public class InfectionFrontGame : MonoBehaviour {
    for(int k=candidates.Count-1;k>0;k--){int j=Math.Min(k,(int)(roll()*(k+1)));int temp=candidates[k];candidates[k]=candidates[j];candidates[j]=temp;}
    int count=old[source]==4?2:old[source]==3?(roll()<Level3TwoTargetsChance?2:1):(roll()<(old[source]==2?Level2SpreadChance:Level1SpreadChance)?1:0);
    for(int k=0;k<Math.Min(count,candidates.Count);k++){
-    int targetIndex=candidates[k];
+    int targetIndex=candidates[k];if(transmissionFactor[source]<1&&roll()>=transmissionFactor[source])continue;
     next[targetIndex]=old[targetIndex]+1;if(spreadSources[targetIndex].Count==0)spreadSources[targetIndex].Add(source);
    }
-  }
-  // Two or more adjacent level-1 districts form one additional 50% pressure check.
-  for(int i=0;i<NodeCount;i++){
-   if(i==protectedNode||old[i]!=0||next[i]>old[i])continue;
-   int light=0;foreach(int j in Neighbors(i))if(j!=protectedNode&&old[j]==1)light++;
-   if(light>=2&&roll()<Level2SpreadChance){next[i]=old[i]+1;foreach(int j in Neighbors(i))if(j!=protectedNode&&old[j]==1&&spreadSources[i].Count<2)spreadSources[i].Add(j);}
   }
   return next;
  }
  void Edges(){for(int i=0;i<NodeCount;i++){bool condition=grid[i]==4;foreach(int j in Neighbors(i))condition &= grid[j]==4;if(!condition)bossAlive[i]=false;else if(!bossPrev[i]&&!bossKilled[i])bossAlive[i]=UnityEngine.Random.value<.2f;bossPrev[i]=condition;}}
- void StartBattle(){entryLevel=grid[selected];if(entryLevel==0)return;difficulty=devMinimumDifficulty?1:entryLevel;battleInfected=Array.FindAll(grid,x=>x>0).Length;worldHealth=1+HealthPerInfected*battleInfected;worldDamage=(1+DamagePerInfected*battleInfected)*damageMultipliers[difficulty];worldSpeed=1+SpeedPerInfected*battleInfected;battleDifficultyScale=devMinimumDifficulty?1:DifficultyScale;worldHealth*=battleDifficultyScale;worldDamage*=battleDifficultyScale;if(devMinimumDifficulty)worldHealth=worldDamage=worldSpeed=1;remaining=times[difficulty];target=targets[difficulty];kills=0;earned=0;ended=met=paused=false;spawn=fire=dashCooldown=dashTime=invincible=hurtVignette=0;player=new Vector2(480,270);cameraOffset=Vector2.zero;aim=Vector2.right;weapon=0;for(int i=0;i<2;i++){ammo[i]=mag[i];reserve[i]=mag[i]*4;reloading[i]=0;}enemies.Clear();bullets.Clear();visualFX.Clear();animationClock=playerHurtTime=0;playerAction="";BuildDecor();if(bossAlive[selected]||(devGuaranteedBoss&&entryLevel==4&&!bossKilled[selected]))Spawn(3);screen=Screen.Battle;}
+ void StartBattle(){waitForFireRelease=true;entryLevel=grid[selected];if(entryLevel==0)return;difficulty=devMinimumDifficulty?1:entryLevel;battleInfected=Array.FindAll(grid,x=>x>0).Length;worldHealth=1+HealthPerInfected*battleInfected;worldDamage=(1+DamagePerInfected*battleInfected)*damageMultipliers[difficulty];worldSpeed=1+SpeedPerInfected*battleInfected;battleDifficultyScale=devMinimumDifficulty?1:DifficultyScale;worldHealth*=battleDifficultyScale;worldDamage*=battleDifficultyScale;if(devMinimumDifficulty)worldHealth=worldDamage=worldSpeed=1;remaining=times[difficulty];target=targets[difficulty];kills=0;earned=0;ended=met=paused=false;spawn=fire=dashCooldown=dashTime=invincible=hurtVignette=0;player=new Vector2(480,270);cameraOffset=Vector2.zero;aim=Vector2.right;weapon=0;for(int i=0;i<2;i++){ammo[i]=mag[i];reserve[i]=mag[i]*4;reloading[i]=0;}enemies.Clear();bullets.Clear();foreach(var fx in visualFX)if(fx.attachment)Destroy(fx.attachment.gameObject);visualFX.Clear();animationClock=playerHurtTime=0;playerAction="";BuildDecor();if(bossAlive[selected]||(devGuaranteedBoss&&entryLevel==4&&!bossKilled[selected]))Spawn(3);screen=Screen.Battle;}
  void BuildDecor(){
  decor.Clear();if(!art||art.battleDecor==null||art.battleDecor.Length==0)return;
  int count=UnityEngine.Random.Range(10,17);
@@ -219,7 +268,7 @@ public class InfectionFrontGame : MonoBehaviour {
  for(int i=0;i<NodeCount;i++){int before=i==selected?local:replayLevels[i];if(grid[i]==before)continue;
  var change=new MapChange{node=i,from=before,to=grid[i],reason="自然增长"};if(spreadSources!=null&&spreadSources[i].Count>0){change.sources.AddRange(spreadSources[i]);change.reason="邻接传播";}replay.Add(change);}
  var world=replay.GetRange(localCount,replay.Count-localCount);
- world.Sort((a,b)=>{int sa=a.sources.Count>0?(a.sources[0]==selected?local:replayLevels[a.sources[0]]):a.from;int sb=b.sources.Count>0?(b.sources[0]==selected?local:replayLevels[b.sources[0]]):b.from;int c=sb.CompareTo(sa);return c!=0?c:a.node.CompareTo(b.node);});
+ world.Sort((a,b)=>{int sa=a.sources.Count>0?(a.sources[0]==selected?local:replayLevels[a.sources[0]]):a.from;int sb=b.sources.Count>0?(b.sources[0]==selected?local:replayLevels[b.sources[0]]):b.from;int c=sa.CompareTo(sb);return c!=0?c:a.node.CompareTo(b.node);});
  replay.RemoveRange(localCount,replay.Count-localCount);replay.AddRange(world);
  }
  void UpdateReplay(float dt){
@@ -259,17 +308,17 @@ public class InfectionFrontGame : MonoBehaviour {
    if(snapshot[i]!=previous[i])naturalGrowthTurns[i]=0;
    if(snapshot[i]==0||survivedHere){naturalGrowthTurns[i]=0;continue;}
    int period=snapshot[i]<=2?2:snapshot[i]==3?3:4;
-   naturalGrowthTurns[i]++;
+   if(snapshot[i]!=3||UnityEngine.Random.value<.3f)naturalGrowthTurns[i]++;
    if(naturalGrowthTurns[i]>=period){naturalGrowthTurns[i]=0;next[i]=Mathf.Max(next[i],Mathf.Min(4,snapshot[i]+1));}
    if(next[i]!=snapshot[i])naturalGrowthTurns[i]=0;
   }
   grid=next;
  }
- void Finish(bool death){if(ended)return;ended=true;reportScroll=Vector2.zero;float healed=0;if(!death&&met){float previousHp=hp;hp=Mathf.Min(maxHp,hp+maxHp*ClearHealPercent[entryLevel]);healed=hp-previousHp;}int before=grid[selected];int[] previous=(int[])grid.Clone();grid[selected]=death?Math.Min(4,before+1):met?0:Math.Max(0,before-1);int local=grid[selected];BeginReplay(previous,local);ResolveWorldGrowth(death,previous);RecordWorldReplay(local);int changes=0;bool equal=true;for(int i=0;i<NodeCount;i++){if(grid[i]!=(i==selected?local:previous[i]))changes++;if(grid[i]!=previous[i])equal=false;}stable=equal?stable+1:0;turn++;Edges();terminal=Array.TrueForAll(grid,x=>x==0)?"VICTORY / 全城净化":Array.TrueForAll(grid,x=>x==4)?"DEFEAT / 防线崩溃":"";result=(death?"行动失败":met?"清剿成功":"撤回防线 · 感染抑制")+"\n\n普通击杀  "+kills+"    获得经验  "+earned.ToString("0.#")+"\n节点感染  "+before+" → "+local+" → "+grid[selected]+"    世界增长变化  "+changes+"\n"+(death?"已恢复生命；经验与 Boss 战果保留。":met?"攻略恢复生命 +"+healed.ToString("0.0")+"（最大生命的"+(ClearHealPercent[entryLevel]*100).ToString("0")+"%）":"");if(death)hp=maxHp;screen=Screen.Result;Sound(art?(death?art.defeat:art.extraction):null);}
+ void Finish(bool death){if(ended)return;ended=true;endingPresented=false;endingDelay=0;reportScroll=Vector2.zero;if(!death&&!met)transmissionFactor[selected]=Mathf.Max(.2f,transmissionFactor[selected]*.8f);float healed=0;if(!death&&met){float previousHp=hp;hp=Mathf.Min(maxHp,hp+maxHp*ClearHealPercent[entryLevel]);healed=hp-previousHp;}int before=grid[selected];int[] previous=(int[])grid.Clone();grid[selected]=death?Math.Min(4,before+1):met?0:Math.Max(0,before-1);int local=grid[selected];BeginReplay(previous,local);ResolveWorldGrowth(death,previous);RecordWorldReplay(local);int changes=0;bool equal=true;for(int i=0;i<NodeCount;i++){if(grid[i]!=(i==selected?local:previous[i]))changes++;if(grid[i]!=previous[i])equal=false;}stable=equal?stable+1:0;turn++;Edges();terminal=Array.TrueForAll(grid,x=>x==0)?"VICTORY / 全城净化":Array.TrueForAll(grid,x=>x==4)?"DEFEAT / 防线崩溃":"";result=(death?"行动失败":met?"清剿成功":"撤回防线 · 感染抑制")+"\n\n普通击杀  "+kills+"    获得经验  "+earned.ToString("0.#")+"\n节点感染  "+before+" → "+local+" → "+grid[selected]+"    世界增长变化  "+changes+"\n"+(death?"已恢复生命；经验与 Boss 战果保留。":met?"攻略恢复生命 +"+healed.ToString("0.0")+"（最大生命的"+(ClearHealPercent[entryLevel]*100).ToString("0")+"%）":"传播压制：当前传播倍率 "+transmissionFactor[selected].ToString("0.00")+"（本局持续）");if(death)hp=maxHp;screen=Screen.Result;if(death)Sound(art?art.death:null);if(terminal=="")Sound(art?(death?art.defeat:met?art.extraction:art.incomplete):null);}
  public static int ExperienceToNext(int currentLevel){int n=currentLevel-1;return 40+20*n+5*n*n;}
- public static float KillExperience(int enemyType,int currentLevel){return new float[]{1f,2f,3.5f,25f}[enemyType]*(1+.05f*(currentLevel-1));}
+ public static float KillExperience(int enemyType,int currentLevel){return new float[]{1f,2f,3.5f,25f}[enemyType]*1.5f*(1+.05f*(currentLevel-1));}
  void Gain(float value){earned+=value;xp+=value;while(xp>=ExperienceToNext(level)){xp-=ExperienceToNext(level);level++;points++;hp=maxHp;Effect(art?art.fxLevelUp:null,player,.6f,80);Sound(art?art.levelUp:null);}}
- void Spawn(int type=-1){if(type<0){float r=UnityEngine.Random.value;type=difficulty==1?(r<(devMinimumDifficulty?1f:.65f)?0:1):difficulty==2?(r<.75f?0:r<.95f?1:2):difficulty==3?(r<.55f?0:r<.85f?1:2):(r<.4f?0:r<.75f?1:2);}Vector2 best=Vector2.zero;float far=-1;for(int k=0;k<8;k++){Vector2 p=k%2==0?new Vector2(UnityEngine.Random.Range(20,940),k%4==0?25:515):new Vector2(k%4==1?20:940,UnityEngine.Random.Range(25,515));float d=(p-player).sqrMagnitude;if(d>far){far=d;best=p;}}best=ClampToGround(best,type==3?30:type==2?20:13);float health=new float[]{30,22,90,600}[type]*multipliers[difficulty]*worldHealth;enemies.Add(new Enemy{p=best,type=type,hp=health,max=health,speed=new float[]{70,135,45,55}[type]*speeds[difficulty]*worldSpeed});}
+ void Spawn(int type=-1){if(type==3)Sound(art?art.bossWarning:null);if(type<0){float r=UnityEngine.Random.value;type=difficulty==1?(r<(devMinimumDifficulty?1f:.65f)?0:1):difficulty==2?(r<.75f?0:r<.95f?1:2):difficulty==3?(r<.55f?0:r<.85f?1:2):(r<.4f?0:r<.75f?1:2);}Vector2 best=Vector2.zero;float far=-1;for(int k=0;k<8;k++){Vector2 p=k%2==0?new Vector2(UnityEngine.Random.Range(20,940),k%4==0?25:515):new Vector2(k%4==1?20:940,UnityEngine.Random.Range(25,515));float d=(p-player).sqrMagnitude;if(d>far){far=d;best=p;}}best=ClampToGround(best,type==3?30:type==2?20:13);float health=new float[]{30,22,90,600}[type]*multipliers[difficulty]*worldHealth;enemies.Add(new Enemy{p=best,type=type,hp=health,max=health,speed=new float[]{70,135,45,55}[type]*speeds[difficulty]*worldSpeed});}
  bool Key(string key){
 #if ENABLE_INPUT_SYSTEM
  var k=Keyboard.current;if(k==null)return false;switch(key){case "w":return k.wKey.isPressed||k.upArrowKey.isPressed;case "s":return k.sKey.isPressed||k.downArrowKey.isPressed;case "a":return k.aKey.isPressed||k.leftArrowKey.isPressed;case "d":return k.dKey.isPressed||k.rightArrowKey.isPressed;case "space":return k.spaceKey.wasPressedThisFrame;case "esc":return k.escapeKey.wasPressedThisFrame;case "r":return k.rKey.wasPressedThisFrame;case "1":return k.digit1Key.wasPressedThisFrame;case "2":return k.digit2Key.wasPressedThisFrame;}
@@ -277,14 +326,14 @@ public class InfectionFrontGame : MonoBehaviour {
  if(key=="esc")return Input.GetKeyDown(KeyCode.Escape);if(key=="space")return Input.GetKeyDown(KeyCode.Space);return key=="r"||key=="1"||key=="2"?Input.GetKeyDown(key):Input.GetKey(key);
 #endif
  return false;}
- void Update(){if(screen==Screen.Result){UpdateReplay(Time.unscaledDeltaTime);return;}if(screen==Screen.Map){sidebarProgress=Mathf.MoveTowards(sidebarProgress,upgradesOpen?1:0,Time.unscaledDeltaTime*5);return;}if(screen!=Screen.Battle)return;if(Key("esc")){paused=!paused;accumulator=0;}if(paused)return;
+ void Update(){UpdateAudio();if(screen==Screen.Result){UpdateReplay(Time.unscaledDeltaTime);UpdateCampaignResult(Time.unscaledDeltaTime);return;}if(screen==Screen.Map){sidebarProgress=Mathf.MoveTowards(sidebarProgress,upgradesOpen?1:0,Time.unscaledDeltaTime*5);return;}if(screen!=Screen.Battle)return;if(Key("esc")){paused=!paused;accumulator=0;}if(paused)return;
 #if ENABLE_INPUT_SYSTEM
  Vector2 mouse=Mouse.current!=null?Mouse.current.position.ReadValue():Vector2.zero;bool rifleHeld=Mouse.current!=null&&Mouse.current.leftButton.isPressed;bool shotgunHeld=Mouse.current!=null&&Mouse.current.rightButton.isPressed;
 #else
  Vector2 mouse=Input.mousePosition;bool rifleHeld=Input.GetMouseButton(0);bool shotgunHeld=Input.GetMouseButton(1);
 #endif
- mouseAim=new Vector2(mouse.x/UnityEngine.Screen.width*960,(UnityEngine.Screen.height-mouse.y)/UnityEngine.Screen.height*540);aim=(mouseAim+cameraOffset-WeaponPivot()).normalized;
- bool shooting=rifleHeld||shotgunHeld;if(shooting)weapon=shotgunHeld?1:0;if(Key("r")){Reload(0);Reload(1);}Vector2 move=new Vector2((Key("d")?1:0)-(Key("a")?1:0),(Key("s")?1:0)-(Key("w")?1:0)).normalized;
+ mouseAim=(new Vector2(mouse.x,UnityEngine.Screen.height-mouse.y)-ViewOffset())/ViewScale();aim=(mouseAim+cameraOffset-WeaponPivot()).normalized;
+ if(waitForFireRelease&&!rifleHeld&&!shotgunHeld)waitForFireRelease=false;bool shooting=!waitForFireRelease&&(rifleHeld||shotgunHeld);if(shooting)weapon=shotgunHeld?1:0;if(Key("r")){Reload(0);Reload(1);}Vector2 move=new Vector2((Key("d")?1:0)-(Key("a")?1:0),(Key("s")?1:0)-(Key("w")?1:0)).normalized;
  if(Key("space")&&dashCooldown<=0){dashTime=.18f;dashCooldown=3;invincible=Mathf.Max(invincible,.22f);dashDirection=move==Vector2.zero?aim:move;Effect(art?art.fxDash:null,player,.3f,45,Mathf.Atan2(dashDirection.y,dashDirection.x)*Mathf.Rad2Deg);Sound(art?art.dash:null);}accumulator=Mathf.Min(accumulator+Time.deltaTime,5f/60);while(accumulator>=1f/60&&screen==Screen.Battle){Tick(1f/60,move,shooting);accumulator-=1f/60;}}
  public static float ReloadDuration(int index,int upgrades){return (index==0?1.2f:1.5f)/(1+.15f*upgrades);}
  void Reload(int index){if(reloading[index]>0||ammo[index]>=mag[index]||reserve[index]<=0)return;reloading[index]=ReloadDuration(index,reloadUpgrades[index]);Sound(art?art.reload:null);}
@@ -296,7 +345,7 @@ public class InfectionFrontGame : MonoBehaviour {
   cameraOffset+=excess*(1-Mathf.Exp(-cameraFollowSpeed*dt));
  }
  bool BulletHitsBody(Enemy enemy,Vector2 start,Vector2 end){
-  Rect bounds=enemy.type==0?new Rect(enemy.p.x-27,enemy.p.y-54,54,81):new Rect(enemy.p.x-(enemy.type==3?30:enemy.type==2?20:13),enemy.p.y-(enemy.type==3?30:enemy.type==2?20:13),(enemy.type==3?60:enemy.type==2?40:26),(enemy.type==3?60:enemy.type==2?40:26));
+  Rect bounds=enemy.type==3?new Rect(enemy.p.x-48,enemy.p.y-155,96,179):enemy.type==2?new Rect(enemy.p.x-44,enemy.p.y-84,88,104):enemy.type<=1?new Rect(enemy.p.x-27,enemy.p.y-54,54,81):new Rect(enemy.p.x-(enemy.type==3?30:enemy.type==2?20:13),enemy.p.y-(enemy.type==3?30:enemy.type==2?20:13),(enemy.type==3?60:enemy.type==2?40:26),(enemy.type==3?60:enemy.type==2?40:26));
   bounds.xMin-=3;bounds.xMax+=3;bounds.yMin-=3;bounds.yMax+=3;
   Vector2 delta=end-start;float near=0,far=1;
   for(int axis=0;axis<2;axis++){float origin=axis==0?start.x:start.y,direction=axis==0?delta.x:delta.y,min=axis==0?bounds.xMin:bounds.yMin,max=axis==0?bounds.xMax:bounds.yMax;
@@ -308,15 +357,15 @@ public class InfectionFrontGame : MonoBehaviour {
  void Tick(float dt,Vector2 move,bool shooting){
  playerMoving=move.sqrMagnitude>0;playerHurtTime=Mathf.Max(0,playerHurtTime-dt);
  string nextAction=dashTime>0?"run":playerHurtTime>0?"hurt":playerMoving?"walk":"idle";if(nextAction!=playerAction){playerAction=nextAction;animationClock=0;}animationClock+=dt;
- foreach(var fx in visualFX)fx.age+=dt;visualFX.RemoveAll(fx=>fx.age>=fx.duration);
-remaining-=dt;fire-=dt;dashCooldown-=dt;invincible-=dt;hurtVignette=Mathf.Max(0,hurtVignette-dt);float dashStep=Mathf.Min(dt,Mathf.Max(0,dashTime));player+=dashDirection*(120/.18f)*dashStep+move*speed*(dt-dashStep);dashTime-=dt;player=ClampToGround(player,14);FollowCamera(dt);aim=(mouseAim+cameraOffset-WeaponPivot()).normalized;
+ foreach(var fx in visualFX){fx.age+=dt;if(fx.age>=fx.duration&&fx.attachment)Destroy(fx.attachment.gameObject);}visualFX.RemoveAll(fx=>fx.age>=fx.duration);
+remaining-=dt;fire-=dt;dashCooldown-=dt;invincible-=dt;hurtVignette=Mathf.Max(0,hurtVignette-dt);float dashStep=Mathf.Min(dt,Mathf.Max(0,dashTime));player+=dashDirection*(180/.18f)*dashStep+move*speed*(dt-dashStep);dashTime-=dt;player=ClampToGround(player,14);FollowCamera(dt);aim=(mouseAim+cameraOffset-WeaponPivot()).normalized;
  for(int i=0;i<2;i++){if(reloading[i]>0){reloading[i]=Mathf.Max(0,reloading[i]-dt);if(reloading[i]<=0){int add=Math.Min(mag[i]-ammo[i],reserve[i]);ammo[i]+=add;reserve[i]-=add;}}}
- if(shooting&&fire<=0&&reloading[weapon]<=0){if(ammo[weapon]<=0)Reload(weapon);else{ammo[weapon]--;if(ammo[weapon]==0)Reload(weapon);fire=weapon==0?.2f:.5f;int count=weapon==0?1:6;for(int j=0;j<count;j++){float angle=Mathf.Atan2(aim.y,aim.x)+(count==1?0:Mathf.Deg2Rad*(-30+12*j));bullets.Add(new Bullet{p=WeaponPivot()+aim*35,v=new Vector2(Mathf.Cos(angle),Mathf.Sin(angle))*(weapon==0?700:520),distance=weapon==0?600:180,damage=weapon==0?rifleDamage:shotDamage,shotgun=weapon==1});}Effect(art?(weapon==0?art.fxRifleMuzzle:art.fxShotgunMuzzle):null,WeaponPivot()+aim*38,.16f,26,Mathf.Atan2(aim.y,aim.x)*Mathf.Rad2Deg);Sound(art?(weapon==0?art.rifle:art.shotgun):null);}}
+ if(shooting&&fire<=0&&reloading[weapon]<=0){if(ammo[weapon]<=0)Reload(weapon);else{ammo[weapon]--;if(ammo[weapon]==0)Reload(weapon);fire=weapon==0?.2f:.5f;int count=weapon==0?1:6;for(int j=0;j<count;j++){float angle=Mathf.Atan2(aim.y,aim.x)+(count==1?0:Mathf.Deg2Rad*(-30+12*j));bullets.Add(new Bullet{p=WeaponPivot()+aim*35,v=new Vector2(Mathf.Cos(angle),Mathf.Sin(angle))*(weapon==0?700:520),distance=weapon==0?600:180,damage=weapon==0?rifleDamage:shotDamage,shotgun=weapon==1});}MuzzleEffect();Sound(art?(weapon==0?art.rifle:art.shotgun):null);}}
  int normal=enemies.FindAll(e=>e.type!=3&&e.hp>0).Count;if(normal<Mathf.CeilToInt(caps[difficulty]*battleDifficultyScale)){spawn+=dt;if(spawn>=intervals[difficulty]/battleDifficultyScale){spawn-=intervals[difficulty]/battleDifficultyScale;Spawn();}}
  for(int j=bullets.Count-1;j>=0;j--){var b=bullets[j];Vector2 bulletStart=b.p;b.p+=b.v*dt;b.distance-=b.v.magnitude*dt;foreach(var e in enemies){if(e.hp<=0)continue;if(BulletHitsBody(e,bulletStart,b.p)){e.hp-=b.damage;e.flash=.1f;Effect(art?art.fxHit:null,b.p,.2f,22);
  if(b.shotgun&&e.type!=3){if(e.type==2)e.stop=HeavyStopTime;else{e.knock=ShotgunKnockbackTime;e.knockDirection=b.v.normalized;}}
-b.distance=-1;if(e.hp<=0){Gain(KillExperience(e.type,level));if(e.type==3){bossKilled[selected]=true;bossAlive[selected]=false;met=true;}else{kills++;if(kills>=target)met=true;}}break;}}if(b.distance<=0||b.p.x<0||b.p.x>960||b.p.y<0||b.p.y>540)bullets.RemoveAt(j);}
- enemies.RemoveAll(e=>e.hp<=0&&(e.type!=0||e.deadTime>=.7f));foreach(var e in enemies){if(e.type==0){TickCommon(e,dt,dashTime>0||dashStep>0);if(screen!=Screen.Battle)return;continue;}e.attack-=dt;e.flash-=dt;e.charge+=dt;float charge=e.type==3&&e.charge%1.4f<.25f?3.5f:1;if(e.knock>0){float step=Mathf.Min(dt,e.knock);e.p+=e.knockDirection*(ShotgunKnockbackDistance/ShotgunKnockbackTime)*step;e.knock=Mathf.Max(0,e.knock-dt);}else if(e.stop>0){e.stop=Mathf.Max(0,e.stop-dt);}else e.p+=(player-e.p).normalized*e.speed*charge*dt;e.p=ClampToGround(e.p,e.type==3?30:e.type==2?20:13);if(Vector2.Distance(player,e.p)<14+(e.type==3?30:e.type==2?20:13)&&e.attack<=0&&invincible<=0&&dashTime<=0&&dashStep<=0){hp-=new int[]{10,8,20,25}[e.type]*worldDamage;invincible=.5f;hurtVignette=HurtVignetteDuration;playerHurtTime=.22f;e.attack=1;Sound(art?art.hurt:null);if(hp<=0){hp=0;Finish(true);return;}}}if(remaining<=0)Finish(false);}
+b.distance=-1;if(e.hp<=0){Sound(art?art.enemyDeath:null);Gain(KillExperience(e.type,level));if(e.type==3){bossKilled[selected]=true;bossAlive[selected]=false;met=true;}else{kills++;if(kills>=target)met=true;}}break;}}if(b.distance<=0||b.p.x<0||b.p.x>960||b.p.y<0||b.p.y>540)bullets.RemoveAt(j);}
+ enemies.RemoveAll(e=>e.hp<=0&&(e.deadTime>=(e.type==3?1.5f:e.type==2?1f:.7f)));foreach(var e in enemies){if(e.type==3){TickBoss(e,dt,dashTime>0||dashStep>0);if(screen!=Screen.Battle)return;continue;}if(e.type<=2){TickCommon(e,dt,dashTime>0||dashStep>0);if(screen!=Screen.Battle)return;continue;}e.attack-=dt;e.flash-=dt;e.charge+=dt;float charge=e.type==3&&e.charge%1.4f<.25f?3.5f:1;if(e.knock>0){float step=Mathf.Min(dt,e.knock);e.p+=e.knockDirection*(ShotgunKnockbackDistance/ShotgunKnockbackTime)*step;e.knock=Mathf.Max(0,e.knock-dt);}else if(e.stop>0){e.stop=Mathf.Max(0,e.stop-dt);}else e.p+=(player-e.p).normalized*e.speed*charge*dt;e.p=ClampToGround(e.p,e.type==3?30:e.type==2?20:13);if(Vector2.Distance(player,e.p)<14+(e.type==3?30:e.type==2?20:13)&&e.attack<=0&&invincible<=0&&dashTime<=0&&dashStep<=0){hp-=new int[]{10,8,20,25}[e.type]*worldDamage;invincible=.5f;hurtVignette=HurtVignetteDuration;playerHurtTime=.22f;e.attack=1;Sound(art?art.hurt:null);if(hp<=0){hp=0;Finish(true);return;}}}if(remaining<=0)Finish(false);}
  void OnApplicationFocus(bool focus){if(!focus&&screen==Screen.Battle){paused=true;accumulator=0;}}
  bool HasUI(int index){return art&&art.uiTextures!=null&&index>=0&&index<art.uiTextures.Length&&art.uiTextures[index];}
  void UIIcon(int index,Rect rect){
@@ -365,10 +414,10 @@ b.distance=-1;if(e.hp<=0){Gain(KillExperience(e.type,level));if(e.type==3){bossK
  void CooldownMask(Rect rect,float fraction){float h=rect.height*Mathf.Clamp01(fraction);if(h>0)Box(rect.x,rect.yMax-h,rect.width,h,new Color(.45f,.45f,.45f,.65f));}
  void PlayerHUD(){
  Box(10,452,350,84,new Color(.015f,.025f,.03f,.82f));UIIcon(0,new Rect(10,452,350,84));
- HUDNumber(52,458,Mathf.CeilToInt(hp)+" / "+maxHp+"    Lv."+level);UIIcon(2,new Rect(20,460,25,25));
- UIIcon(9,new Rect(51,483,244,12));Box(53,485,240,8,new Color(.12f,.13f,.13f));Box(53,485,240*Mathf.Clamp01(hp/maxHp),8,new Color(.3f,.75f,.4f));
- UIIcon(3,new Rect(20,501,25,25));HUDNumber(52,495,xp.ToString("0.#")+" / "+ExperienceToNext(level)+"   技能点 "+points,16);
- UIIcon(9,new Rect(51,518,244,10));Box(53,520,240,6,new Color(.12f,.13f,.13f));Box(53,520,240*(float)xp/ExperienceToNext(level),6,new Color(.45f,.65f,.9f));
+ HUDNumber(70,458,Mathf.CeilToInt(hp)+" / "+maxHp+"    Lv."+level);UIIcon(2,new Rect(36,463,24,24));
+ UIIcon(9,new Rect(69,483,236,12));Box(71,485,232,8,new Color(.12f,.13f,.13f));Box(71,485,232*Mathf.Clamp01(hp/maxHp),8,new Color(.3f,.75f,.4f));
+ UIIcon(3,new Rect(36,497,24,24));HUDNumber(70,495,xp.ToString("0.#")+" / "+ExperienceToNext(level)+"   技能点 "+points,16);
+ UIIcon(9,new Rect(69,518,236,10));Box(71,520,232,6,new Color(.12f,.13f,.13f));Box(71,520,232*(float)xp/ExperienceToNext(level),6,new Color(.45f,.65f,.9f));
  }
  void CombatHUD(){
  Box(615,428,335,108,new Color(.015f,.025f,.03f,.82f));
@@ -391,13 +440,25 @@ b.distance=-1;if(e.hp<=0){Gain(KillExperience(e.type,level));if(e.type==3){bossK
  Application.Quit();
 #endif
  }
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+ void ApplyDeveloperMap(int preset){
+  if(screen==Screen.Battle)return;
+  int keep=UnityEngine.Random.Range(0,NodeCount);
+  for(int i=0;i<NodeCount;i++){grid[i]=preset==3?(i==keep?3:4):(i==keep?1:0);naturalGrowthTurns[i]=0;transmissionFactor[i]=1;bossAlive[i]=false;bossPrev[i]=false;}
+  redRoads.Clear();replay.Clear();replayLevels=(int[])grid.Clone();replayIndex=0;replayTime=0;stable=0;nodePopup=false;tutorialOpen=false;
+  selected=keep;terminal="";Edges();screen=Screen.Map;developerPanel=false;
+ }
  void DeveloperWindow(int id){
  GUI.Label(new Rect(20,35,390,35),"调试开关 · 下一次进入战斗生效");
  devMinimumDifficulty=GUI.Toggle(new Rect(20,80,390,35),devMinimumDifficulty,"最低难度：1级配置，不受全图感染强化");
  devGuaranteedBoss=GUI.Toggle(new Rect(20,125,390,35),devGuaranteedBoss,"4级必出 Boss（已击杀节点不重生）");
  GUI.Label(new Rect(20,170,390,45),"开关在重开后保留，退出运行后恢复关闭。");
- if(GUI.Button(new Rect(135,225,160,36),"关闭"))developerPanel=false;
+  GUI.Label(new Rect(20,210,390,25),"地图预设 · 立即应用，保留玩家成长",small);
+ if(Button(20,242,390,"只剩一个1级节点"))ApplyDeveloperMap(1);
+ if(Button(20,286,390,"仅一个3级节点，其余全部4级"))ApplyDeveloperMap(3);
+ if(Button(135,342,160,"关闭"))developerPanel=false;
  }
+#endif
  void ApplyUIFont(){
   if(!art||!art.uiFont)return;
   if(!runtimeSkin){
@@ -407,11 +468,13 @@ b.distance=-1;if(e.hp<=0){Gain(KillExperience(e.type,level));if(e.type==3){bossK
   }
   GUI.skin=runtimeSkin;
  }
- void OnGUI(){ApplyUIFont();GUI.matrix=Matrix4x4.Scale(new Vector3(UnityEngine.Screen.width/960f,UnityEngine.Screen.height/540f,1));if(title==null){title=new GUIStyle(GUI.skin.label){fontSize=38,fontStyle=FontStyle.Bold};label=new GUIStyle(GUI.skin.label){fontSize=17};small=new GUIStyle(GUI.skin.label){fontSize=13};}Box(0,0,960,540,new Color(.035f,.055f,.065f));
+ float ViewScale(){return Mathf.Min(UnityEngine.Screen.width/960f,UnityEngine.Screen.height/540f);}
+ Vector2 ViewOffset(){float scale=ViewScale();return new Vector2((UnityEngine.Screen.width-960*scale)/2,(UnityEngine.Screen.height-540*scale)/2);}
+ void OnGUI(){ApplyUIFont();float scale=ViewScale();Vector2 offset=ViewOffset();GUI.matrix=Matrix4x4.TRS(new Vector3(offset.x,offset.y,0),Quaternion.identity,new Vector3(scale,scale,1));if(title==null){title=new GUIStyle(GUI.skin.label){fontSize=38,fontStyle=FontStyle.Bold};label=new GUIStyle(GUI.skin.label){fontSize=17};small=new GUIStyle(GUI.skin.label){fontSize=13};}Box(0,0,960,540,new Color(.035f,.055f,.065f));
  if(screen==Screen.Menu){
  if(art&&art.cover)GUI.DrawTexture(new Rect(0,0,960,540),art.cover,ScaleMode.ScaleAndCrop);
  if(art&&art.titleLogo){Vector4 uv=art.titleLogoUV;float aspect=art.titleLogo.width*uv.z/(art.titleLogo.height*uv.w);float w=Mathf.Min(600,220*aspect),h=w/aspect;GUI.DrawTextureWithTexCoords(new Rect(480-w/2,90+(220-h)/2,w,h),art.titleLogo,new Rect(uv.x,uv.y,uv.z,uv.w),true);}
- if(Button(355,335,250,"开始游戏"))Reset();
+ if(Button(355,335,250,"开始游戏")){Reset();OpenTutorial();}
  if(Button(355,385,250,"退出游戏"))QuitGame();
  }
  else if(screen==Screen.Map){
@@ -467,19 +530,26 @@ b.distance=-1;if(e.hp<=0){Gain(KillExperience(e.type,level));if(e.type==3){bossK
  }
  if(terminal!=""||stable>=8)Text(375,455,terminal!=""?terminal:"战线僵持 · 可继续行动或重开",small);
  }
- else if(screen==Screen.Battle){Matrix4x4 screenMatrix=GUI.matrix;GUI.matrix=screenMatrix*Matrix4x4.Translate(new Vector3(-cameraOffset.x,-cameraOffset.y,0));if(BattleGround())GUI.DrawTexture(new Rect(480-480*battleBackgroundScale,270-270*battleBackgroundScale,960*battleBackgroundScale,540*battleBackgroundScale),BattleGround(),ScaleMode.StretchToFill);else{for(int x=0;x<960;x+=48)Box(x,0,1,540,new Color(.08f,.12f,.13f));for(int y=0;y<540;y+=48)Box(0,y,960,1,new Color(.08f,.12f,.13f));}DrawDecor();foreach(var e in enemies){Color color=e.flash>0?Color.white:new Color[]{new Color(.4f,.65f,.3f),new Color(.8f,.6f,.2f),new Color(.5f,.45f,.6f),new Color(.8f,.15f,.2f)}[e.type];Texture2D texture=art?(e.type==0?art.common:e.type==1?art.runner:e.type==2?art.heavy:art.boss):null;if(e.type==0)DrawCommon(e);else Actor(e.p,e.type==3?30:e.type==2?20:13,color,texture);if(e.hp>0)Box(e.p.x-18,e.p.y-(e.type==0?81:28),36*e.hp/e.max,3,Color.red);}foreach(var b in bullets){Sprite[] frames=art?(b.shotgun?art.fxPellet:art.fxBullet):null;if(frames!=null&&frames.Length>0)DrawSprite(frames[0],b.p,b.shotgun?5:6,false,Mathf.Atan2(b.v.y,b.v.x)*Mathf.Rad2Deg);else Box(b.p.x-2,b.p.y-2,4,4,Color.yellow);}DrawPlayer();DrawVisualFX();GUI.matrix=screenMatrix;foreach(var bossEnemy in enemies)if(bossEnemy.type==3)Text(350,55,"BOSS  "+Mathf.CeilToInt(bossEnemy.hp)+" / "+bossEnemy.max);HurtVignette();UIIcon(8,new Rect(mouseAim.x-10,mouseAim.y-10,20,20));Box(0,0,960,48,new Color(.02f,.03f,.04f,.9f));Text(15,8,"剩余 "+Mathf.CeilToInt(remaining)+"s    清剿 "+kills+" / "+target);if(Button(730,10,135,met?"立即撤离":"目标未完成",met&&!paused))Finish(hp<=0);if(Button(875,10,70,"暂停"))paused=true;if(met)Text(350,420,"目标已完成 · 可撤离或继续战斗");Text(350,75,"感染区 "+battleInfected+"  敌生命×"+worldHealth.ToString("0.00")+"  伤害×"+worldDamage.ToString("0.00")+"  移速×"+worldSpeed.ToString("0.00"),small);if(paused){Box(220,150,520,260,new Color(.02f,.03f,.04f,.96f));Text(280,180,"行动暂停",title);if(Button(280,270,400,"继续行动")){paused=false;accumulator=0;}}}
+ else if(screen==Screen.Battle){Matrix4x4 screenMatrix=GUI.matrix;GUI.matrix=screenMatrix*Matrix4x4.Translate(new Vector3(-cameraOffset.x,-cameraOffset.y,0));if(BattleGround())GUI.DrawTexture(new Rect(480-480*battleBackgroundScale,270-270*battleBackgroundScale,960*battleBackgroundScale,540*battleBackgroundScale),BattleGround(),ScaleMode.StretchToFill);else{for(int x=0;x<960;x+=48)Box(x,0,1,540,new Color(.08f,.12f,.13f));for(int y=0;y<540;y+=48)Box(0,y,960,1,new Color(.08f,.12f,.13f));}DrawDecor();foreach(var e in enemies){if(e.type==3)continue;Color color=e.flash>0?Color.white:new Color[]{new Color(.4f,.65f,.3f),new Color(.8f,.6f,.2f),new Color(.5f,.45f,.6f),new Color(.8f,.15f,.2f)}[e.type];Texture2D texture=art?(e.type==0?art.common:e.type==1?art.runner:e.type==2?art.heavy:art.boss):null;if(e.type<=1)DrawCommon(e);else if(e.type==2)DrawHeavy(e);else DrawBoss(e);if(e.hp>0)Box(e.p.x-18,e.p.y-(e.type==3?120:e.type==2?96:81),36*e.hp/e.max,3,Color.red);}foreach(var b in bullets){Sprite[] frames=art?(b.shotgun?art.fxPellet:art.fxBullet):null;if(frames!=null&&frames.Length>0)DrawSprite(frames[0],b.p,b.shotgun?5:6,false,Mathf.Atan2(b.v.y,b.v.x)*Mathf.Rad2Deg);else Box(b.p.x-2,b.p.y-2,4,4,Color.yellow);}DrawPlayer();DrawVisualFX();foreach(var boss in enemies)if(boss.type==3)DrawBossTop(boss);GUI.matrix=screenMatrix;foreach(var bossEnemy in enemies)if(bossEnemy.type==3)Text(350,55,"BOSS  "+Mathf.CeilToInt(bossEnemy.hp)+" / "+bossEnemy.max);HurtVignette();UIIcon(8,new Rect(mouseAim.x-10,mouseAim.y-10,20,20));Box(0,0,960,48,new Color(.02f,.03f,.04f,.9f));Text(15,8,"剩余 "+Mathf.CeilToInt(remaining)+"s    清剿 "+kills+" / "+target);if(Button(730,10,135,met?"立即撤离":"目标未完成",met&&!paused))Finish(hp<=0);if(Button(875,10,70,"暂停"))paused=true;if(met)Text(350,420,"目标已完成 · 可撤离或继续战斗");Text(350,75,"感染区 "+battleInfected+"  敌生命×"+worldHealth.ToString("0.00")+"  伤害×"+worldDamage.ToString("0.00")+"  移速×"+worldSpeed.ToString("0.00"),small);if(paused){Box(220,150,520,260,new Color(.02f,.03f,.04f,.96f));Text(280,180,"行动暂停",title);if(Button(280,270,400,"继续行动")){paused=false;accumulator=0;}}}
  else {
  Text(25,35,"行动报告",title);Text(425,35,"战线变化",title);
  var reportStyle=new GUIStyle(label){wordWrap=true};string reportText=result+(string.IsNullOrEmpty(terminal)?"":"\n\n"+terminal);
  float contentHeight=Mathf.Max(290,reportStyle.CalcHeight(new GUIContent(reportText),335)+16);
  reportScroll=GUI.BeginScrollView(new Rect(25,110,365,300),reportScroll,new Rect(0,0,340,contentHeight));GUI.Label(new Rect(0,0,335,contentHeight),reportText,reportStyle);GUI.EndScrollView();
- DrawReplay();if(ReplayDone&&Button(25,430,330,"返回战略地图"))screen=Screen.Map;
+ DrawReplay();if(ReplayDone&&terminal==""&&Button(25,430,330,"返回战略地图"))screen=Screen.Map;
  }
  if(screen==Screen.Map||(screen==Screen.Battle&&!paused))PlayerHUD();
  if(screen==Screen.Battle&&!paused)CombatHUD();
  if(screen!=Screen.Battle){
+ if(screen==Screen.Map&&Button(790,20,130,"游戏说明"))OpenTutorial();
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
  if(Button(410,490,210,"开发者模式"+((devMinimumDifficulty||devGuaranteedBoss)?" · 已启用":""))){developerPanel=true;nodePopup=false;}
- if(screen!=Screen.Menu&&(screen!=Screen.Result||ReplayDone)&&Button(790,490,130,"重新开始"))Reset();if(Button(650,490,130,muted?"音乐：关":"音乐：开")){muted=!muted;audioSource.mute=muted;}if(developerPanel)GUI.ModalWindow(8101,new Rect(265,125,430,280),DeveloperWindow,"开发者模式");}}
+#endif
+ if(screen!=Screen.Menu&&(screen!=Screen.Result||ReplayDone)&&Button(790,490,130,"重新开始"))Reset();
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+if(developerPanel)GUI.ModalWindow(8101,new Rect(265,65,430,400),DeveloperWindow,"开发者模式");
+#endif
+}DrawAudioSettings();if(tutorialOpen){GUI.color=new Color(0,0,0,.65f);GUI.DrawTexture(new Rect(0,0,960,540),white);GUI.color=Color.white;GUI.ModalWindow(8102,new Rect(90,25,780,490),TutorialWindow,"");}DrawCampaignResult();}
 }
 
 

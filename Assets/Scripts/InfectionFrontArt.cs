@@ -17,7 +17,14 @@ public class InfectionFrontArt : ScriptableObject {
  public Vector4 fxDashCrop,fxLevelUpCrop;
  public Texture2D[] commonAnimationSheets;
  public Sprite[] commonIdle,commonWalk,commonAttack,commonHurt,commonDead;
+ public Texture2D[] runnerAnimationSheets;
+ public Sprite[] heavyIdle,heavyWalk,heavyAttack,heavyDead;
+ public Sprite[] bossIdle,bossRun,bossAttack,bossHurt,bossDead;
+ public Texture2D controlsGuide;
+ public Texture2D resultVictory,resultDefeat;
  public Font uiFont;
+ public AudioClip endingVictory,endingDefeat;
+ public AudioClip combatMusic,interfaceMusic,bossWarning,enemyDeath,heavyAttackSound,runnerAttack,incomplete;
  public AudioClip music, rifle, shotgun, reload, hurt, death, dash, levelUp, extraction, victory, defeat;
 }
 

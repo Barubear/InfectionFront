@@ -177,10 +177,10 @@ TextureImporter:
       name: Zombie Attack_0
       rect:
         serializedVersion: 2
-        x: 9
-        y: 387
-        width: 112
-        height: 116
+        x: 0
+        y: 384
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -199,10 +199,10 @@ TextureImporter:
       name: Zombie Attack_1
       rect:
         serializedVersion: 2
-        x: 137
-        y: 387
-        width: 112
-        height: 116
+        x: 128
+        y: 384
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -221,10 +221,10 @@ TextureImporter:
       name: Zombie Attack_2
       rect:
         serializedVersion: 2
-        x: 266
-        y: 387
-        width: 114
-        height: 117
+        x: 256
+        y: 384
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -243,10 +243,10 @@ TextureImporter:
       name: Zombie Attack_3
       rect:
         serializedVersion: 2
-        x: 397
-        y: 387
-        width: 113
-        height: 119
+        x: 384
+        y: 384
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -265,10 +265,10 @@ TextureImporter:
       name: Zombie Attack_4
       rect:
         serializedVersion: 2
-        x: 529
-        y: 387
-        width: 109
-        height: 122
+        x: 512
+        y: 384
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -287,10 +287,10 @@ TextureImporter:
       name: Zombie Attack_5
       rect:
         serializedVersion: 2
-        x: 19
-        y: 259
-        width: 107
-        height: 123
+        x: 0
+        y: 256
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -309,10 +309,10 @@ TextureImporter:
       name: Zombie Attack_6
       rect:
         serializedVersion: 2
-        x: 133
-        y: 259
-        width: 122
-        height: 121
+        x: 128
+        y: 256
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -332,9 +332,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 256
-        y: 259
-        width: 126
-        height: 106
+        y: 256
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -353,10 +353,10 @@ TextureImporter:
       name: Zombie Attack_8
       rect:
         serializedVersion: 2
-        x: 386
-        y: 259
-        width: 106
-        height: 107
+        x: 384
+        y: 256
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -375,10 +375,10 @@ TextureImporter:
       name: Zombie Attack_9
       rect:
         serializedVersion: 2
-        x: 515
-        y: 259
-        width: 106
-        height: 109
+        x: 512
+        y: 256
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -397,10 +397,10 @@ TextureImporter:
       name: Zombie Attack_10
       rect:
         serializedVersion: 2
-        x: 5
-        y: 131
-        width: 112
-        height: 111
+        x: 0
+        y: 128
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -419,10 +419,10 @@ TextureImporter:
       name: Zombie Attack_11
       rect:
         serializedVersion: 2
-        x: 133
-        y: 131
-        width: 122
-        height: 114
+        x: 128
+        y: 128
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -441,10 +441,10 @@ TextureImporter:
       name: Zombie Attack_12
       rect:
         serializedVersion: 2
-        x: 265
-        y: 131
-        width: 116
-        height: 115
+        x: 256
+        y: 128
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -463,10 +463,10 @@ TextureImporter:
       name: Zombie Attack_13
       rect:
         serializedVersion: 2
-        x: 393
-        y: 131
-        width: 115
-        height: 115
+        x: 384
+        y: 128
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -485,10 +485,10 @@ TextureImporter:
       name: Zombie Attack_14
       rect:
         serializedVersion: 2
-        x: 521
-        y: 131
-        width: 115
-        height: 115
+        x: 512
+        y: 128
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -507,10 +507,10 @@ TextureImporter:
       name: Zombie Attack_15
       rect:
         serializedVersion: 2
-        x: 9
-        y: 3
-        width: 113
-        height: 116
+        x: 0
+        y: 0
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -529,10 +529,10 @@ TextureImporter:
       name: Zombie Attack_16
       rect:
         serializedVersion: 2
-        x: 137
-        y: 3
-        width: 112
-        height: 116
+        x: 128
+        y: 0
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -551,7 +551,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 02fb065f70ed46c44a6d22e040474836
     internalID: 0
     vertices: []
     indices: 

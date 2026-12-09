@@ -147,10 +147,10 @@ TextureImporter:
       name: Zombie die_0
       rect:
         serializedVersion: 2
-        x: 73
-        y: 275
-        width: 112
-        height: 116
+        x: 0
+        y: 272
+        width: 256
+        height: 136
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -169,10 +169,10 @@ TextureImporter:
       name: Zombie die_1
       rect:
         serializedVersion: 2
-        x: 331
-        y: 275
-        width: 112
-        height: 113
+        x: 256
+        y: 272
+        width: 256
+        height: 136
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -191,10 +191,10 @@ TextureImporter:
       name: Zombie die_2
       rect:
         serializedVersion: 2
-        x: 589
-        y: 275
-        width: 112
-        height: 109
+        x: 512
+        y: 272
+        width: 256
+        height: 136
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -213,10 +213,10 @@ TextureImporter:
       name: Zombie die_3
       rect:
         serializedVersion: 2
-        x: 79
-        y: 139
-        width: 112
-        height: 104
+        x: 0
+        y: 136
+        width: 256
+        height: 136
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -235,10 +235,10 @@ TextureImporter:
       name: Zombie die_4
       rect:
         serializedVersion: 2
-        x: 334
-        y: 135
-        width: 118
-        height: 96
+        x: 256
+        y: 136
+        width: 256
+        height: 136
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -257,10 +257,10 @@ TextureImporter:
       name: Zombie die_5
       rect:
         serializedVersion: 2
-        x: 574
-        y: 135
-        width: 166
-        height: 49
+        x: 512
+        y: 136
+        width: 256
+        height: 136
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -279,10 +279,10 @@ TextureImporter:
       name: Zombie die_6
       rect:
         serializedVersion: 2
-        x: 62
+        x: 0
         y: 0
-        width: 166
-        height: 46
+        width: 256
+        height: 136
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -301,7 +301,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 60a812057845e5a45b7e34d5e90a01b7
     internalID: 0
     vertices: []
     indices: 

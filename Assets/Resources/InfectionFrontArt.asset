@@ -193,3 +193,113 @@ MonoBehaviour:
   - {fileID: -1631342717326862633, guid: 76639d98348df07468a5d70c49229301, type: 3}
   - {fileID: -3927913518680497933, guid: 76639d98348df07468a5d70c49229301, type: 3}
   - {fileID: -1057675302478342458, guid: 76639d98348df07468a5d70c49229301, type: 3}
+  runnerAnimationSheets:
+  - {fileID: 2800000, guid: a3fde4f83e1079845ada22468a1b24db, type: 3}
+  - {fileID: 2800000, guid: 04ed509979ea7cc4aa99d350113c9b56, type: 3}
+  - {fileID: 2800000, guid: eef3bcf66ad9aee448b928c6267aa1cb, type: 3}
+  - {fileID: 2800000, guid: 52bb1890cfb656b4e95b2f8ba5d987a7, type: 3}
+  - {fileID: 2800000, guid: 370d8ef1576bdb0468b7111a447be228, type: 3}
+  heavyIdle:
+  - {fileID: 2178128313498466495, guid: 0c8935ff2e8e0c4489e291047b3cd562, type: 3}
+  - {fileID: -8181684420448380947, guid: 0c8935ff2e8e0c4489e291047b3cd562, type: 3}
+  - {fileID: -5008022219383577224, guid: 0c8935ff2e8e0c4489e291047b3cd562, type: 3}
+  - {fileID: -3849939364983163808, guid: 0c8935ff2e8e0c4489e291047b3cd562, type: 3}
+  - {fileID: 4913278425982943791, guid: 0c8935ff2e8e0c4489e291047b3cd562, type: 3}
+  heavyWalk:
+  - {fileID: -8739150927028218325, guid: bc34d11078d479042a62154f1cd54cda, type: 3}
+  - {fileID: -170930884529313660, guid: bc34d11078d479042a62154f1cd54cda, type: 3}
+  - {fileID: 4716731161336470455, guid: bc34d11078d479042a62154f1cd54cda, type: 3}
+  - {fileID: 6320881262750160900, guid: bc34d11078d479042a62154f1cd54cda, type: 3}
+  - {fileID: -693990774004523314, guid: bc34d11078d479042a62154f1cd54cda, type: 3}
+  - {fileID: -7278827970388498209, guid: bc34d11078d479042a62154f1cd54cda, type: 3}
+  - {fileID: 3661862290658772650, guid: bc34d11078d479042a62154f1cd54cda, type: 3}
+  - {fileID: -7762554752876449138, guid: bc34d11078d479042a62154f1cd54cda, type: 3}
+  - {fileID: -2994922921862522382, guid: bc34d11078d479042a62154f1cd54cda, type: 3}
+  - {fileID: 8303847399664116133, guid: bc34d11078d479042a62154f1cd54cda, type: 3}
+  heavyAttack:
+  - {fileID: -5258093224544187006, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  - {fileID: 9105981135428530659, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  - {fileID: 3125386903358536714, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  - {fileID: -6669126351563371325, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  - {fileID: -6287534956883539152, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  - {fileID: 1509532195131537601, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  - {fileID: 7774974532402144663, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  - {fileID: -2946716765588840510, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  - {fileID: -6310197547528628611, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  - {fileID: -8060737659154493139, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  - {fileID: -3324494404422494090, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  - {fileID: 788962906560950692, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  - {fileID: -6849158918370313022, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  - {fileID: 2057434985015445626, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  - {fileID: -3794854994655394755, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  - {fileID: -927470231888528187, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  - {fileID: -3171418329431800578, guid: 24b413a7fb592da41a32b444dc52fed8, type: 3}
+  heavyDead:
+  - {fileID: -8462848263634930073, guid: 2bed22a9904e4454b824a5620dd2ee0b, type: 3}
+  - {fileID: -7191823114362376977, guid: 2bed22a9904e4454b824a5620dd2ee0b, type: 3}
+  - {fileID: -6494112924651744639, guid: 2bed22a9904e4454b824a5620dd2ee0b, type: 3}
+  - {fileID: 548010872990542595, guid: 2bed22a9904e4454b824a5620dd2ee0b, type: 3}
+  - {fileID: -918781859746580988, guid: 2bed22a9904e4454b824a5620dd2ee0b, type: 3}
+  - {fileID: 6309602246438777602, guid: 2bed22a9904e4454b824a5620dd2ee0b, type: 3}
+  - {fileID: 3676632575060229280, guid: 2bed22a9904e4454b824a5620dd2ee0b, type: 3}
+  bossIdle:
+  - {fileID: 150420699, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -1783045207, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -821199160, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: 8418806, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -974362405, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: 2033487846, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  bossRun:
+  - {fileID: 1176245578, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: 1206118342, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -42297947, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -319755208, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: 83824850, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -1452976414, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -1477640629, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -619036238, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  bossAttack:
+  - {fileID: -1744937937, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -848177626, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: 562313371, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: 855700554, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -93402728, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: 717771382, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  bossHurt:
+  - {fileID: 626056309, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -1623513226, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  bossDead:
+  - {fileID: 626056309, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -1623513226, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -1658007397, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -1187209625, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: 2096149616, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: 432548303, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: 1024649130, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: 1802769987, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -452688466, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -812245040, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: 1773764405, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -282989934, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  - {fileID: -1352541381, guid: 8b5f5ea26e1e33640a60dcdc3bea528f, type: 3}
+  controlsGuide: {fileID: 2800000, guid: 86f59135d80e76d47b90b97d495da7f0, type: 3}
+  combatMusic: {fileID: 8300000, guid: 85b5c51e3d2b5304ca3e1f7262af2fe2, type: 3}
+  interfaceMusic: {fileID: 8300000, guid: 557afb8b6cfd3484aa7bc8eee2f15b24, type: 3}
+  bossWarning: {fileID: 8300000, guid: db16cf9dd714b7b4c9d88469e1886d7d, type: 3}
+  enemyDeath: {fileID: 8300000, guid: c98fb6d2b8e36bd43bc16e38c6cb91a6, type: 3}
+  dash: {fileID: 8300000, guid: 76eb7afc9e90b474ea689204d13fec65, type: 3}
+  extraction: {fileID: 8300000, guid: 27e4a679cf2331a45a781e6f04c26495, type: 3}
+  defeat: {fileID: 8300000, guid: 1987c973741bc234bbf9c89301c9a283, type: 3}
+  heavyAttackSound: {fileID: 8300000, guid: 3e67e08137bc39549bf0dfae2f62ac90, type: 3}
+  incomplete: {fileID: 8300000, guid: c97fd66888dc8154f9ec4fe215464344, type: 3}
+  levelUp: {fileID: 8300000, guid: a168fbab6c78a7940a0f6054cffa4828, type: 3}
+  death: {fileID: 8300000, guid: e70dbf5ddb5624a40b53a4a27c71c051, type: 3}
+  hurt: {fileID: 8300000, guid: af814f66e0a07004792b473d8fe20804, type: 3}
+  rifle: {fileID: 8300000, guid: 11566f0bfe2fbda46b77d20a024a150c, type: 3}
+  runnerAttack: {fileID: 8300000, guid: 9adc9759125fff94c90cbecb72e08225, type: 3}
+  shotgun: {fileID: 8300000, guid: 2ffbf8af4d34b284c94ad375990bc7f4, type: 3}
+  victory: {fileID: 8300000, guid: 472e530e703ccba488586067785e309e, type: 3}
+  resultVictory: {fileID: 2800000, guid: 55e84ac2d6554618b8ac4a9c7cccd351, type: 3}
+  resultDefeat: {fileID: 2800000, guid: c46cd24ff7384087a65cf5c647a1475a, type: 3}
+  endingVictory: {fileID: 8300000, guid: f15b36272e4f01f4995dcb593fada8f0, type: 3}
+  endingDefeat: {fileID: 8300000, guid: 00356550c2ed3c848957436fe90af77f, type: 3}
